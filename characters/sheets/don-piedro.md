@@ -1,4 +1,4 @@
-# Don Piedro — Character Sheets
+# Don Piedro — Optional alternate art
 
 [Character profile](../don-piedro.md) · [All characters](../README.md) · [Visual library](../../library/index.html)
 

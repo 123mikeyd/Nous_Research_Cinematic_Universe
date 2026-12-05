@@ -579,7 +579,12 @@
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/don-piedro-hermes-biggest-fanboy.png",
+      "primary_reference": "images/don-piedro-supplied-sheet.png",
+      "primary_reference_label": "Primary supplied character sheet",
+      "primary_reference_sha256": "b4a0fab33b97ce532a08d4e3d76e75f4cccf22e6f343d72a5a92ff15c3a66813",
+      "primary_reference_full_width": true,
+      "alternate_art_label": "Optional alternate art",
+      "additional_references": ["images/don-piedro-hermes-biggest-fanboy.png"],
       "browse_preview": "images/previews/library-don-piedro.webp",
       "reader": "library/read/characters/don-piedro.html"
     },

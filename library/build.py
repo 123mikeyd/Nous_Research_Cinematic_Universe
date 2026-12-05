@@ -104,12 +104,14 @@ held|={c.get('sheets_page','') for c in m['characters'] if c.get('publication_ho
 for source in held - {''}:
  stale=ROOT/('library/read/'+source.replace('.md','.html'))
  if stale.exists():stale.unlink()
-files=[p for folder in ['characters','scenes','music-videos','squad'] for p in (ROOT/folder).rglob('*.md')]+[ROOT/'README.md',ROOT/'CONTENT-NOTICE.md',ROOT/'CREDITS.md']
+files=[p for folder in ['characters','scenes','music-videos','squad'] for p in (ROOT/folder).rglob('*.md') if 'art' not in p.relative_to(ROOT).parts]+[ROOT/'README.md',ROOT/'ARCHIVE-GUIDE.md',ROOT/'CONTENT-NOTICE.md',ROOT/'CREDITS.md']
 for p in files:
  source=p.relative_to(ROOT).as_posix()
- if source in held:continue
+ if source in held or not p.exists():continue
  output='library/read/'+source.replace('.md','.html');dest=ROOT/output
  text=p.read_text(encoding='utf-8')
+ if source=='README.md' and (ROOT/'ARCHIVE-GUIDE.md').exists():
+  text=(ROOT/'ARCHIVE-GUIDE.md').read_text(encoding='utf-8')
 
  rendered=markdown.markdown(text,extensions=['tables','fenced_code','toc'])
  # Optional download sections are collapsed, after the reading content.
@@ -132,4 +134,6 @@ for p in files:
  title=re.search(r'^# (.+)',text,re.M)[1]
  body=header(output)+'<main id="content" class="reader"><a class="back" href="'+relative('library/index.html',output)+'">← All Nous characters</a>'+rendered+'<hr><p class="source"><a href="'+relative(source,output)+'">Original Markdown</a> · <a href="'+relative('library/index.html',output)+'">Back to the character library</a></p></main></div>'
  dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text('\n'.join(line.rstrip() for line in document(title,body,output).splitlines())+'\n',encoding='utf-8')
-print(json.dumps({'characters':len(cast),'readers':len(files)-len(held- {''}),'gallery':'library/index.html'}))
+from art_gallery import build as build_art_gallery
+build_art_gallery(ROOT, m, cast, document, relative)
+print(json.dumps({'characters':len(cast),'readers':len(files)-len(held- {''}),'gallery':'index.html'}))

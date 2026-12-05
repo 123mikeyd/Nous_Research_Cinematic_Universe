@@ -1,5 +1,15 @@
 # Don Piedro
 
+## Primary supplied character sheet
+
+[![Don Piedro — supplied character sheet, three full-body renders](../images/don-piedro-supplied-sheet.png)](../images/don-piedro-supplied-sheet.png)
+
+[Download the original PNG](../images/don-piedro-supplied-sheet.png)
+
+This is the supplied character sheet. The [optional alternate art](sheets/don-piedro.md) is retained separately and does not replace it.
+
+## Earlier appearance reference
+
 ![Don Piedro — Hermes Biggest Fanboy](../images/don-piedro-hermes-biggest-fanboy.png)
 
 > **Community cameo — initial visual reference**
@@ -22,4 +32,4 @@ Two community members race go-karts (Tunacookie and GottZ.) Don Piedro zooms thr
 
 ## Deliberate unknowns
 
-The archive does **not** yet establish Don Piedro’s role, affiliation, abilities, backstory, team membership, or detailed character-sheet design. Those details should be added only when confirmed.
+The archive does **not** yet establish Don Piedro’s role, affiliation, abilities, backstory, or team membership. The supplied sheet establishes a visual reference, not those story details.
