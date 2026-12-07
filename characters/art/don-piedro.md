@@ -2,10 +2,6 @@
 
 [← All characters](../../README.md)
 
-[![Don Piedro — Primary supplied character sheet](../../images/don-piedro-supplied-sheet.png)](../../images/don-piedro-supplied-sheet.png)
-
-[![Don Piedro — Artwork](../../images/don-piedro-hermes-biggest-fanboy.png)](../../images/don-piedro-hermes-biggest-fanboy.png)
-
 [![Don Piedro — Optional alternate art — anime](../../images/character-sheets/don-piedro/anime.webp)](../../images/character-sheets/don-piedro/anime.webp)
 
 [![Don Piedro — Optional alternate art — chibi](../../images/character-sheets/don-piedro/chibi.webp)](../../images/character-sheets/don-piedro/chibi.webp)
