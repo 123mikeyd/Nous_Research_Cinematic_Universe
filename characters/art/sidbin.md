@@ -6,8 +6,6 @@
 
 [![Sidbin — Mirror Shade — anime](../../images/character-sheets/sidbin/anime.webp)](../../images/character-sheets/sidbin/anime.webp)
 
-[![Sidbin — Mirror Shade — chibi](../../images/character-sheets/sidbin/chibi.webp)](../../images/character-sheets/sidbin/chibi.webp)
-
 [![Sidbin — Mirror Shade — claymation stop motion](../../images/character-sheets/sidbin/claymation-stop-motion.webp)](../../images/character-sheets/sidbin/claymation-stop-motion.webp)
 
 [![Sidbin — Mirror Shade — gothic](../../images/character-sheets/sidbin/gothic.webp)](../../images/character-sheets/sidbin/gothic.webp)
