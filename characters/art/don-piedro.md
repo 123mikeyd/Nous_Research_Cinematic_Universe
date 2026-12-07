@@ -8,8 +8,6 @@
 
 [![Don Piedro — Optional alternate art — claymation stop motion](../../images/character-sheets/don-piedro/claymation-stop-motion.webp)](../../images/character-sheets/don-piedro/claymation-stop-motion.webp)
 
-[![Don Piedro — Optional alternate art — disney](../../images/character-sheets/don-piedro/disney.webp)](../../images/character-sheets/don-piedro/disney.webp)
-
 [![Don Piedro — Optional alternate art — hyper realistic](../../images/character-sheets/don-piedro/hyper-realistic.webp)](../../images/character-sheets/don-piedro/hyper-realistic.webp)
 
 [![Don Piedro — Optional alternate art — ink pen sketch](../../images/character-sheets/don-piedro/ink-pen-sketch.webp)](../../images/character-sheets/don-piedro/ink-pen-sketch.webp)
