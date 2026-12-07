@@ -10,8 +10,6 @@
 
 [![Suzu — gothic](../../images/character-sheets/suzu/gothic.webp)](../../images/character-sheets/suzu/gothic.webp)
 
-[![Suzu — hyper realistic](../../images/character-sheets/suzu/hyper-realistic.webp)](../../images/character-sheets/suzu/hyper-realistic.webp)
-
 [![Suzu — ink pen sketch](../../images/character-sheets/suzu/ink-pen-sketch.webp)](../../images/character-sheets/suzu/ink-pen-sketch.webp)
 
 [![Suzu — mecha](../../images/character-sheets/suzu/mecha.webp)](../../images/character-sheets/suzu/mecha.webp)
