@@ -8,11 +8,7 @@
 
 [![Teknium — Chess themed alternate — pose and expression sheet](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)
 
-[![Teknium — Chibi](../../images/character-sheets/teknium/chibi.webp)](../../images/character-sheets/teknium/chibi.webp)
-
 [![Teknium — Mecha](../../images/character-sheets/teknium/mecha.webp)](../../images/character-sheets/teknium/mecha.webp)
-
-[![Teknium — Punk](../../images/character-sheets/teknium/punk.webp)](../../images/character-sheets/teknium/punk.webp)
 
 [![Teknium — Artwork](../../images/character-sheets/teknium/chess-themed-pose-expression.png)](../../images/character-sheets/teknium/chess-themed-pose-expression.png)
 
