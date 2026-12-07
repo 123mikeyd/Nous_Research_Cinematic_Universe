@@ -2,8 +2,6 @@
 
 [← All characters](../../README.md)
 
-[![Sahil — Primary reference](../../images/character-sheets/sahil/anime.webp)](../../images/character-sheets/sahil/anime.webp)
-
 [![Sahil — chibi](../../images/character-sheets/sahil/chibi.webp)](../../images/character-sheets/sahil/chibi.webp)
 
 [![Sahil — claymation stop motion](../../images/character-sheets/sahil/claymation-stop-motion.webp)](../../images/character-sheets/sahil/claymation-stop-motion.webp)
