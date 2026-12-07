@@ -8,10 +8,6 @@
 
 [![Tinuviel — The Starry Wanderer — chibi](../../images/character-sheets/tinuviel/chibi.webp)](../../images/character-sheets/tinuviel/chibi.webp)
 
-[![Tinuviel — The Starry Wanderer — claymation stop motion](../../images/character-sheets/tinuviel/claymation-stop-motion.webp)](../../images/character-sheets/tinuviel/claymation-stop-motion.webp)
-
-[![Tinuviel — The Starry Wanderer — gothic](../../images/character-sheets/tinuviel/gothic.webp)](../../images/character-sheets/tinuviel/gothic.webp)
-
 [![Tinuviel — The Starry Wanderer — hyper realistic](../../images/character-sheets/tinuviel/hyper-realistic.webp)](../../images/character-sheets/tinuviel/hyper-realistic.webp)
 
 [![Tinuviel — The Starry Wanderer — ink pen sketch](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)
