@@ -1,0 +1,43 @@
+# Gille
+
+[Characters](../README.md) · [Art Department](../../Art-Department/README.md) · [Home](../../README.md)
+
+Gille handles support threads for the team.
+
+## Design references
+
+[![Gille — anime](references/anime.webp)](references/anime.webp)
+
+[![Gille — chibi](references/chibi.webp)](references/chibi.webp)
+
+[![Gille — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
+
+[![Gille — gothic](references/gothic.webp)](references/gothic.webp)
+
+[![Gille — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
+
+[![Gille — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
+
+[![Gille — mecha](references/mecha.webp)](references/mecha.webp)
+
+## 00:29 — Night drive
+
+In the video source, Gille drives a compact olive-green utility truck at night through a mountain landscape. Visible design anchors:
+
+- Dark knit beanie
+- Short dark beard
+- Dark jacket
+- Compact olive-green utility truck
+
+## 00:37–00:39 — Coffee delivery
+
+Gille brings a red insulated coffee thermos to CoffeeBlender outside a vehicle or trailer. The scene is retained as a support/helping moment.
+
+Gille’s title, detailed backstory, equipment, icon, character-sheet design, and other lore remain unestablished.
+
+## Shared appearance
+
+[Coffee delivery with CoffeeBlender](../../Art-Department/Arts-Bro/Appearances/coffee-delivery.md).
+
+[Credits](../../CREDITS.md)
+

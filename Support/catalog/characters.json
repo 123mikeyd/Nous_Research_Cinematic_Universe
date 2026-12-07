@@ -1,0 +1,1025 @@
+{
+  "characters": [
+    {
+      "id": "adolan",
+      "name": "adolan",
+      "profile": "Characters/Adolan/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Adolan/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Adolan/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Adolan/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Adolan/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "artsbro",
+      "name": "ArtsBro",
+      "aliases": [
+        "Arts Bro"
+      ],
+      "profile": "Characters/ArtsBro/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/ArtsBro/references/artsbro-masked-full-body.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/ArtsBro/references/artsbro-mask-details.png",
+          "label": "Artwork"
+        }
+      ]
+    },
+    {
+      "id": "coffeeblender",
+      "name": "CoffeeBlender",
+      "aliases": [
+        "Coffee Blender"
+      ],
+      "profile": "Characters/CoffeeBlender/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/CoffeeBlender/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/CoffeeBlender/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "cthulhu",
+      "name": "Cthulhu",
+      "profile": "Characters/Cthulhu/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Cthulhu/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Cthulhu/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Cthulhu/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Cthulhu/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Cthulhu/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "doge-man",
+      "name": "Doge Man",
+      "aliases": [
+        "123mikeyD",
+        "123mikeyd",
+        "Super Shiba",
+        "Dogeman"
+      ],
+      "profile": "Characters/Doge-Man/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Doge-Man/references/doge-man-anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/doge-man-chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/doge-man-claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/doge-man-hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/123mikeyd-anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/123mikeyd-chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/123mikeyd-claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Doge-Man/references/123mikeyd-hyper-realistic.webp",
+          "label": "hyper realistic"
+        }
+      ]
+    },
+    {
+      "id": "don-piedro",
+      "name": "Don Piedro",
+      "profile": "Characters/Don-Piedro/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Don-Piedro/references/anime.webp",
+          "label": "Optional alternate art — anime"
+        },
+        {
+          "preview": "Characters/Don-Piedro/references/chibi.webp",
+          "label": "Optional alternate art — chibi"
+        },
+        {
+          "preview": "Characters/Don-Piedro/references/claymation-stop-motion.webp",
+          "label": "Optional alternate art — claymation stop motion"
+        },
+        {
+          "preview": "Characters/Don-Piedro/references/hyper-realistic.webp",
+          "label": "Optional alternate art — hyper realistic"
+        },
+        {
+          "preview": "Characters/Don-Piedro/references/ink-pen-sketch.webp",
+          "label": "Optional alternate art — ink pen sketch"
+        },
+        {
+          "preview": "Characters/Don-Piedro/references/mecha.webp",
+          "label": "Optional alternate art — mecha"
+        }
+      ]
+    },
+    {
+      "id": "drahcir-rahl",
+      "name": "drahcir_rahl",
+      "aliases": [
+        "rahlquist",
+        "The IT Juggernaut"
+      ],
+      "profile": "Characters/drahcir_rahl/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/drahcir_rahl/references/drahcir-rahl.png",
+          "label": "Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "ee-dd",
+      "name": "ee.dd",
+      "profile": "Characters/ee.dd/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/ee.dd/references/ee-dd-landscape.png",
+          "label": "Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "emozilla",
+      "name": "Emo / Emozilla",
+      "aliases": [
+        "Emo",
+        "Emozilla",
+        "Jeffrey Quesnelle",
+        "Jeffrey Quesnelle / Emozilla"
+      ],
+      "profile": "Characters/Emozilla/README.md",
+      "selected_references": []
+    },
+    {
+      "id": "fatcat",
+      "name": "FatCat",
+      "profile": "Characters/FatCat/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/FatCat/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/FatCat/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/FatCat/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/FatCat/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/FatCat/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/FatCat/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/FatCat/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "fleety",
+      "name": "Fleety13",
+      "profile": "Characters/Fleety13/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Fleety13/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Fleety13/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Fleety13/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Fleety13/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Fleety13/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        }
+      ]
+    },
+    {
+      "id": "ggb",
+      "name": "GGB — Gummy Bee",
+      "profile": "Characters/GGB/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/GGB/references/ggb-reference-02.png",
+          "label": "Gummy Bee — Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "gille",
+      "name": "Gille",
+      "profile": "Characters/Gille/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Gille/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Gille/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Gille/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Gille/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Gille/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Gille/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Gille/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "gottz",
+      "name": "Gottz",
+      "profile": "Characters/Gottz/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Gottz/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Gottz/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Gottz/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Gottz/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Gottz/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Gottz/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Gottz/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "heartbreaker",
+      "name": "Heartbreaker / Brooklyn",
+      "aliases": [
+        "Heartbreaker",
+        "Brooklyn",
+        "Brooklyn / Heartbreaker"
+      ],
+      "profile": "Support/preserved/characters/heartbreaker.md",
+      "selected_references": [],
+      "publication_hold": true
+    },
+    {
+      "id": "hermes-user-123321",
+      "name": "Hermes User 123321",
+      "profile": "Characters/Hermes-User-123321/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Hermes-User-123321/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Hermes-User-123321/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Hermes-User-123321/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Hermes-User-123321/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Hermes-User-123321/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "isneezekittens",
+      "name": "I Sneeze Kittens",
+      "profile": "Characters/I-Sneeze-Kittens/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/isneezekittens-character-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/I-Sneeze-Kittens/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "mephisto",
+      "name": "Mephisto",
+      "profile": "Characters/Mephisto/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Mephisto/references/mephisto-snow-portrait.png",
+          "label": "Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "mgf-654",
+      "name": "MGF.654",
+      "profile": "Characters/MGF-654/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/MGF-654/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/MGF-654/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/MGF-654/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/MGF-654/references/disney.webp",
+          "label": "disney"
+        },
+        {
+          "preview": "Characters/MGF-654/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/MGF-654/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/MGF-654/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/MGF-654/references/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "Characters/MGF-654/references/rick-and-morty.webp",
+          "label": "rick and morty"
+        }
+      ]
+    },
+    {
+      "id": "noctis",
+      "name": "Noctis",
+      "profile": "Characters/Noctis/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Noctis/references/noctis-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Noctis/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Noctis/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Noctis/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Noctis/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Noctis/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Noctis/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Noctis/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "nous-girl",
+      "name": "Nous Girl",
+      "aliases": [
+        "NousGirl"
+      ],
+      "profile": "Characters/Nous-Girl/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Nous-Girl/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/nous-girl-concept-studies.png",
+          "label": "Artwork"
+        },
+        {
+          "preview": "Characters/Nous-Girl/references/nous-girl-headphone-expression-studies.png",
+          "label": "Artwork"
+        }
+      ]
+    },
+    {
+      "id": "quark2world",
+      "name": "quark2world",
+      "aliases": [
+        "Quark",
+        "quark2world",
+        "Quark2World",
+        "amglolification"
+      ],
+      "profile": "Characters/Quark2world/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Quark2world/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Quark2world/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Quark2world/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Quark2world/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Quark2world/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Quark2world/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Quark2world/references/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "Characters/Quark2world/references/quark2world-sheet.png",
+          "label": "Artwork"
+        }
+      ]
+    },
+    {
+      "id": "realtimeuk",
+      "name": "realtimeuk",
+      "profile": "Characters/realtimeuk/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/realtimeuk/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/realtimeuk/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/realtimeuk/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/realtimeuk/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/realtimeuk/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/realtimeuk/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "sahil",
+      "name": "Sahil",
+      "profile": "Characters/Sahil/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Sahil/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Sahil/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Sahil/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Sahil/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/Sahil/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Sahil/references/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "Characters/Sahil/references/samurai.webp",
+          "label": "samurai"
+        }
+      ]
+    },
+    {
+      "id": "salt555",
+      "name": "salt555",
+      "profile": "Characters/salt555/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/salt555/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/salt555/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/salt555/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/salt555/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/salt555/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/salt555/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/salt555/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "scary-jerry",
+      "name": "Scary Jerry",
+      "aliases": [
+        "ScaryJerry"
+      ],
+      "profile": "Characters/Scary-Jerry/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Scary-Jerry/references/scary-jerry-turnaround.png",
+          "label": "Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "shawncleta",
+      "name": "shawncleta",
+      "aliases": [
+        "Shawn Cleta"
+      ],
+      "profile": "Characters/shawncleta/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/shawncleta/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/shawncleta/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/shawncleta/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/shawncleta/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "sidbin",
+      "name": "Sidbin — Mirror Shade",
+      "profile": "Characters/Sidbin/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Sidbin/references/sidbin-sheet.png",
+          "label": "Mirror Shade — Primary reference"
+        },
+        {
+          "preview": "Characters/Sidbin/references/anime.webp",
+          "label": "Mirror Shade — anime"
+        },
+        {
+          "preview": "Characters/Sidbin/references/claymation-stop-motion.webp",
+          "label": "Mirror Shade — claymation stop motion"
+        },
+        {
+          "preview": "Characters/Sidbin/references/gothic.webp",
+          "label": "Mirror Shade — gothic"
+        },
+        {
+          "preview": "Characters/Sidbin/references/hyper-realistic.webp",
+          "label": "Mirror Shade — hyper realistic"
+        },
+        {
+          "preview": "Characters/Sidbin/references/ink-pen-sketch.webp",
+          "label": "Mirror Shade — ink pen sketch"
+        },
+        {
+          "preview": "Characters/Sidbin/references/mecha.webp",
+          "label": "Mirror Shade — mecha"
+        }
+      ]
+    },
+    {
+      "id": "sudo-nightwing",
+      "name": "sudo-nightwing",
+      "profile": "Characters/sudo-nightwing/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/sudo-nightwing/references/anime.webp",
+          "label": "Primary reference"
+        }
+      ]
+    },
+    {
+      "id": "suzu",
+      "name": "Suzu",
+      "profile": "Characters/Suzu/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Suzu/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Suzu/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Suzu/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Suzu/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Suzu/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Suzu/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "tdamre",
+      "name": "tdamre",
+      "profile": "Characters/tdamre/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/tdamre/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/tdamre/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/tdamre/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/tdamre/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/tdamre/references/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "Characters/tdamre/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/tdamre/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "teknium",
+      "name": "Teknium",
+      "profile": "Characters/Teknium/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Teknium/references/anime.webp",
+          "label": "Anime"
+        },
+        {
+          "preview": "Characters/Teknium/references/mecha.webp",
+          "label": "Mecha"
+        },
+        {
+          "preview": "Characters/Teknium/references/chess-themed-pose-expression.png",
+          "label": "Artwork"
+        }
+      ]
+    },
+    {
+      "id": "tinuviel",
+      "name": "Tinuviel — The Starry Wanderer",
+      "profile": "Characters/Tinuviel/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Tinuviel/references/tinuviel-sheet.png",
+          "label": "The Starry Wanderer — Primary reference"
+        },
+        {
+          "preview": "Characters/Tinuviel/references/anime.webp",
+          "label": "The Starry Wanderer — anime"
+        },
+        {
+          "preview": "Characters/Tinuviel/references/chibi.webp",
+          "label": "The Starry Wanderer — chibi"
+        },
+        {
+          "preview": "Characters/Tinuviel/references/hyper-realistic.webp",
+          "label": "The Starry Wanderer — hyper realistic"
+        },
+        {
+          "preview": "Characters/Tinuviel/references/ink-pen-sketch.webp",
+          "label": "The Starry Wanderer — ink pen sketch"
+        }
+      ]
+    },
+    {
+      "id": "tunacookie",
+      "name": "TunaCookie",
+      "profile": "Characters/TunaCookie/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/TunaCookie/references/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/TunaCookie/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/TunaCookie/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/TunaCookie/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/TunaCookie/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/TunaCookie/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "turbo-fit",
+      "name": "Sovthpaw",
+      "aliases": [
+        "TurboFit",
+        "Turbofit",
+        "Sovthpaw",
+        "Turbo Fit",
+        "Sovthpaw / Turbo Fit"
+      ],
+      "profile": "Characters/Sovthpaw/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Sovthpaw/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Sovthpaw/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Sovthpaw/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Sovthpaw/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "witcheer",
+      "name": "Witcheer",
+      "profile": "Characters/Witcheer/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Witcheer/references/witcheer-character-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Witcheer/references/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "Characters/Witcheer/references/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "Characters/Witcheer/references/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "Characters/Witcheer/references/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "Characters/Witcheer/references/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "Characters/Witcheer/references/mecha.webp",
+          "label": "mecha"
+        }
+      ]
+    }
+  ],
+  "retired_pages": []
+}
