@@ -4,8 +4,6 @@
 
 [![Teknium — Anime](../../images/character-sheets/teknium/anime.webp)](../../images/character-sheets/teknium/anime.webp)
 
-[![Teknium — Chess themed alternate — pose and expression sheet](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)
-
 [![Teknium — Mecha](../../images/character-sheets/teknium/mecha.webp)](../../images/character-sheets/teknium/mecha.webp)
 
 [![Teknium — Artwork](../../images/character-sheets/teknium/chess-themed-pose-expression.png)](../../images/character-sheets/teknium/chess-themed-pose-expression.png)
