@@ -10,15 +10,11 @@
 
 [![Witcheer — claymation stop motion](../../images/character-sheets/witcheer/claymation-stop-motion.webp)](../../images/character-sheets/witcheer/claymation-stop-motion.webp)
 
-[![Witcheer — disney](../../images/character-sheets/witcheer/disney.webp)](../../images/character-sheets/witcheer/disney.webp)
-
 [![Witcheer — gothic](../../images/character-sheets/witcheer/gothic.webp)](../../images/character-sheets/witcheer/gothic.webp)
 
 [![Witcheer — ink pen sketch](../../images/character-sheets/witcheer/ink-pen-sketch.webp)](../../images/character-sheets/witcheer/ink-pen-sketch.webp)
 
 [![Witcheer — mecha](../../images/character-sheets/witcheer/mecha.webp)](../../images/character-sheets/witcheer/mecha.webp)
-
-[![Witcheer — rick and morty](../../images/character-sheets/witcheer/rick-and-morty.webp)](../../images/character-sheets/witcheer/rick-and-morty.webp)
 
 <details>
 <summary>Profile & credits</summary>
