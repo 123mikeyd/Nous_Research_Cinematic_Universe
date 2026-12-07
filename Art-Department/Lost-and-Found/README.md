@@ -2,7 +2,7 @@
 
 [Art Department](../README.md) · [Home](../../README.md)
 
-Artwork whose creator credit is not yet established. Titles describe the pieces; they do not identify the artist.
+A little of mine, a little of theirs, and a few things left unlisted. Lost and Found is a collection for wandering, discovering, and enjoying.
 
 ## Mission control
 
