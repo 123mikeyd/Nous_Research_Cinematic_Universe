@@ -6,6 +6,7 @@ One alphabetical cast. Every name opens a readable profile; downloads are option
 
 - [adolan](./adolan.md) — adolan
 - [ArtsBro](./artsbro.md) — Arts Bro, artsbro, ArtsBro
+- [CoffeeBlender](./coffeeblender.md) — Coffee Blender
 - [Cthulhu](./cthulhu.md) — cthulhu, Cthulhu
 - [Doge Man](./doge-man.md) — 123mikeyD, 123mikeyd, Super Shiba, Dogeman, doge-man, Doge Man
 - [Don Piedro](./don-piedro.md) — don-piedro, Don Piedro
@@ -15,9 +16,8 @@ One alphabetical cast. Every name opens a readable profile; downloads are option
 - [FatCat](./fatcat.md) — fatcat, FatCat
 - [Fleety13](./fleety.md) — fleety, Fleety13
 - [GGB — Gummy Bee](./ggb.md) — ggb, GGB — Gummy Bee
-- [Gille & CoffeeBlender](./gille-and-coffeeblender.md) — Coffee Blender, coffeeblender, gille, Gille
+- [Gille](./gille.md)
 - [Gottz](./gottz.md) — gottz, Gottz
-- [Heartbreaker / Brooklyn](./heartbreaker.md) — Heartbreaker, Brooklyn, Brooklyn / Heartbreaker, heartbreaker, Heartbreaker / Brooklyn
 - [Hermes User 123321](./hermes-user-123321.md) — hermes-user-123321, Hermes User 123321
 - [I Sneeze Kittens](./isneezekittens.md) — isneezekittens, I Sneeze Kittens
 - [Mephisto](./mephisto.md) — mephisto, Mephisto
@@ -39,3 +39,4 @@ One alphabetical cast. Every name opens a readable profile; downloads are option
 - [Tinuviel — The Starry Wanderer](./tinuviel.md) — tinuviel, Tinuviel — The Starry Wanderer
 - [TunaCookie](./tunacookie.md) — tunacookie, TunaCookie
 - [Witcheer](./witcheer.md) — witcheer, Witcheer
+

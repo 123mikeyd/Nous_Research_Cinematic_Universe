@@ -6,6 +6,7 @@ Choose a name for all its art and sheets.
 
 - [adolan](characters/art/adolan.md)
 - [ArtsBro](characters/art/artsbro.md)
+- [CoffeeBlender](characters/art/coffeeblender.md)
 - [Cthulhu](characters/art/cthulhu.md)
 - [Doge Man](characters/art/doge-man.md)
 - [Don Piedro](characters/art/don-piedro.md)
@@ -15,9 +16,8 @@ Choose a name for all its art and sheets.
 - [FatCat](characters/art/fatcat.md)
 - [Fleety13](characters/art/fleety.md)
 - [GGB — Gummy Bee](characters/art/ggb.md)
-- [Gille & CoffeeBlender](characters/art/gille-and-coffeeblender.md)
+- [Gille](characters/art/gille.md)
 - [Gottz](characters/art/gottz.md)
-- [Heartbreaker / Brooklyn](characters/art/heartbreaker.md)
 - [Hermes User 123321](characters/art/hermes-user-123321.md)
 - [I Sneeze Kittens](characters/art/isneezekittens.md)
 - [Mephisto](characters/art/mephisto.md)
