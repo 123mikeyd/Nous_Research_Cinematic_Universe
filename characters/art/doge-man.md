@@ -2,8 +2,6 @@
 
 [← All characters](../../README.md)
 
-[![Doge Man — Primary reference](../../images/doge-man-model-preview.png)](../../images/doge-man-model-preview.png)
-
 [![Doge Man — anime](../../images/character-sheets/doge-man/anime.webp)](../../images/character-sheets/doge-man/anime.webp)
 
 [![Doge Man — chibi](../../images/character-sheets/doge-man/chibi.webp)](../../images/character-sheets/doge-man/chibi.webp)
