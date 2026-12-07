@@ -22,10 +22,6 @@
 
 [![Doge Man — hyper realistic](../../images/character-sheets/123mikeyd/hyper-realistic.webp)](../../images/character-sheets/123mikeyd/hyper-realistic.webp)
 
-[![Doge Man — ink pen sketch](../../images/character-sheets/123mikeyd/ink-pen-sketch.webp)](../../images/character-sheets/123mikeyd/ink-pen-sketch.webp)
-
-[![Doge Man — mecha](../../images/character-sheets/123mikeyd/mecha.webp)](../../images/character-sheets/123mikeyd/mecha.webp)
-
 <details>
 <summary>Profile & credits</summary>
 
