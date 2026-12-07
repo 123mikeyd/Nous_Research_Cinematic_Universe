@@ -2,6 +2,8 @@
 
 [Characters](../README.md) · [Art Department](../../Art-Department/README.md) · [Home](../../README.md)
 
+Gille is a friendly night-shift delivery man who gets it done when no one else will. A good man you can count on, even through the long nights.
+
 Gille handles support threads for the team.
 
 ## Design references
@@ -33,7 +35,7 @@ In the video source, Gille drives a compact olive-green utility truck at night t
 
 Gille brings a red insulated coffee thermos to CoffeeBlender outside a vehicle or trailer. The scene is retained as a support/helping moment.
 
-Gille’s title, detailed backstory, equipment, icon, character-sheet design, and other lore remain unestablished.
+Gille’s detailed backstory, equipment, icon, character-sheet design, and other lore remain unestablished.
 
 ## Shared appearance
 
