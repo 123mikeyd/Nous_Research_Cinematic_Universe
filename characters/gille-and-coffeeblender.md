@@ -2,7 +2,7 @@
 
 [All Nous characters](./README.md) · [Gille](./gille.md) · [CoffeeBlender](./coffeeblender.md)
 
-![CoffeeBlender and Gille during the thermos handoff](../images/coffeeblender-and-gille-thermos.png)
+[Art Department — Arts Bro](../artists/artsbro.md)
 
 ## Coffee delivery
 

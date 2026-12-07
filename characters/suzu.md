@@ -1,5 +1,23 @@
 # Suzu
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Suzu — Primary reference](../images/character-sheets/suzu/anime.webp)](../images/character-sheets/suzu/anime.webp)
+
+[![Suzu — chibi](../images/character-sheets/suzu/chibi.webp)](../images/character-sheets/suzu/chibi.webp)
+
+[![Suzu — claymation stop motion](../images/character-sheets/suzu/claymation-stop-motion.webp)](../images/character-sheets/suzu/claymation-stop-motion.webp)
+
+[![Suzu — gothic](../images/character-sheets/suzu/gothic.webp)](../images/character-sheets/suzu/gothic.webp)
+
+[![Suzu — ink pen sketch](../images/character-sheets/suzu/ink-pen-sketch.webp)](../images/character-sheets/suzu/ink-pen-sketch.webp)
+
+[![Suzu — mecha](../images/character-sheets/suzu/mecha.webp)](../images/character-sheets/suzu/mecha.webp)
+
+## About
+
 > **“She might be Nous Girl’s older sister who is somehow smaller than her, but we cannot be sure.”**
 
 ## Provisional description
@@ -20,3 +38,4 @@ Suzu appears in [“Thank You Nous Research” by Arts Bro](../music-videos/than
 ## Deliberate unknowns
 
 The archive does **not** currently establish Suzu’s role, affiliation, abilities, team membership, exact relationship to Nous Girl, detailed lore, or character-sheet design. Those details should be added only when confirmed.
+

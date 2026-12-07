@@ -1,6 +1,25 @@
 # I Sneeze Kittens
 
-![I Sneeze Kittens character reference sheet](../images/isneezekittens-character-sheet.png)
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![I Sneeze Kittens — Primary reference](../images/isneezekittens-character-sheet.png)](../images/isneezekittens-character-sheet.png)
+
+[![I Sneeze Kittens — anime](../images/character-sheets/isneezekittens/anime.webp)](../images/character-sheets/isneezekittens/anime.webp)
+
+[![I Sneeze Kittens — chibi](../images/character-sheets/isneezekittens/chibi.webp)](../images/character-sheets/isneezekittens/chibi.webp)
+
+[![I Sneeze Kittens — claymation stop motion](../images/character-sheets/isneezekittens/claymation-stop-motion.webp)](../images/character-sheets/isneezekittens/claymation-stop-motion.webp)
+
+[![I Sneeze Kittens — gothic](../images/character-sheets/isneezekittens/gothic.webp)](../images/character-sheets/isneezekittens/gothic.webp)
+
+[![I Sneeze Kittens — ink pen sketch](../images/character-sheets/isneezekittens/ink-pen-sketch.webp)](../images/character-sheets/isneezekittens/ink-pen-sketch.webp)
+
+[![I Sneeze Kittens — mecha](../images/character-sheets/isneezekittens/mecha.webp)](../images/character-sheets/isneezekittens/mecha.webp)
+
+
+## About
 
 > **Community member — character reference and confirmed video appearance**
 
@@ -34,8 +53,6 @@ The sheet labels Moxie’s expressions **Neutral / Alert**, **Sleepy (Eyes Close
 
 ## Confirmed video appearance
 
-![I Sneeze Kittens with realtimeuk at the card table](../images/isneezekittens-and-realtimeuk-card-table.png)
-
 I Sneeze Kittens appears in [*Thank You Nous Research*](../music-videos/thank-you-nous-research-arts-bro.md), playing cards with **realtimeuk** around **00:33–00:35**.
 
 ## Reported details
@@ -49,3 +66,6 @@ I Sneeze Kittens appears in [*Thank You Nous Research*](../music-videos/thank-yo
 - Supplied I Sneeze Kittens character reference sheet
 - [*Thank You Nous Research*](https://youtu.be/9RJHcYCGLmQ)
 - [*I Sneeze Kittens*](https://youtu.be/8akpNknnhnA)
+
+
+[Film artwork — Arts Bro](../artists/artsbro.md)

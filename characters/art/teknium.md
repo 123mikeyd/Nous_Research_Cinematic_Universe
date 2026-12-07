@@ -1,16 +1,6 @@
 # Teknium
 
-[← All characters](../../README.md)
+[Character profile and sheets](../teknium.md)
 
-[![Teknium — Anime](../../images/character-sheets/teknium/anime.webp)](../../images/character-sheets/teknium/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Teknium — Mecha](../../images/character-sheets/teknium/mecha.webp)](../../images/character-sheets/teknium/mecha.webp)
-
-[![Teknium — Artwork](../../images/character-sheets/teknium/chess-themed-pose-expression.png)](../../images/character-sheets/teknium/chess-themed-pose-expression.png)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../teknium.md)
-
-</details>

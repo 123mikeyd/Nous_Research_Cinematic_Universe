@@ -1,12 +1,6 @@
 # ee.dd
 
-[← All characters](../../README.md)
+[Character profile and sheets](../ee-dd.md)
 
-[![ee.dd — Primary reference](../../images/ee-dd-landscape.png)](../../images/ee-dd-landscape.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../ee-dd.md)
-
-</details>

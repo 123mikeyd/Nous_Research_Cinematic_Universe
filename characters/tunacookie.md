@@ -1,10 +1,24 @@
 # TunaCookie
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![TunaCookie — Primary reference](../images/character-sheets/tunacookie/anime.webp)](../images/character-sheets/tunacookie/anime.webp)
+
+[![TunaCookie — chibi](../images/character-sheets/tunacookie/chibi.webp)](../images/character-sheets/tunacookie/chibi.webp)
+
+[![TunaCookie — claymation stop motion](../images/character-sheets/tunacookie/claymation-stop-motion.webp)](../images/character-sheets/tunacookie/claymation-stop-motion.webp)
+
+[![TunaCookie — gothic](../images/character-sheets/tunacookie/gothic.webp)](../images/character-sheets/tunacookie/gothic.webp)
+
+[![TunaCookie — ink pen sketch](../images/character-sheets/tunacookie/ink-pen-sketch.webp)](../images/character-sheets/tunacookie/ink-pen-sketch.webp)
+
+[![TunaCookie — mecha](../images/character-sheets/tunacookie/mecha.webp)](../images/character-sheets/tunacookie/mecha.webp)
+
+## About
+
 **Archive:** Nous
-
-![TunaCookie character sheet](../images/character-sheets/tunacookie/anime.webp)
-
-[Browse all character sheets](./sheets/tunacookie.md) · [All characters](./README.md)
 
 ## Character reference
 
@@ -15,3 +29,4 @@ Story roles, affiliations, powers, and relationships remain open unless separate
 ## Confirmed video appearance
 
 Tunacookie is one of the go-kart racers passed by Don Piedro around **01:08** in [Thank You Nous Research](../music-videos/thank-you-nous-research-arts-bro.md), alongside GottZ.
+

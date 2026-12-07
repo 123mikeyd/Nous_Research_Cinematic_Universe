@@ -1,8 +1,14 @@
 # GGB — Gummy Bee
 
-**Nous**
+[← Characters](./README.md) · [Art Department](../artists/README.md)
 
-![GGB waking beside the riverbank](../images/ggb-reference-02.png)
+## Character sheets
+
+[![GGB — Gummy Bee — Gummy Bee — Primary reference](../images/ggb-reference-02.png)](../images/ggb-reference-02.png)
+
+## About
+
+**Nous**
 
 > **Confirmed canon:** GGB is a magical gummy bee. Gummy bees supply ample amounts of goo that promotes botanical growth.
 
@@ -23,3 +29,4 @@ Watch [*GGB Introduction* on YouTube](https://youtu.be/YSkovtkyOmg).
 ## Deliberate unknowns
 
 GGB's hive, origin, affiliations, and the full limits of gummy-bee magic are not yet documented.
+

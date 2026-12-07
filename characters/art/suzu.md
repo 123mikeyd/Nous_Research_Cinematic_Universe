@@ -1,22 +1,6 @@
 # Suzu
 
-[← All characters](../../README.md)
+[Character profile and sheets](../suzu.md)
 
-[![Suzu — Primary reference](../../images/character-sheets/suzu/anime.webp)](../../images/character-sheets/suzu/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Suzu — chibi](../../images/character-sheets/suzu/chibi.webp)](../../images/character-sheets/suzu/chibi.webp)
-
-[![Suzu — claymation stop motion](../../images/character-sheets/suzu/claymation-stop-motion.webp)](../../images/character-sheets/suzu/claymation-stop-motion.webp)
-
-[![Suzu — gothic](../../images/character-sheets/suzu/gothic.webp)](../../images/character-sheets/suzu/gothic.webp)
-
-[![Suzu — ink pen sketch](../../images/character-sheets/suzu/ink-pen-sketch.webp)](../../images/character-sheets/suzu/ink-pen-sketch.webp)
-
-[![Suzu — mecha](../../images/character-sheets/suzu/mecha.webp)](../../images/character-sheets/suzu/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../suzu.md)
-
-</details>

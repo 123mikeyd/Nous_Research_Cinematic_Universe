@@ -1,12 +1,6 @@
 # drahcir_rahl
 
-[← All characters](../../README.md)
+[Character profile and sheets](../drahcir-rahl.md)
 
-[![drahcir_rahl — Primary reference](../../images/drahcir-rahl.png)](../../images/drahcir-rahl.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../drahcir-rahl.md)
-
-</details>

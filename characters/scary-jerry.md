@@ -1,8 +1,14 @@
 # Scary Jerry
 
-Also known as **ScaryJerry**.
+[← Characters](./README.md) · [Art Department](../artists/README.md)
 
-![Scary Jerry — uncropped character turnaround](../images/scary-jerry-turnaround.png)
+## Character sheets
+
+[![Scary Jerry — Primary reference](../images/scary-jerry-turnaround.png)](../images/scary-jerry-turnaround.png)
+
+## About
+
+Also known as **ScaryJerry**.
 
 ## Visual reference
 
@@ -14,4 +20,3 @@ Behind the skeletal grin, Scary Jerry is a helpful community member who enjoys h
 
 Character reference sheet included for archival reference; no reuse license is stated.
 
-[All Nous characters](./README.md) · [Content notice](../CONTENT-NOTICE.md)

@@ -1,12 +1,6 @@
 # Scary Jerry
 
-[← All characters](../../README.md)
+[Character profile and sheets](../scary-jerry.md)
 
-[![Scary Jerry — Primary reference](../../images/scary-jerry-turnaround.png)](../../images/scary-jerry-turnaround.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../scary-jerry.md)
-
-</details>

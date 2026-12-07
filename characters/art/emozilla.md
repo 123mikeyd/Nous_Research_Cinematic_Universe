@@ -1,10 +1,6 @@
 # Emo / Emozilla
 
-[← All characters](../../README.md)
+[Character profile and sheets](../emozilla.md)
 
-<details>
-<summary>Profile & credits</summary>
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[Original profile](../emozilla.md)
-
-</details>

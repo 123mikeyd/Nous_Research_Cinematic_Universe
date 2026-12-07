@@ -1,6 +1,6 @@
 # 🛡️ Hermes Agent Squad —
 
-![Squad Roster](../images/squad-roster.png)
+[Characters and design sheets](../characters/README.md) · [Art Department](../artists/README.md)
 
 ## Team Overview
 
@@ -42,15 +42,6 @@
 - **Allegiance:** Nous Research
 - [Full Profile →](../characters/turbo-fit.md)
 
-### 💕 Brooklyn (Heartbreaker)
-- **Title:** Open-Source Rebel
-- **Role:** Builder / Believer
-- **Weapon:** Nimble Wit & Open Tools
-- **Focus:** Community, Charm, Code, Design
-- **Signature Item:** Pink Laptop
-- **Allegiance:** Nous Research
-- [Full Profile →](../characters/heartbreaker.md)
-
 ### ⚡ Teknium
 - **Title:** Head Honcho
 - **Role:** Leader / Architect
@@ -89,7 +80,6 @@
 
 - **Winged H Emblem** — The squad's insignia, featured on signs and branding
 - **NR / Nous Research Logo** — The organizational allegiance
-- **Heart Icon** — Heartbreaker's symbol
 - **Eye Icon** — Sidbin's symbol
 - **Sun/Star Icon** — Tinuviel's symbol
 - **Guitar Pick Icon** — Sovthpaw's symbol

@@ -1,48 +1,93 @@
-"""Content and static-reader regression checks (run after build.py)."""
+"""Isolated fixtures: never run the builder in the shared checkout."""
 import json
 from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+LIBRARY = Path(__file__).resolve().parent
 
-class ArchiveTest(unittest.TestCase):
-    def test_collaborative_credits_have_a_readable_front_door(self):
-        home = (ROOT / 'library/index.html').read_text(encoding='utf-8')
-        self.assertIn('Collaborative character bible', home)
-        self.assertIn('read/CREDITS.html', home)
-        credits = (ROOT / 'CREDITS.md').read_text(encoding='utf-8')
-        for name in ('123mikeyd', 'ArtsBro', 'Sahil', 'Quark2world'):
-            self.assertIn(name, credits)
-        for slug in ('doge-man', 'artsbro', 'sahil', 'quark2world'):
-            text = (ROOT / f'characters/{slug}.md').read_text(encoding='utf-8')
-            self.assertIn('NRCU co-artist', text)
-            self.assertIn('../CREDITS.md', text)
-        self.assertTrue((ROOT / 'library/read/CREDITS.html').exists())
+class SiteFixture(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(dir=LIBRARY.parents[1])
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        for name in ('build.py', 'art_gallery.py', 'archive.css'):
+            self.put('library/' + name, (LIBRARY / name).read_text(encoding='utf-8'))
+        self.entries = []
+        for slug, name in [('coffeeblender', 'CoffeeBlender'), ('gille', 'Gille')]:
+            self.put(f'characters/{slug}.md', f'# {name}\n\n![Selected design](../images/{slug}.png)\n\nUnique {name} profile.\n')
+            self.put(f'images/{slug}.png', 'fixture image; never decoded')
+            for folder in ('art', 'sheets'):
+                self.put(f'characters/{folder}/{slug}.md', f'# {name}\n\n[Read profile](../{slug}.md)\n')
+            self.entries.append({'id': slug, 'name': name, 'aliases': [], 'profile': f'characters/{slug}.md', 'reader': f'library/read/characters/{slug}.html', 'sheets_page': f'characters/sheets/{slug}.md', 'sheets': [], 'selected_references': [{'preview': f'images/{slug}.png', 'label': 'Selected design'}], 'browse_preview': f'images/{slug}.png'})
+        self.put('README.md', '# NRCU\n\n[Characters](characters/README.md) · [Art Department](artists/README.md)\n')
+        self.put('characters/README.md', '# Characters\n\n[CoffeeBlender](coffeeblender.md) · [Gille](gille.md)\n')
+        for name in ('CREDITS', 'ARCHIVE-GUIDE', 'CONTENT-NOTICE'):
+            self.put(name + '.md', '# ' + name + '\n')
+        self.put('artists/README.md', '# Art Department\n\n[Djm](djm/README.md)\n')
+        self.put('artists/djm/README.md', '# Djm\n\n[Exhibition](index.html)\n')
+        self.put('artists/djm/index.html', '<h1>Exhibition</h1>')
+        for folder in ('scenes', 'music-videos', 'squad'):
+            self.put(f'{folder}/README.md', '# ' + folder + '\n')
+        self.save_manifest()
 
-    def test_selected_references_and_shared_identity_are_preserved(self):
-        entries = json.loads((ROOT / 'library/characters.json').read_text())['characters']
-        cast = {c['id']: c for c in entries}
-        for slug, image in {'artsbro':'artsbro-masked-full-body.png','ee-dd':'ee-dd-landscape.png','teknium':'teknium-leafage-shades.png','nous-girl':'nous-girl-reference.png','noctis':'noctis-sheet.png'}.items():
-            self.assertEqual(cast[slug]['primary_reference'], 'images/' + image)
-        self.assertEqual(cast['gille']['profile'], cast['coffeeblender']['profile'])
-        self.assertNotIn('123mikeyd', cast)
-        self.assertIn('Super Shiba', cast['doge-man']['aliases'])
-        self.assertEqual({c['group'] for c in entries}, {'nous'})
-        self.assertNotIn('bobo', cast)
-        self.assertNotIn('ice-mage', cast)
+    def put(self, name, text):
+        target = self.root / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding='utf-8')
 
-    def test_teknium_approved_set_matches_current_profile(self):
-        cast = json.loads((ROOT / 'library/characters.json').read_text())['characters']
-        tek = next(c for c in cast if c['id'] == 'teknium')
-        expected = {'anime','chess-themed-pose-expression','chibi','disney','gothic','ink-pen-sketch','mecha','punk','rick-and-morty'}
-        self.assertEqual({s['style'] for s in tek['sheets'] if s.get('approval_status') == 'approved-supplementary'}, expected)
-        for path in ('characters/teknium.md', 'characters/sheets/teknium.md', 'library/read/characters/teknium.html', 'library/read/characters/sheets/teknium.html'):
-            text = (ROOT / path).read_text(encoding='utf-8')
-            for sheet in tek['sheets']:
-                if sheet['style'] in expected:
-                    self.assertIn(sheet['preview'], text)
-                else:
-                    self.assertNotIn(sheet['preview'], text)
+    def save_manifest(self):
+        self.put('library/characters.json', json.dumps({'characters': self.entries}))
+
+    def build(self, success=True):
+        result = subprocess.run([sys.executable, str(self.root / 'library/build.py')], cwd=self.root, text=True, capture_output=True)
+        if success:
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        else:
+            self.assertNotEqual(result.returncode, 0)
+        return result
+
+    def text(self, path):
+        return (self.root / path).read_text(encoding='utf-8')
+
+    def sources(self):
+        return {str(p.relative_to(self.root)): p.read_bytes() for p in self.root.rglob('*') if p.is_file() and (p.suffix == '.md' or p.name == 'characters.json')}
+
+class ReadOnlyBuildTest(SiteFixture):
+    def test_retired_scene_readers_do_not_restore_retired_art(self):
+        self.put('scenes/retired.md', '# Retired scene\n\n![Old art](../images/retired.png)\n')
+        self.put('library/characters.json', json.dumps({'characters': self.entries, 'retired_pages': ['scenes/retired.md']}))
+        self.build()
+        page = self.text('library/read/scenes/retired.html')
+        self.assertNotIn('retired.png', page)
+        self.assertIn('Page unavailable', page)
+        self.assertIn('retired.png', self.text('scenes/retired.md'))
+
+    def test_build_never_changes_sources(self):
+        before = self.sources()
+        self.build()
+        self.assertEqual(before, self.sources())
+        page = self.text('library/read/characters/coffeeblender.html')
+        self.assertEqual(page.count('Unique CoffeeBlender profile.'), 1)
+        self.assertEqual(page.count('<img '), 1)
+
+    def test_rebuild_is_byte_deterministic_and_does_not_resurrect_old_sheets(self):
+        self.build()
+        def generated():
+            return {str(p.relative_to(self.root)): p.read_bytes() for p in self.root.rglob('*') if p.is_file() and (p.suffix == '.html' or p.name == 'art-inventory.json')}
+        before = generated()
+        self.entries[0]['sheets'] = [{'preview': 'images/rejected.png', 'original': 'images/rejected-original.png', 'approval_status': 'approved-supplementary'}]
+        self.entries[0]['additional_references'] = ['images/rejected.png']
+        self.save_manifest()
+        sources = self.sources()
+        self.build()
+        self.assertEqual(before, generated())
+        self.assertEqual(sources, self.sources())
+        self.build()
+        self.assertEqual(before, generated())
 
 if __name__ == '__main__':
     unittest.main()

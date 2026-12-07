@@ -1,26 +1,6 @@
 # Noctis
 
-[← All characters](../../README.md)
+[Character profile and sheets](../noctis.md)
 
-[![Noctis — Primary reference](../../images/noctis-sheet.png)](../../images/noctis-sheet.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Noctis — anime](../../images/character-sheets/noctis/anime.webp)](../../images/character-sheets/noctis/anime.webp)
-
-[![Noctis — chibi](../../images/character-sheets/noctis/chibi.webp)](../../images/character-sheets/noctis/chibi.webp)
-
-[![Noctis — claymation stop motion](../../images/character-sheets/noctis/claymation-stop-motion.webp)](../../images/character-sheets/noctis/claymation-stop-motion.webp)
-
-[![Noctis — gothic](../../images/character-sheets/noctis/gothic.webp)](../../images/character-sheets/noctis/gothic.webp)
-
-[![Noctis — hyper realistic](../../images/character-sheets/noctis/hyper-realistic.webp)](../../images/character-sheets/noctis/hyper-realistic.webp)
-
-[![Noctis — ink pen sketch](../../images/character-sheets/noctis/ink-pen-sketch.webp)](../../images/character-sheets/noctis/ink-pen-sketch.webp)
-
-[![Noctis — mecha](../../images/character-sheets/noctis/mecha.webp)](../../images/character-sheets/noctis/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../noctis.md)
-
-</details>

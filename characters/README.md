@@ -1,42 +1,41 @@
-# All Nous characters
+# Characters
 
-[← Archive home](../README.md) · [Search the visual library](../library/index.html)
+[← Home](../README.md) · [Art Department](../artists/README.md)
 
-One alphabetical cast. Every name opens a readable profile; downloads are optional. Doge Man, Super Shiba and 123mikeyD are one character.
+Each character’s profile and design sheets are together on one page.
 
-- [adolan](./adolan.md) — adolan
-- [ArtsBro](./artsbro.md) — Arts Bro, artsbro, ArtsBro
-- [CoffeeBlender](./coffeeblender.md) — Coffee Blender
-- [Cthulhu](./cthulhu.md) — cthulhu, Cthulhu
-- [Doge Man](./doge-man.md) — 123mikeyD, 123mikeyd, Super Shiba, Dogeman, doge-man, Doge Man
-- [Don Piedro](./don-piedro.md) — don-piedro, Don Piedro
-- [drahcir_rahl](./drahcir-rahl.md) — rahlquist, The IT Juggernaut, drahcir-rahl, drahcir_rahl
-- [ee.dd](./ee-dd.md) — ee-dd, ee.dd
-- [Emo / Emozilla](./emozilla.md) — Emo, Emozilla, Jeffrey Quesnelle, Jeffrey Quesnelle / Emozilla, emozilla, Emo / Emozilla
-- [FatCat](./fatcat.md) — fatcat, FatCat
-- [Fleety13](./fleety.md) — fleety, Fleety13
-- [GGB — Gummy Bee](./ggb.md) — ggb, GGB — Gummy Bee
+- [adolan](./adolan.md)
+- [ArtsBro](./artsbro.md)
+- [CoffeeBlender](./coffeeblender.md)
+- [Cthulhu](./cthulhu.md)
+- [Doge Man](./doge-man.md)
+- [Don Piedro](./don-piedro.md)
+- [drahcir_rahl](./drahcir-rahl.md)
+- [ee.dd](./ee-dd.md)
+- [Emo / Emozilla](./emozilla.md)
+- [FatCat](./fatcat.md)
+- [Fleety13](./fleety.md)
+- [GGB — Gummy Bee](./ggb.md)
 - [Gille](./gille.md)
-- [Gottz](./gottz.md) — gottz, Gottz
-- [Hermes User 123321](./hermes-user-123321.md) — hermes-user-123321, Hermes User 123321
-- [I Sneeze Kittens](./isneezekittens.md) — isneezekittens, I Sneeze Kittens
-- [Mephisto](./mephisto.md) — mephisto, Mephisto
-- [MGF.654](./mgf-654.md) — mgf-654, MGF.654
-- [Noctis](./noctis.md) — noctis, Noctis
-- [Nous Girl](./nous-girl.md) — NousGirl, nous-girl, Nous Girl
-- [quark2world](./quark2world.md) — Quark, quark2world, Quark2World, amglolification
-- [realtimeuk](./realtimeuk.md) — realtimeuk
-- [Sahil](./sahil.md) — sahil, Sahil
-- [salt555](./salt555.md) — salt555
-- [Scary Jerry](./scary-jerry.md) — ScaryJerry, scary-jerry, Scary Jerry
-- [shawncleta](./shawncleta.md) — Shawn Cleta, shawncleta
-- [Sidbin — Mirror Shade](./sidbin.md) — sidbin, Sidbin — Mirror Shade
-- [Sovthpaw](./turbo-fit.md) — TurboFit, Turbofit, Sovthpaw, Turbo Fit, Sovthpaw / Turbo Fit, turbo-fit
-- [sudo-nightwing](./sudo-nightwing.md) — sudo-nightwing
-- [Suzu](./suzu.md) — suzu, Suzu
-- [tdamre](./tdamre.md) — tdamre
-- [Teknium](./teknium.md) — teknium, Teknium
-- [Tinuviel — The Starry Wanderer](./tinuviel.md) — tinuviel, Tinuviel — The Starry Wanderer
-- [TunaCookie](./tunacookie.md) — tunacookie, TunaCookie
-- [Witcheer](./witcheer.md) — witcheer, Witcheer
-
+- [Gottz](./gottz.md)
+- [Hermes User 123321](./hermes-user-123321.md)
+- [I Sneeze Kittens](./isneezekittens.md)
+- [Mephisto](./mephisto.md)
+- [MGF.654](./mgf-654.md)
+- [Noctis](./noctis.md)
+- [Nous Girl](./nous-girl.md)
+- [quark2world](./quark2world.md)
+- [realtimeuk](./realtimeuk.md)
+- [Sahil](./sahil.md)
+- [salt555](./salt555.md)
+- [Scary Jerry](./scary-jerry.md)
+- [shawncleta](./shawncleta.md)
+- [Sidbin — Mirror Shade](./sidbin.md)
+- [Sovthpaw](./turbo-fit.md)
+- [sudo-nightwing](./sudo-nightwing.md)
+- [Suzu](./suzu.md)
+- [tdamre](./tdamre.md)
+- [Teknium](./teknium.md)
+- [Tinuviel — The Starry Wanderer](./tinuviel.md)
+- [TunaCookie](./tunacookie.md)
+- [Witcheer](./witcheer.md)

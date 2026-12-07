@@ -1,17 +1,6 @@
-# Mephisto — Reference Artwork
+# Mephisto
 
-[Character profile and artwork](../mephisto.md) · [All characters](../README.md)
+[Character profile and sheets](../mephisto.md)
 
-![Mephisto snow portrait with eyes closed](../../images/mephisto-snow-portrait.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[Open the full snow portrait](../../images/mephisto-snow-portrait.png). Preserved without cropping or retouching.
-
-## Additional artwork
-
-- [Café portrait](../../images/mephisto-cafe.png)
-- [Motorcycle scene](../../images/mephisto-motorcycle.png)
-- [Sword scene](../../images/mephisto-sword-scene.png)
-
-[View these images together on the character page](../mephisto.md#additional-artwork).
-
-The [content notice](../../CONTENT-NOTICE.md) applies.

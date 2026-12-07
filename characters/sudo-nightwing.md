@@ -1,4 +1,12 @@
-# 🎧 sudo-nightwing
+# sudo-nightwing
+
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![sudo-nightwing — Primary reference](../images/character-sheets/sudo-nightwing/anime.webp)](../images/character-sheets/sudo-nightwing/anime.webp)
+
+## About
 
 **Nous**
 
@@ -41,4 +49,3 @@ When the incoming attacks slip through Teknium's hologram, sudo-nightwing is one
 - [GitHub commit search: samherring99 in NousResearch](https://api.github.com/search/commits?q=author:samherring99+org:NousResearch&per_page=100)
 - [GitHub commit search: samherring99 in hermes-agent](https://api.github.com/search/commits?q=author:samherring99+repo:NousResearch/hermes-agent&per_page=100)
 
-[Browse supplementary character sheets](./sheets/sudo-nightwing.md). Included for archival reference under the existing [content notice](../CONTENT-NOTICE.md).

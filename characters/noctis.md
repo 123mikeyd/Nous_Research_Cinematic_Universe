@@ -1,6 +1,26 @@
 # Noctis
 
-![Noctis character sheet](../images/noctis-sheet.png)
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Noctis — Primary reference](../images/noctis-sheet.png)](../images/noctis-sheet.png)
+
+[![Noctis — anime](../images/character-sheets/noctis/anime.webp)](../images/character-sheets/noctis/anime.webp)
+
+[![Noctis — chibi](../images/character-sheets/noctis/chibi.webp)](../images/character-sheets/noctis/chibi.webp)
+
+[![Noctis — claymation stop motion](../images/character-sheets/noctis/claymation-stop-motion.webp)](../images/character-sheets/noctis/claymation-stop-motion.webp)
+
+[![Noctis — gothic](../images/character-sheets/noctis/gothic.webp)](../images/character-sheets/noctis/gothic.webp)
+
+[![Noctis — hyper realistic](../images/character-sheets/noctis/hyper-realistic.webp)](../images/character-sheets/noctis/hyper-realistic.webp)
+
+[![Noctis — ink pen sketch](../images/character-sheets/noctis/ink-pen-sketch.webp)](../images/character-sheets/noctis/ink-pen-sketch.webp)
+
+[![Noctis — mecha](../images/character-sheets/noctis/mecha.webp)](../images/character-sheets/noctis/mecha.webp)
+
+## About
 
 > **Recon / Infiltrator — affiliation redacted**
 
@@ -62,3 +82,4 @@ The sheet lists Umbra’s modes as **Pierce / Breach / Overwrite** and describes
 ## Deliberate unknowns
 
 The sheet intentionally redacts Noctis’s affiliation and part of the biography. The archive does **not** infer the hidden faction, erased history, exact relationship to other NRCU characters, place on the squad, or the meaning of the concealed symbol block. Those details remain unknown until explicitly confirmed.
+

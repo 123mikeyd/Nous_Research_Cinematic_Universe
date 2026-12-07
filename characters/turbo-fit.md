@@ -1,10 +1,22 @@
-# 🎸 Sovthpaw
+# Sovthpaw
+
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Sovthpaw — claymation stop motion](../images/character-sheets/turbo-fit/claymation-stop-motion.webp)](../images/character-sheets/turbo-fit/claymation-stop-motion.webp)
+
+[![Sovthpaw — gothic](../images/character-sheets/turbo-fit/gothic.webp)](../images/character-sheets/turbo-fit/gothic.webp)
+
+[![Sovthpaw — ink pen sketch](../images/character-sheets/turbo-fit/ink-pen-sketch.webp)](../images/character-sheets/turbo-fit/ink-pen-sketch.webp)
+
+[![Sovthpaw — mecha](../images/character-sheets/turbo-fit/mecha.webp)](../images/character-sheets/turbo-fit/mecha.webp)
+
+## About
 
 Sovthpaw is a father, guitarist, and mosh-pit regular with long auburn hair—amber-brown in tone—and very particular opinions about his guitars. A community moderator and local-model guru, he brings his love of music and technical knowledge to Nous.
 
 **TurboFit** is one of his monikers, a small part of his broader NRCU identity.
-
-![Sovthpaw character sheet — TurboFit moniker](../images/turbo-fit-sheet.png)
 
 ## Core Stats
 
@@ -70,3 +82,4 @@ Sovthpaw has long, wavy auburn hair with amber-brown tones. His archived TurboFi
 **[Download Sovthpaw — TurboFit rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v1/TurboFit-rigged.zip)**
 
 Includes a GLB with skeleton, skin weights, embedded textures, and animation clips. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse all four model downloads](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v1).
+

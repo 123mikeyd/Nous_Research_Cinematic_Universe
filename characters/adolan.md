@@ -1,10 +1,20 @@
 # adolan
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![adolan — Primary reference](../images/character-sheets/adolan/anime.webp)](../images/character-sheets/adolan/anime.webp)
+
+[![adolan — gothic](../images/character-sheets/adolan/gothic.webp)](../images/character-sheets/adolan/gothic.webp)
+
+[![adolan — hyper realistic](../images/character-sheets/adolan/hyper-realistic.webp)](../images/character-sheets/adolan/hyper-realistic.webp)
+
+[![adolan — mecha](../images/character-sheets/adolan/mecha.webp)](../images/character-sheets/adolan/mecha.webp)
+
+## About
+
 **Archive:** Nous
-
-![adolan character sheet](../images/character-sheets/adolan/anime.webp)
-
-[Browse all character sheets](./sheets/adolan.md) · [All characters](./README.md)
 
 ## Character reference
 
@@ -15,3 +25,4 @@ Story roles, affiliations, powers, and relationships remain open unless separate
 ## Confirmed video appearance
 
 Adolan is identified among the confirmed participants in [Thank You Nous Research](../music-videos/thank-you-nous-research-arts-bro.md). The archive has not recorded a specific timestamp or further scene details.
+

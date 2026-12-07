@@ -1,6 +1,20 @@
-# ✨ Tinuviel — The Starry Wanderer
+# Tinuviel — The Starry Wanderer
 
-![Tinuviel Character Sheet](../images/tinuviel-sheet.png)
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Tinuviel — The Starry Wanderer — The Starry Wanderer — Primary reference](../images/tinuviel-sheet.png)](../images/tinuviel-sheet.png)
+
+[![Tinuviel — The Starry Wanderer — The Starry Wanderer — anime](../images/character-sheets/tinuviel/anime.webp)](../images/character-sheets/tinuviel/anime.webp)
+
+[![Tinuviel — The Starry Wanderer — The Starry Wanderer — chibi](../images/character-sheets/tinuviel/chibi.webp)](../images/character-sheets/tinuviel/chibi.webp)
+
+[![Tinuviel — The Starry Wanderer — The Starry Wanderer — hyper realistic](../images/character-sheets/tinuviel/hyper-realistic.webp)](../images/character-sheets/tinuviel/hyper-realistic.webp)
+
+[![Tinuviel — The Starry Wanderer — The Starry Wanderer — ink pen sketch](../images/character-sheets/tinuviel/ink-pen-sketch.webp)](../images/character-sheets/tinuviel/ink-pen-sketch.webp)
+
+## About
 
 ## Core Stats
 
@@ -52,3 +66,4 @@ Tinuviel does not wield a weapon in the traditional sense. Her power is influenc
 ## Design Notes
 
 Tinuviel is the squad's mystical guide and guardian. Long flowing dark hair, a dark blue gown adorned with golden celestial patterns and star/constellation motifs. She is barefoot — moving like starlight, grounded yet ethereal. In the story scenes, she holds a ship's wheel (helm) and a celestial astrolabe, symbolizing her role as navigator and guide. The starry dress pattern reflects her cosmic nature and connection to the Open Source Alliance.
+

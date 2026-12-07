@@ -1,10 +1,16 @@
 # ArtsBro
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![ArtsBro — Primary reference](../images/artsbro-masked-full-body.png)](../images/artsbro-masked-full-body.png)
+
+[![ArtsBro — Artwork](../images/artsbro-mask-details.png)](../images/artsbro-mask-details.png)
+
+## About
+
 **Archive:** Nous
-
-![ArtsBro in black hooded robes and a fully concealing cosmic-colored mask](../images/artsbro-masked-full-body.png)
-
-[Mask details](./sheets/artsbro.md) · [All characters](./README.md)
 
 ## Creator credit
 
@@ -24,6 +30,5 @@ ArtsBro wears layered black hooded robes, gloves, and boots. His face stays hidd
 
 ## Mask details
 
-![ArtsBro mask from the front, three-quarter view, and side](../images/artsbro-mask-details.png)
-
 Story roles, affiliations, powers, and relationships remain open unless separately established. Archive inclusion does not assert employment or fictional allegiance.
+

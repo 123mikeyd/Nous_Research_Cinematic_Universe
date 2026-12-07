@@ -10,7 +10,7 @@
       "name": "adolan",
       "group": "nous",
       "profile": "characters/adolan.md",
-      "sheets_page": "characters/sheets/adolan.md",
+      "sheets_page": "characters/adolan.md",
       "sheets": [
         {
           "style": "anime",
@@ -18,33 +18,6 @@
           "sha256": "2c8ace5e20bdbf12a46cb50fc52150fca66158662f2fb2eb126bef4f75f75bd1",
           "original_sha256": "9308c11b4d63251775d53a54031d8530269ab22adbc51067d45a9f88a81ad901",
           "original_archive_path": "characters/adolan/styles/anime/adolan__sheet__anime__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "chibi",
-          "preview": "images/character-sheets/adolan/chibi.webp",
-          "sha256": "c8c7964fb56048b97625a13746193ab5cba8d1878ef3d863009f882cfda7deec",
-          "original_sha256": "38be21c9a70e9fc7637f0caffd7ce84a223b5fe9401f9b8d49a64e557edfade3",
-          "original_archive_path": "characters/adolan/styles/chibi/adolan__sheet__chibi__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "claymation-stop-motion",
-          "preview": "images/character-sheets/adolan/claymation-stop-motion.webp",
-          "sha256": "210b8d261de2f0fec5a2981b34e56305ad08fed4c97939c4a8bf63d74b5cab08",
-          "original_sha256": "9c949f83486630a1d473a69b47845170faa12c960ee448858dd4f75b8d0c748b",
-          "original_archive_path": "characters/adolan/styles/claymation-stop-motion/adolan__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/adolan/disney.webp",
-          "sha256": "0d53a701bbfd653b150fa8e291d460d207d383bb6a983ab8a268a4d9330f2982",
-          "original_sha256": "7da826eea181a5392895ac0305107f0a7d99df0f885d85811cf3e1f08d7db351",
-          "original_archive_path": "characters/adolan/styles/disney/adolan__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -67,15 +40,6 @@
           "height": 1024
         },
         {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/adolan/ink-pen-sketch.webp",
-          "sha256": "09c210fe8c050fd5d3c654fe959eda7ddb4d2bbc3e3deee77043fab155bd8ede",
-          "original_sha256": "08a4ba029c3094b6e35330c9fb58449ccd10120b4647201cbb19ab76f6d590ee",
-          "original_archive_path": "characters/adolan/styles/ink-pen-sketch/adolan__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "mecha",
           "preview": "images/character-sheets/adolan/mecha.webp",
           "sha256": "629a0dfeffa44f056b5cf0cdddf97639876b7dd49572c7357eea30cff7456caa",
@@ -83,46 +47,66 @@
           "original_archive_path": "characters/adolan/styles/mecha/adolan__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/adolan/rick-and-morty.webp",
-          "sha256": "64f1db33a18db0890c47dcc06a874d06a634e7c58a358e69cee4b99ced43758f",
-          "original_sha256": "5105e4393525ead67a794557e553553c168ff46d3aa5e12ee277dc6257efc132",
-          "original_archive_path": "characters/adolan/styles/rick-and-morty/adolan__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/adolan/anime.webp",
-      "browse_preview": "images/previews/library-adolan.webp",
-      "reader": "library/read/characters/adolan.html"
+      "browse_preview": "images/character-sheets/adolan/anime.webp",
+      "reader": "library/read/characters/adolan.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/adolan/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/adolan/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/adolan/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/adolan/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "artsbro",
       "name": "ArtsBro",
       "group": "nous",
       "profile": "characters/artsbro.md",
-      "sheets_page": "characters/sheets/artsbro.md",
+      "sheets_page": "characters/artsbro.md",
       "sheets": [],
       "publication_hold": false,
       "primary_reference": "images/artsbro-masked-full-body.png",
-      "browse_preview": "images/previews/library-artsbro-masked.webp",
+      "browse_preview": "images/artsbro-masked-full-body.png",
       "reader": "library/read/characters/artsbro.html",
       "additional_references": [
         "images/artsbro-mask-details.png"
       ],
       "aliases": [
         "Arts Bro"
+      ],
+      "selected_references": [
+        {
+          "preview": "images/artsbro-masked-full-body.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/artsbro-mask-details.png",
+          "label": "Artwork"
+        }
       ]
     },
     {
       "id": "coffeeblender",
-      "name": "coffeeblender",
+      "name": "CoffeeBlender",
       "group": "nous",
-      "profile": "characters/gille-and-coffeeblender.md",
-      "sheets_page": "characters/sheets/coffeeblender.md",
+      "profile": "characters/coffeeblender.md",
+      "sheets_page": "characters/coffeeblender.md",
       "sheets": [
         {
           "style": "anime",
@@ -148,15 +132,6 @@
           "sha256": "1cc0909aa4594281ca1711f581da4454e40c3bfb02cda26eeab07e256b943def",
           "original_sha256": "e2cb83fec8a1e5061b457ebe16a2f7a8205c7cfb47fe6bd5076ee655dcdf17ed",
           "original_archive_path": "characters/coffeeblender/styles/claymation-stop-motion/coffeeblender__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/coffeeblender/disney.webp",
-          "sha256": "2822051fe9edf633881edcdf629e2f0eee795ad3f1b9b201dd5af36d4902c594",
-          "original_sha256": "e417f31240feebab324d487f4f8a72089bb533dea52482ab5d9c73b1023ebae1",
-          "original_archive_path": "characters/coffeeblender/styles/disney/coffeeblender__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -195,31 +170,53 @@
           "original_archive_path": "characters/coffeeblender/styles/mecha/coffeeblender__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/coffeeblender/rick-and-morty.webp",
-          "sha256": "cb567dcc6cb3b68962b1e2fd6581b0992d2fe0b51090a4a009b5f3de66683073",
-          "original_sha256": "6e2ee8a2c5e9efdab6084a5ac75d8c0f8e0c637c9576012e78cc1837d0302eb0",
-          "original_archive_path": "characters/coffeeblender/styles/rick-and-morty/coffeeblender__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/coffeeblender-and-gille-thermos.png",
-      "browse_preview": "images/previews/library-coffeeblender.webp",
-      "reader": "library/read/characters/gille-and-coffeeblender.html",
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/coffeeblender/anime.webp",
+      "reader": "library/read/characters/coffeeblender.html",
       "aliases": [
         "Coffee Blender"
-      ]
+      ],
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/coffeeblender/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/coffeeblender/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "cthulhu",
       "name": "Cthulhu",
       "group": "nous",
       "profile": "characters/cthulhu.md",
-      "sheets_page": "characters/sheets/cthulhu.md",
+      "sheets_page": "characters/cthulhu.md",
       "sheets": [
         {
           "style": "anime",
@@ -231,29 +228,11 @@
           "height": 1024
         },
         {
-          "style": "chibi",
-          "preview": "images/character-sheets/cthulhu/chibi.webp",
-          "sha256": "6d777c2259b7efd2c563927c9637c2eb48ceae19189cbe42475d0111a3323350",
-          "original_sha256": "cc162720258b7509e8dd0095483d536eefbf3aa4cbc2d6ceac1c0bc389837b71",
-          "original_archive_path": "characters/cthulhu/styles/chibi/cthulhu__sheet__chibi__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "claymation-stop-motion",
           "preview": "images/character-sheets/cthulhu/claymation-stop-motion.webp",
           "sha256": "068b76527803dcb81d1e9840368d9f702ec7c79117dd9cea43bfedd3b1c69158",
           "original_sha256": "61de34223de46727368eae732390e24c18f2ff04d98befaa83aeb380d90d7f81",
           "original_archive_path": "characters/cthulhu/styles/claymation-stop-motion/cthulhu__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/cthulhu/disney.webp",
-          "sha256": "bbf569c54b083b4308a8b59950a7011e0c701fabc6d020536464785be945af10",
-          "original_sha256": "c4d7fa00218a0839d668e406440934a8e124a360d9c6123ed2b59ed7f84fecf8",
-          "original_archive_path": "characters/cthulhu/styles/disney/cthulhu__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -276,15 +255,6 @@
           "height": 1024
         },
         {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/cthulhu/ink-pen-sketch.webp",
-          "sha256": "2475192b0943def7d468b41e2868ea2de18a91722bf662f8c84ec1a14f3b05d8",
-          "original_sha256": "b4e121e35d2eee3610ffd90aa0f9da04f4a687dcb1adfe9e7d4c46516bc48045",
-          "original_archive_path": "characters/cthulhu/styles/ink-pen-sketch/cthulhu__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "mecha",
           "preview": "images/character-sheets/cthulhu/mecha.webp",
           "sha256": "ddb84535ede1f2f34de1b655ea2af0b014ff5590f29c65766da30f9112880810",
@@ -292,28 +262,42 @@
           "original_archive_path": "characters/cthulhu/styles/mecha/cthulhu__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/cthulhu/rick-and-morty.webp",
-          "sha256": "0f0460851fc864a080a28b089c77b8a72bde015e585ea3fe0de0fa2fd8871523",
-          "original_sha256": "45f2db309445c483b83dce8d04c6b43449ac7da517b6dc772e4c75ccb2b51cc4",
-          "original_archive_path": "characters/cthulhu/styles/rick-and-morty/cthulhu__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/cthulhu/anime.webp",
-      "browse_preview": "images/previews/library-cthulhu.webp",
-      "reader": "library/read/characters/cthulhu.html"
+      "browse_preview": "images/character-sheets/cthulhu/anime.webp",
+      "reader": "library/read/characters/cthulhu.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/cthulhu/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/cthulhu/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/cthulhu/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/cthulhu/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/cthulhu/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "doge-man",
       "name": "Doge Man",
       "group": "nous",
       "profile": "characters/doge-man.md",
-      "sheets_page": "characters/sheets/doge-man.md",
+      "sheets_page": "characters/doge-man.md",
       "sheets": [
         {
           "style": "anime",
@@ -339,24 +323,6 @@
           "sha256": "150e40de5c89dd8cb7dfc3a332cc4ccc790ada35f75c891a0264dbabf781fe43",
           "original_sha256": "3f48a867cb271bb3373ba4074b0cd47cfd10ec3579d744fbc764a5b14948ca4d",
           "original_archive_path": "characters/doge-man/styles/claymation-stop-motion/doge-man__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/doge-man/disney.webp",
-          "sha256": "b3624090be291c5ecd0b0f41fd6487eb4054264b344dfda7324f1fc1caa0c958",
-          "original_sha256": "0e11d930b43d56431d55199741620d80ec2ddc3d7417695985687934cb6c9aae",
-          "original_archive_path": "characters/doge-man/styles/disney/doge-man__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/doge-man/gothic.webp",
-          "sha256": "27b76503dc488ecf75bcef530b3b36b443241dc1b38fd02c404ba2d30dc36329",
-          "original_sha256": "9e7264e513d3aede35ce1f6dc9e817dd7656fb8b78f5f006ddda0fd859623dc2",
-          "original_archive_path": "characters/doge-man/styles/gothic/doge-man__sheet__gothic__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -388,15 +354,6 @@
           "height": 1024
         },
         {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/doge-man/rick-and-morty.webp",
-          "sha256": "8e14eac23b97340c3ebc0fa82e6ac0f785454798d36c6b93ced4adcedeb8c748",
-          "original_sha256": "e620fa977032e4da64cddf5f53aa0e8a222dab3f93ffb8b973c26abb2f9ba7e3",
-          "original_archive_path": "characters/doge-man/styles/rick-and-morty/doge-man__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "anime",
           "preview": "images/character-sheets/123mikeyd/anime.webp",
           "sha256": "c94ae0f78bd0c9ed805e93053b344f88bd227edf97020b4a16d4b0c6598d4514",
@@ -424,24 +381,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/123mikeyd/disney.webp",
-          "sha256": "abcaec1496459b29c4a5e26b42777b2969f2a886ba7e9e0e9e48d407534b00e6",
-          "original_sha256": "23795610dae7892fc89d0d841f86ad1fdd24b058710e4a334d9724f647ffdfd2",
-          "original_archive_path": "characters/123mikeyd/styles/disney/123mikeyd__sheet__disney__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/123mikeyd/gothic.webp",
-          "sha256": "bf844decb0314fb72469d1025023a78273714fa4fc73301fb583b3cfe86f16bd",
-          "original_sha256": "e2d44743b55cd27515c472ef6087b30150e6f237ab2ce859e66aa45b0fec0ac2",
-          "original_archive_path": "characters/123mikeyd/styles/gothic/123mikeyd__sheet__gothic__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
           "style": "hyper-realistic",
           "preview": "images/character-sheets/123mikeyd/hyper-realistic.webp",
           "sha256": "002260299c767dac4e1c63d48a9b415e7c6926fa99230dd462a49092e17ddf25",
@@ -449,33 +388,6 @@
           "original_archive_path": "characters/123mikeyd/styles/hyper-realistic/123mikeyd__sheet__hyper-realistic__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/123mikeyd/ink-pen-sketch.webp",
-          "sha256": "39e6f30539ed279687a54ff7e76b7b7e62addf052db98881592aea0fe7014ac9",
-          "original_sha256": "3c839f3c23935b508df2d9e462c104d7fb9ebadd4f9733bb6220e537e5bdf337",
-          "original_archive_path": "characters/123mikeyd/styles/ink-pen-sketch/123mikeyd__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "mecha",
-          "preview": "images/character-sheets/123mikeyd/mecha.webp",
-          "sha256": "006f1a9967cbe3414eae42f381670bccd9a0575e16f2e8795ea564dafe18c2cd",
-          "original_sha256": "0f24867b68c3359f185ae630995c310b3c5fd21f5a3d06ce270817ae8317bd1e",
-          "original_archive_path": "characters/123mikeyd/styles/mecha/123mikeyd__sheet__mecha__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/123mikeyd/rick-and-morty.webp",
-          "sha256": "da512e476f2a6b0cf003fd4038d16c5b33b21e79f555834d594f7932702d49c7",
-          "original_sha256": "2f7645dffcc7a226581e6bfec6f4489160a6737c54e801d4db753673d746b9f9",
-          "original_archive_path": "characters/123mikeyd/styles/rick-and-morty/123mikeyd__sheet__rick-and-morty__v01.png",
-          "width": 512,
-          "height": 512
         }
       ],
       "publication_hold": false,
@@ -485,16 +397,59 @@
         "Super Shiba",
         "Dogeman"
       ],
-      "primary_reference": "images/doge-man-model-preview.png",
-      "browse_preview": "images/previews/library-doge-man.webp",
-      "reader": "library/read/characters/doge-man.html"
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/doge-man/anime.webp",
+      "reader": "library/read/characters/doge-man.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/doge-man/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/doge-man/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/doge-man/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/doge-man/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/doge-man/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/doge-man/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "images/character-sheets/123mikeyd/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/123mikeyd/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/123mikeyd/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/123mikeyd/hyper-realistic.webp",
+          "label": "hyper realistic"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "don-piedro",
       "name": "Don Piedro",
       "group": "nous",
       "profile": "characters/don-piedro.md",
-      "sheets_page": "characters/sheets/don-piedro.md",
+      "sheets_page": "characters/don-piedro.md",
       "sheets": [
         {
           "style": "anime",
@@ -524,24 +479,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/don-piedro/disney.webp",
-          "sha256": "a94dfdf587fa9dddc34fc1a0a3f763e2b3f93d80c02a01978b0a4994977e2043",
-          "original_sha256": "d8bded09d8333485d14600aba86d176b277dc44ece2b8649b0211114f0426752",
-          "original_archive_path": "characters/don-piedro/styles/disney/don-piedro__sheet__disney__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/don-piedro/gothic.webp",
-          "sha256": "f53db091fff98bc1bbf52e46798671bb15b62e158985336b2b55744a3676315b",
-          "original_sha256": "2017c43612f845c1918f0ac6a714ce26e562858b3c255b6c4419a81cbeec8556",
-          "original_archive_path": "characters/don-piedro/styles/gothic/don-piedro__sheet__gothic__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
           "style": "hyper-realistic",
           "preview": "images/character-sheets/don-piedro/hyper-realistic.webp",
           "sha256": "8e38762afb310a657f09d89b962b97b06f689924204a49a69c4922b1f14b320f",
@@ -567,26 +504,40 @@
           "original_archive_path": "characters/don-piedro/styles/mecha/don-piedro__sheet__mecha__v01.png",
           "width": 512,
           "height": 512
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/don-piedro/rick-and-morty.webp",
-          "sha256": "8877206fa7ea72a87881fdaa707d273728ee91cfb9c52d539b26bf2761149a4e",
-          "original_sha256": "26c998c99d018dda1ce875f175cc67f1d6939a2e2deee00d1c76daba0e215442",
-          "original_archive_path": "characters/don-piedro/styles/rick-and-morty/don-piedro__sheet__rick-and-morty__v01.png",
-          "width": 512,
-          "height": 512
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/don-piedro-supplied-sheet.png",
-      "primary_reference_label": "Primary supplied character sheet",
-      "primary_reference_sha256": "b4a0fab33b97ce532a08d4e3d76e75f4cccf22e6f343d72a5a92ff15c3a66813",
-      "primary_reference_full_width": true,
+      "primary_reference": null,
       "alternate_art_label": "Optional alternate art",
-      "additional_references": ["images/don-piedro-hermes-biggest-fanboy.png"],
-      "browse_preview": "images/previews/library-don-piedro.webp",
-      "reader": "library/read/characters/don-piedro.html"
+      "additional_references": [],
+      "browse_preview": "images/character-sheets/don-piedro/anime.webp",
+      "reader": "library/read/characters/don-piedro.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/don-piedro/anime.webp",
+          "label": "Optional alternate art — anime"
+        },
+        {
+          "preview": "images/character-sheets/don-piedro/chibi.webp",
+          "label": "Optional alternate art — chibi"
+        },
+        {
+          "preview": "images/character-sheets/don-piedro/claymation-stop-motion.webp",
+          "label": "Optional alternate art — claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/don-piedro/hyper-realistic.webp",
+          "label": "Optional alternate art — hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/don-piedro/ink-pen-sketch.webp",
+          "label": "Optional alternate art — ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/don-piedro/mecha.webp",
+          "label": "Optional alternate art — mecha"
+        }
+      ]
     },
     {
       "id": "drahcir-rahl",
@@ -600,28 +551,43 @@
       "publication_hold": false,
       "sheets": [],
       "group": "nous",
-      "browse_preview": "images/previews/library-drahcir-rahl.webp",
-      "reader": "library/read/characters/drahcir-rahl.html"
+      "browse_preview": "images/drahcir-rahl.png",
+      "reader": "library/read/characters/drahcir-rahl.html",
+      "selected_references": [
+        {
+          "preview": "images/drahcir-rahl.png",
+          "label": "Primary reference"
+        }
+      ],
+      "sheets_page": "characters/drahcir-rahl.md",
+      "additional_references": []
     },
     {
       "id": "ee-dd",
       "name": "ee.dd",
       "group": "nous",
       "profile": "characters/ee-dd.md",
-      "sheets_page": "characters/sheets/ee-dd.md",
+      "sheets_page": "characters/ee-dd.md",
       "sheets": [],
       "publication_hold": false,
       "visual_status": "landscape-avatar-selected",
       "primary_reference": "images/ee-dd-landscape.png",
-      "browse_preview": "images/previews/library-ee-dd.webp",
-      "reader": "library/read/characters/ee-dd.html"
+      "browse_preview": "images/ee-dd-landscape.png",
+      "reader": "library/read/characters/ee-dd.html",
+      "selected_references": [
+        {
+          "preview": "images/ee-dd-landscape.png",
+          "label": "Primary reference"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "emozilla",
       "name": "Emo / Emozilla",
       "group": "nous",
       "profile": "characters/emozilla.md",
-      "sheets_page": "characters/sheets/emozilla.md",
+      "sheets_page": "characters/emozilla.md",
       "sheets": [],
       "publication_hold": false,
       "reader": "library/read/characters/emozilla.html",
@@ -630,14 +596,18 @@
         "Emozilla",
         "Jeffrey Quesnelle",
         "Jeffrey Quesnelle / Emozilla"
-      ]
+      ],
+      "selected_references": [],
+      "additional_references": [],
+      "primary_reference": null,
+      "browse_preview": null
     },
     {
       "id": "fatcat",
       "name": "FatCat",
       "group": "nous",
       "profile": "characters/fatcat.md",
-      "sheets_page": "characters/sheets/fatcat.md",
+      "sheets_page": "characters/fatcat.md",
       "sheets": [
         {
           "style": "anime",
@@ -665,15 +635,6 @@
           "original_archive_path": "characters/fatcat/styles/claymation-stop-motion/fatcat__sheet__claymation-stop-motion__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/fatcat/disney.webp",
-          "sha256": "ecd15e224609a67a521b1de948cb861bbb78ccc41cb8df64eec37b02b853d436",
-          "original_sha256": "0e3618a5f62441b10f25fe3da62450f18cdf4cc4e11323a9cdfa92c6a5eb2630",
-          "original_archive_path": "characters/fatcat/styles/disney/fatcat__sheet__disney__v01.png",
-          "width": 512,
-          "height": 512
         },
         {
           "style": "gothic",
@@ -710,30 +671,52 @@
           "original_archive_path": "characters/fatcat/styles/mecha/fatcat__sheet__mecha__v01.png",
           "width": 512,
           "height": 512
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/fatcat/rick-and-morty.webp",
-          "sha256": "4d06db79081d105979dd2518ba34b1f7ff3e12cd667d78d6e4675977978b2ec4",
-          "original_sha256": "065153844f344251514326ce3079b1cd101945754841ef3b2421ad730b115a1e",
-          "original_archive_path": "characters/fatcat/styles/rick-and-morty/fatcat__sheet__rick-and-morty__v01.png",
-          "width": 512,
-          "height": 512
         }
       ],
       "publication_hold": false,
       "original_art_credit": "Horizon",
       "character_status": "character-concept-role-open",
       "primary_reference": "images/character-sheets/fatcat/anime.webp",
-      "browse_preview": "images/previews/library-fatcat.webp",
-      "reader": "library/read/characters/fatcat.html"
+      "browse_preview": "images/character-sheets/fatcat/anime.webp",
+      "reader": "library/read/characters/fatcat.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/fatcat/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/fatcat/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "fleety",
       "name": "Fleety13",
       "group": "nous",
       "profile": "characters/fleety.md",
-      "sheets_page": "characters/sheets/fleety.md",
+      "sheets_page": "characters/fleety.md",
       "sheets": [
         {
           "style": "anime",
@@ -763,24 +746,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/fleety/disney.webp",
-          "sha256": "5b79ed61e6bfa464dc040a4a6780bbeb79152d2dfa3d856465ba63315d3083c1",
-          "original_sha256": "864b183401a30a2b708dafd87c8ea124f086c57143dcc34f7c777d1206c6b283",
-          "original_archive_path": "characters/fleety/styles/disney/fleety__sheet__disney__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/fleety/gothic.webp",
-          "sha256": "91fad610b804fad7c3b7ce3810566d01a73d75483a6866acfdb0c76db03b8d26",
-          "original_sha256": "ac5d982b110f3a7132cf125540a955fd1c254eb8e41bbc15121856116a1290ea",
-          "original_archive_path": "characters/fleety/styles/gothic/fleety__sheet__gothic__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
           "style": "hyper-realistic",
           "preview": "images/character-sheets/fleety/hyper-realistic.webp",
           "sha256": "6137c9fdcf1027512eba915981cfa5a1f7259d07ee835ebf65cd3abb030ceb4d",
@@ -797,50 +762,62 @@
           "original_archive_path": "characters/fleety/styles/ink-pen-sketch/fleety__sheet__ink-pen-sketch__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "mecha",
-          "preview": "images/character-sheets/fleety/mecha.webp",
-          "sha256": "9d99668b0457b19b768963b926527ed863a0c4ac312bba64a6871c649f9d21f6",
-          "original_sha256": "ad1443b8fec37775f2896fc1164db72e140c7e18ffea0df1e3cdbed8e2643ad6",
-          "original_archive_path": "characters/fleety/styles/mecha/fleety__sheet__mecha__v01.png",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/fleety/rick-and-morty.webp",
-          "sha256": "042d4a84f7ce3ad4df00030a05953de8fa8e09ff6fe2edccfe1562538cdbc9a4",
-          "original_sha256": "aa3d3c4d58436adc0647417b1334f4bab7e18527187ecc6a4ff40560364f16df",
-          "original_archive_path": "characters/fleety/styles/rick-and-morty/fleety__sheet__rick-and-morty__v01.png",
-          "width": 512,
-          "height": 512
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/fleety/anime.webp",
-      "browse_preview": "images/previews/library-fleety.webp",
-      "reader": "library/read/characters/fleety.html"
+      "browse_preview": "images/character-sheets/fleety/anime.webp",
+      "reader": "library/read/characters/fleety.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/fleety/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/fleety/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/fleety/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/fleety/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/fleety/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "ggb",
-      "name": "GGB \u2014 Gummy Bee",
+      "name": "GGB — Gummy Bee",
       "group": "nous",
       "profile": "characters/ggb.md",
-      "sheets_page": "characters/sheets/ggb.md",
+      "sheets_page": "characters/ggb.md",
       "sheets": [],
       "publication_hold": false,
       "primary_reference": "images/ggb-reference-02.png",
       "visual_status": "selected-reference-artwork",
-      "browse_preview": "images/previews/library-ggb.webp",
-      "reader": "library/read/characters/ggb.html"
+      "browse_preview": "images/ggb-reference-02.png",
+      "reader": "library/read/characters/ggb.html",
+      "selected_references": [
+        {
+          "preview": "images/ggb-reference-02.png",
+          "label": "Gummy Bee — Primary reference"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "gille",
       "name": "Gille",
       "group": "nous",
-      "profile": "characters/gille-and-coffeeblender.md",
-      "sheets_page": "characters/sheets/gille.md",
+      "profile": "characters/gille.md",
+      "sheets_page": "characters/gille.md",
       "sheets": [
         {
           "style": "anime",
@@ -866,15 +843,6 @@
           "sha256": "38e678a63d9f42028f5f845fa0835f383972070da6e3ff4824d8821922c49c90",
           "original_sha256": "f03b96a939fe8fd7f4efc98add2627fb2bbaa4d8e82366fa50cf7e51aa8f47f9",
           "original_archive_path": "characters/gille/styles/claymation-stop-motion/gille__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/gille/disney.webp",
-          "sha256": "676bdecb394d18effd37294ef128ee7bf34aec37fea05c27b1dbf49501e34d51",
-          "original_sha256": "90f03acd5ab92ebf773ac15c54caa311ea9eaade01f4d58b7f5b98c7bb766b11",
-          "original_archive_path": "characters/gille/styles/disney/gille__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -913,28 +881,50 @@
           "original_archive_path": "characters/gille/styles/mecha/gille__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/gille/rick-and-morty.webp",
-          "sha256": "f925758a013079a31aa64d601cdb41b2a6f99f55b32e984725ee168e34c9a875",
-          "original_sha256": "ab1d2daaf809c9deee753ebe23c58189f854ccb2ec0f546b42be7bfa06cc22d8",
-          "original_archive_path": "characters/gille/styles/rick-and-morty/gille__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/coffeeblender-and-gille-thermos.png",
-      "browse_preview": "images/previews/library-gille.webp",
-      "reader": "library/read/characters/gille-and-coffeeblender.html"
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/gille/anime.webp",
+      "reader": "library/read/characters/gille.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/gille/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/gille/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/gille/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/gille/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/gille/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/gille/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/gille/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "gottz",
       "name": "Gottz",
       "group": "nous",
       "profile": "characters/gottz.md",
-      "sheets_page": "characters/sheets/gottz.md",
+      "sheets_page": "characters/gottz.md",
       "sheets": [
         {
           "style": "anime",
@@ -962,15 +952,6 @@
           "original_archive_path": "characters/gottz/styles/claymation-stop-motion/gottz__sheet__claymation-stop-motion__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/gottz/disney.webp",
-          "sha256": "39a5addc94cf372438fbf57795742ba0877a8be071b81b44ece047e92061982c",
-          "original_sha256": "806d76d887cb60ec2f3422636c2989ca7544019e1fd59e9b37745a8faad02dac",
-          "original_archive_path": "characters/gottz/styles/disney/gottz__sheet__disney__v01.png",
-          "width": 1448,
-          "height": 1086
         },
         {
           "style": "gothic",
@@ -1007,127 +988,69 @@
           "original_archive_path": "characters/gottz/styles/mecha/gottz__sheet__mecha__v01.png",
           "width": 1448,
           "height": 1086
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/gottz/rick-and-morty.webp",
-          "sha256": "f1fdca3cef0100b31f6d4734a42e55a48c82148f25c0c3181f517b1c01b3cdea",
-          "original_sha256": "6164aba5cdd13ecdb3de9bc4b3772a3d3873317687c432075ba8e941d3f2b5a2",
-          "original_archive_path": "characters/gottz/styles/rick-and-morty/gottz__sheet__rick-and-morty__v01.png",
-          "width": 1448,
-          "height": 1086
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/gottz/anime.webp",
-      "browse_preview": "images/previews/library-gottz.webp",
-      "reader": "library/read/characters/gottz.html"
+      "browse_preview": "images/character-sheets/gottz/anime.webp",
+      "reader": "library/read/characters/gottz.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/gottz/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/gottz/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/gottz/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/gottz/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/gottz/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/gottz/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/gottz/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "heartbreaker",
       "name": "Heartbreaker / Brooklyn",
       "group": "nous",
       "profile": "characters/heartbreaker.md",
-      "sheets_page": "characters/sheets/heartbreaker.md",
-      "sheets": [
-        {
-          "style": "anime",
-          "preview": "images/character-sheets/heartbreaker/anime.webp",
-          "sha256": "5848dd53ffdf668ec8b0c4d7ec6e5b7147cb316872b18b7c40ba6cc4a1d40a13",
-          "original_sha256": "2088d80623d35bdf49ad550c56151ea4c890f7cf5240533982c0dc647529a6b1",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/anime/brooklyn-heartbreaker__sheet__anime__v01.jpeg",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "chibi",
-          "preview": "images/character-sheets/heartbreaker/chibi.webp",
-          "sha256": "7956bdb3ec13b55a4a1401a5aae791cdba05623eb1ba647e6f90b04a1f91a3b1",
-          "original_sha256": "4c5534fde0befc2be8362dd285b17f12a56d88d2c1bec692da3a698f2336a995",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/chibi/brooklyn-heartbreaker__sheet__chibi__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "claymation-stop-motion",
-          "preview": "images/character-sheets/heartbreaker/claymation-stop-motion.webp",
-          "sha256": "baa19750b524347b94e548bc1365c9a97731cdd5c9595bc2b82d949d14d33d89",
-          "original_sha256": "e2ae90c088e70e2f77da72040cf49e57f1c706000221bee4a7985216e9e9599b",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/claymation-stop-motion/brooklyn-heartbreaker__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/heartbreaker/disney.webp",
-          "sha256": "fa3bcf0f7455fe80184d68819648cd3ab4fb339d56a83093fc1ef3222351ef75",
-          "original_sha256": "968156d19e923ffead604e5515b886eaad737ad43882906a77af144116301963",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/disney/brooklyn-heartbreaker__sheet__disney__v01.jpeg",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/heartbreaker/gothic.webp",
-          "sha256": "9e2f04526f075ee0c6ca06eed28a385b42f8d7a75d73864760748d6aefae7ec0",
-          "original_sha256": "df8068a1b36d01b11d3c7fa6498b2a356217239098e0a4aea0df20a8412d06bf",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/gothic/brooklyn-heartbreaker__sheet__gothic__v01.jpeg",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/heartbreaker/hyper-realistic.webp",
-          "sha256": "e977601fcaa5c352c7f5e08576f2cf4dc0d209f4dcd34845f2a31327ae9ab363",
-          "original_sha256": "727426aa72cb5cc6a9275e09a7c0513d8ea10fd9635af84b58b363ff6d474153",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/hyper-realistic/brooklyn-heartbreaker__sheet__hyper-realistic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/heartbreaker/ink-pen-sketch.webp",
-          "sha256": "a6e65838e882b70106be22a7e9fa1383dfeb0f5e91cf756759415a86ad1ea571",
-          "original_sha256": "690fabef383ec1ce47fe625559539f0a439fa6f74979c97ead527cd10baf4d74",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/ink-pen-sketch/brooklyn-heartbreaker__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "mecha",
-          "preview": "images/character-sheets/heartbreaker/mecha.webp",
-          "sha256": "5bd724b1d6a2e27ec1bacc4094465c92e13e99642e14e81e1809fec27eeea0d7",
-          "original_sha256": "21a39df195e1c17caa6dbd9c0af5c56f08d92a26f22862df7052a7bd6cf33cba",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/mecha/brooklyn-heartbreaker__sheet__mecha__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/heartbreaker/rick-and-morty.webp",
-          "sha256": "e9703ef82e2082bfeffd875d53d604f6e33a637bb7e9f87ddf408cfb79cbb4ad",
-          "original_sha256": "511475383764719588d4d934afc85d42a35afc91fcbedecf3eb0ce3d60dda7f1",
-          "original_archive_path": "characters/brooklyn-heartbreaker/styles/rick-and-morty/brooklyn-heartbreaker__sheet__rick-and-morty__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        }
-      ],
-      "publication_hold": false,
-      "primary_reference": "images/heartbreaker-sheet.png",
-      "browse_preview": "images/previews/library-heartbreaker.webp",
+      "sheets_page": "characters/heartbreaker.md",
+      "sheets": [],
+      "publication_hold": true,
+      "primary_reference": null,
+      "browse_preview": null,
       "reader": "library/read/characters/heartbreaker.html",
       "aliases": [
         "Heartbreaker",
         "Brooklyn",
         "Brooklyn / Heartbreaker"
-      ]
+      ],
+      "selected_references": [],
+      "additional_references": []
     },
     {
       "id": "hermes-user-123321",
       "name": "Hermes User 123321",
       "group": "nous",
       "profile": "characters/hermes-user-123321.md",
-      "sheets_page": "characters/sheets/hermes-user-123321.md",
+      "sheets_page": "characters/hermes-user-123321.md",
       "sheets": [
         {
           "style": "anime",
@@ -1148,38 +1071,11 @@
           "height": 1024
         },
         {
-          "style": "claymation-stop-motion",
-          "preview": "images/character-sheets/hermes-user-123321/claymation-stop-motion.webp",
-          "sha256": "9029bf8a68fc4f0c8ebce7defd657053a0b694a6a204fff23594b25c74c6a0fd",
-          "original_sha256": "e7a5ee8b4cf9e2fc1378110f1d512d76d1048c59d95bb32ee6b88c28bfd35d34",
-          "original_archive_path": "characters/123321/styles/claymation-stop-motion/123321__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/hermes-user-123321/disney.webp",
-          "sha256": "56fd73ab0f8c9220f3a91cddfdfe4b0da4a3fa68ade2260ba33bb5eefa8e86c1",
-          "original_sha256": "667c5d3358b06426da807a7090b640a1d84f73a2c641fed972d54a32924ce78d",
-          "original_archive_path": "characters/123321/styles/disney/123321__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/hermes-user-123321/gothic.webp",
           "sha256": "d3b6c79092a8da2e03ad0da8d3d6a6d5cd37878b03c3f56ad7350d8411242f3d",
           "original_sha256": "1b1c678878048ea6679211e82e12f25d8c8e9b9e90632b3a01903359379561f0",
           "original_archive_path": "characters/123321/styles/gothic/123321__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/hermes-user-123321/hyper-realistic.webp",
-          "sha256": "8c63668d31484ba1ea054fa8fc4ede4664e1a6e27087ce571aa67bd951005d5f",
-          "original_sha256": "799987f56e3a4891c17967e15d6426a14835654c8daab8982e7fe6d9def72404",
-          "original_archive_path": "characters/123321/styles/hyper-realistic/123321__sheet__hyper-realistic__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1200,28 +1096,42 @@
           "original_archive_path": "characters/123321/styles/mecha/123321__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/hermes-user-123321/rick-and-morty.webp",
-          "sha256": "4726475fae18023f5d2adf4058815c3048647eaddd876f1eaed72277827ac6ad",
-          "original_sha256": "c563e2632e74de384090a5eab5c0c674d7684d73d49556ef7d6210e520d1555a",
-          "original_archive_path": "characters/123321/styles/rick-and-morty/123321__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/hermes-user-123321.png",
-      "browse_preview": "images/previews/library-hermes-user-123321.webp",
-      "reader": "library/read/characters/hermes-user-123321.html"
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/hermes-user-123321/anime.webp",
+      "reader": "library/read/characters/hermes-user-123321.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/hermes-user-123321/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/hermes-user-123321/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/hermes-user-123321/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/hermes-user-123321/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/hermes-user-123321/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "isneezekittens",
       "name": "I Sneeze Kittens",
       "group": "nous",
       "profile": "characters/isneezekittens.md",
-      "sheets_page": "characters/sheets/isneezekittens.md",
+      "sheets_page": "characters/isneezekittens.md",
       "sheets": [
         {
           "style": "anime",
@@ -1251,15 +1161,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/isneezekittens/disney.webp",
-          "sha256": "48f44741c4a4b2b8ee9093163eb52933124d254438f8449e4c58cb1e688d0c84",
-          "original_sha256": "3b88464696d1bc548aab753b61608f977a3ee07538a84455ebcf0c382eb96429",
-          "original_archive_path": "characters/i-sneeze-kittens/styles/disney/i-sneeze-kittens__sheet__disney__v01.png",
-          "width": 1254,
-          "height": 1254
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/isneezekittens/gothic.webp",
           "sha256": "30e4eaec37f8641a70e7fa3c20e8372266f0ed27afe805ed684b22eaded03d22",
@@ -1267,15 +1168,6 @@
           "original_archive_path": "characters/i-sneeze-kittens/styles/gothic/i-sneeze-kittens__sheet__gothic__v01.png",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/isneezekittens/hyper-realistic.webp",
-          "sha256": "ba641ca4c778091e9761ae1b018117702548e808a0437067deddfc95ff71c563",
-          "original_sha256": "779256540ffa7bcadfe01b9f7666c5964f119fc48314dcec328b5da7c361f831",
-          "original_archive_path": "characters/i-sneeze-kittens/styles/hyper-realistic/i-sneeze-kittens__sheet__hyper-realistic__v01.png",
-          "width": 1536,
-          "height": 1024
         },
         {
           "style": "ink-pen-sketch",
@@ -1294,46 +1186,70 @@
           "original_archive_path": "characters/i-sneeze-kittens/styles/mecha/i-sneeze-kittens__sheet__mecha__v01.png",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/isneezekittens/rick-and-morty.webp",
-          "sha256": "ad4f46e394f76c44e4181984e017ac571f0f16b77d72daaf088d30571c5842e5",
-          "original_sha256": "36e0d35fa6ca864018712f2a257514278383cd2995c8822b1e8830c2d7ca9801",
-          "original_archive_path": "characters/i-sneeze-kittens/styles/rick-and-morty/i-sneeze-kittens__sheet__rick-and-morty__v01.png",
-          "width": 1254,
-          "height": 1254
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/isneezekittens-character-sheet.png",
-      "browse_preview": "images/previews/library-isneezekittens.webp",
-      "reader": "library/read/characters/isneezekittens.html"
+      "browse_preview": "images/isneezekittens-character-sheet.png",
+      "reader": "library/read/characters/isneezekittens.html",
+      "selected_references": [
+        {
+          "preview": "images/isneezekittens-character-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/isneezekittens/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "mephisto",
       "name": "Mephisto",
       "primary_reference": "images/mephisto-snow-portrait.png",
-      "additional_references": [
-        "images/mephisto-cafe.png",
-        "images/mephisto-motorcycle.png",
-        "images/mephisto-sword-scene.png"
-      ],
+      "additional_references": [],
       "visual_status": "selected-reference-artwork",
       "group": "nous",
       "profile": "characters/mephisto.md",
-      "sheets_page": "characters/sheets/mephisto.md",
+      "sheets_page": "characters/mephisto.md",
       "sheets": [],
       "publication_hold": false,
-      "browse_preview": "images/previews/library-mephisto.webp",
-      "reader": "library/read/characters/mephisto.html"
+      "browse_preview": "images/mephisto-snow-portrait.png",
+      "reader": "library/read/characters/mephisto.html",
+      "selected_references": [
+        {
+          "preview": "images/mephisto-snow-portrait.png",
+          "label": "Primary reference"
+        }
+      ]
     },
     {
       "id": "mgf-654",
       "name": "MGF.654",
       "group": "nous",
       "profile": "characters/mgf-654.md",
-      "sheets_page": "characters/sheets/mgf-654.md",
+      "sheets_page": "characters/mgf-654.md",
       "sheets": [
         {
           "style": "anime",
@@ -1419,15 +1335,54 @@
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/mgf-654/anime.webp",
-      "browse_preview": "images/previews/library-mgf-654.webp",
-      "reader": "library/read/characters/mgf-654.html"
+      "browse_preview": "images/character-sheets/mgf-654/anime.webp",
+      "reader": "library/read/characters/mgf-654.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/mgf-654/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/disney.webp",
+          "label": "disney"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "images/character-sheets/mgf-654/rick-and-morty.webp",
+          "label": "rick and morty"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "noctis",
       "name": "Noctis",
       "group": "nous",
       "profile": "characters/noctis.md",
-      "sheets_page": "characters/sheets/noctis.md",
+      "sheets_page": "characters/noctis.md",
       "sheets": [
         {
           "style": "anime",
@@ -1453,15 +1408,6 @@
           "sha256": "680df8c958037d9318661734fde5a62acf26413ee6525bb05e0f78bc099aa01f",
           "original_sha256": "e27d4f9eb069c22104877e5a017544774bcb4138e5909e65bd75abae106525eb",
           "original_archive_path": "characters/noctis/styles/claymation-stop-motion/noctis__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/noctis/disney.webp",
-          "sha256": "2a49b344e8b8c9822320e4fe7818c364aed65900d8fd45acdce3788ab05cc39b",
-          "original_sha256": "f3ab8b876b8e3d1c09b082ae94879ad94671d7c3a5fd531615770c6255c386ab",
-          "original_archive_path": "characters/noctis/styles/disney/noctis__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1500,28 +1446,54 @@
           "original_archive_path": "characters/noctis/styles/mecha/noctis__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/noctis/rick-and-morty.webp",
-          "sha256": "ddf465bbc6c766a416ef126a709b0d6d8ae78dbd1c4b227d3721d065f64b77a0",
-          "original_sha256": "219a391850e6655a8bd64de451b9c3a3702148b430fb1844caac68e3eb1d542a",
-          "original_archive_path": "characters/noctis/styles/rick-and-morty/noctis__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/noctis-sheet.png",
-      "browse_preview": "images/previews/library-noctis.webp",
-      "reader": "library/read/characters/noctis.html"
+      "browse_preview": "images/noctis-sheet.png",
+      "reader": "library/read/characters/noctis.html",
+      "selected_references": [
+        {
+          "preview": "images/noctis-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/noctis/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/noctis/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/noctis/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/noctis/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/noctis/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/noctis/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/noctis/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "nous-girl",
       "name": "Nous Girl",
       "group": "nous",
       "profile": "characters/nous-girl.md",
-      "sheets_page": "characters/sheets/nous-girl.md",
+      "sheets_page": "characters/nous-girl.md",
       "sheets": [
         {
           "style": "anime",
@@ -1551,29 +1523,11 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/nous-girl/disney.webp",
-          "sha256": "1d546deb586e95d10035ccfa469321b7d5c3fd745290983124d73b2401433a6b",
-          "original_sha256": "ffb91c13928ebfe5a2c0ad797fc45cff4544a0d1b7c2b045f8dbfdd6aa27c70e",
-          "original_archive_path": "characters/nousgirl/styles/disney/nousgirl__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/nous-girl/gothic.webp",
           "sha256": "2404fc38eb6eaed94ecae57d6b015f7786da8550a26738f2e621e68e9e7a4a57",
           "original_sha256": "8ea75e2e9d85280c32fcd8bc40513e0ccaf459d36152656549c9e9752b63cac0",
           "original_archive_path": "characters/nousgirl/styles/gothic/nousgirl__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/nous-girl/hyper-realistic.webp",
-          "sha256": "84ea19954e8a62bfe9812eab1e7ccd232525fff6b4d9771da3514b15bccb90d4",
-          "original_sha256": "5ac3f0cbc67596a22d5d2d97ed97d7849bb719279230695d24332ff7177a7982",
-          "original_archive_path": "characters/nousgirl/styles/hyper-realistic/nousgirl__sheet__hyper-realistic__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1594,31 +1548,57 @@
           "original_archive_path": "characters/nousgirl/styles/mecha/nousgirl__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/nous-girl/rick-and-morty.webp",
-          "sha256": "d93dc9a580377d8da128eb399a5685c2c9c340702ba215f27c900bac51e05c55",
-          "original_sha256": "a1a646ef81bde7040c3cc6a0a6976eb6118705e2d413a5f4496237f822476c5f",
-          "original_archive_path": "characters/nousgirl/styles/rick-and-morty/nousgirl__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/nous-girl-reference.png",
-      "browse_preview": "images/previews/library-nous-girl.webp",
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/nous-girl/anime.webp",
       "reader": "library/read/characters/nous-girl.html",
       "aliases": [
         "NousGirl"
-      ]
+      ],
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/nous-girl/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/nous-girl/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/nous-girl/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/nous-girl/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/nous-girl/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/nous-girl/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "images/nous-girl-concept-studies.png",
+          "label": "Artwork"
+        },
+        {
+          "preview": "images/nous-girl-headphone-expression-studies.png",
+          "label": "Artwork"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "quark2world",
       "name": "quark2world",
       "group": "nous",
       "profile": "characters/quark2world.md",
-      "sheets_page": "characters/sheets/quark2world.md",
+      "sheets_page": "characters/quark2world.md",
       "sheets": [
         {
           "style": "anime",
@@ -1644,15 +1624,6 @@
           "sha256": "e55f4ca29e52d12d769a0d777410bf2f3393b7fdb4076fe6b3f0aef538e9557d",
           "original_sha256": "1ed74055701041f81707f8a64ace10ddbb23addbff1779abb81276d233defcdf",
           "original_archive_path": "characters/quark2world/styles/claymation-stop-motion/quark2world__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/quark2world/disney.webp",
-          "sha256": "54cde18c3456530a5879540dba766d26ea75bf5edc76bb3e9610d5833549d9e6",
-          "original_sha256": "4f733c8210d7d274900588c400348d0eb4ffcd12fd62d1544e5b37a6f1705381",
-          "original_archive_path": "characters/quark2world/styles/disney/quark2world__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1691,34 +1662,60 @@
           "original_archive_path": "characters/quark2world/styles/mecha/quark2world__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/quark2world/rick-and-morty.webp",
-          "sha256": "8880c28cf1b373e8eaed9f8ab83e32dadf169ca902606f482fb5bf3b3700906a",
-          "original_sha256": "d4d815d41307709bcf2302c932679b30811727eb9cc6f776c209f146e8b7eabb",
-          "original_archive_path": "characters/quark2world/styles/rick-and-morty/quark2world__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/quark2world-main.png",
-      "browse_preview": "images/previews/library-quark2world.webp",
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/quark2world/anime.webp",
       "reader": "library/read/characters/quark2world.html",
       "aliases": [
         "Quark",
         "quark2world",
         "Quark2World",
         "amglolification"
-      ]
+      ],
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/quark2world/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/quark2world/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "images/quark2world-sheet.png",
+          "label": "Artwork"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "realtimeuk",
       "name": "realtimeuk",
       "group": "nous",
       "profile": "characters/realtimeuk.md",
-      "sheets_page": "characters/sheets/realtimeuk.md",
+      "sheets_page": "characters/realtimeuk.md",
       "sheets": [
         {
           "style": "anime",
@@ -1748,29 +1745,11 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/realtimeuk/disney.webp",
-          "sha256": "d7de995c14e36e53600453f78c8b6b0d78ec4e26e3c77636c87eb80c95c39d19",
-          "original_sha256": "1e696a9364433ebce3c94faa45acf3fa524a3198b4ca6754659b23fb7f41f5d9",
-          "original_archive_path": "characters/realtimeuk/styles/disney/realtimeuk__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/realtimeuk/gothic.webp",
           "sha256": "209047e2c79b48a07041ba096b964d87566800d974ab725cdccb3607c438c42a",
           "original_sha256": "4736d11d8bee4ec0519468b85c9f45847210f4cd498d92554c892de1acba492c",
           "original_archive_path": "characters/realtimeuk/styles/gothic/realtimeuk__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/realtimeuk/hyper-realistic.webp",
-          "sha256": "b0ecafa86edb141a86c458b4c0e4bd214afd27a0e335be484265c6760fab672c",
-          "original_sha256": "168109043309bd62f81a1fdbebea3db80b27cb44ea234448a3c3c7620805af44",
-          "original_archive_path": "characters/realtimeuk/styles/hyper-realistic/realtimeuk__sheet__hyper-realistic__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1791,38 +1770,47 @@
           "original_archive_path": "characters/realtimeuk/styles/mecha/realtimeuk__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/realtimeuk/rick-and-morty.webp",
-          "sha256": "1ec77dc231989a954255caa9968edbe8d8cb98025920f165428b0b3b62c9555f",
-          "original_sha256": "4320a2cce2ae747f7b489f443b235960eafe399780e0446b50bdb03387a9aa45",
-          "original_archive_path": "characters/realtimeuk/styles/rick-and-morty/realtimeuk__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/realtimeuk/anime.webp",
-      "browse_preview": "images/previews/library-realtimeuk.webp",
-      "reader": "library/read/characters/realtimeuk.html"
+      "browse_preview": "images/character-sheets/realtimeuk/anime.webp",
+      "reader": "library/read/characters/realtimeuk.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/realtimeuk/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/realtimeuk/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/realtimeuk/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/realtimeuk/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/realtimeuk/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/realtimeuk/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "sahil",
       "name": "Sahil",
       "group": "nous",
       "profile": "characters/sahil.md",
-      "sheets_page": "characters/sheets/sahil.md",
+      "sheets_page": "characters/sahil.md",
       "sheets": [
-        {
-          "style": "anime",
-          "preview": "images/character-sheets/sahil/anime.webp",
-          "sha256": "b1665441f38031fc72de5f21df103cb82e539297fe1123055c22dbfa6e41e53a",
-          "original_sha256": "aae0a96088abc5edb105afe710321c80fc3db72e393650530e6dfd4a1665abc5",
-          "original_archive_path": "characters/sahil/styles/anime/sahil__sheet__anime__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
         {
           "style": "chibi",
           "preview": "images/character-sheets/sahil/chibi.webp",
@@ -1838,15 +1826,6 @@
           "sha256": "e54ec6c4852ef48f367d5f15139208897735ccdc5605e940db52e604566d9e97",
           "original_sha256": "06ca59d40e9c3687bba587c7b5fdd6741fa5dcdf47100c924879c831c5a4add2",
           "original_archive_path": "characters/sahil/styles/claymation-stop-motion/sahil__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/sahil/disney.webp",
-          "sha256": "0a3c037e0784d03fb773ae6dde998907be79050cf2775b552f4fe85ff208a0f7",
-          "original_sha256": "3dbc2546b0ee379813ca45a57ed7792cd9930d138385cc7e14079756ae625daf",
-          "original_archive_path": "characters/sahil/styles/disney/sahil__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1887,15 +1866,6 @@
           "height": 1024
         },
         {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/sahil/rick-and-morty.webp",
-          "sha256": "2c440b1e99ac245c4fdc93573e008c88b04261f006e8f7069e061e54878f4692",
-          "original_sha256": "04cf0fdfa34f2d200d06d6332092b94f14a20c63d7eefe229b5837ad10149643",
-          "original_archive_path": "characters/sahil/styles/rick-and-morty/sahil__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "samurai",
           "preview": "images/character-sheets/sahil/samurai.webp",
           "sha256": "558df0e901703735007829f97d63474045be3173c7c1bf549c92647ad8f4c046",
@@ -1906,16 +1876,47 @@
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/character-sheets/sahil/anime.webp",
-      "browse_preview": "images/previews/library-sahil.webp",
-      "reader": "library/read/characters/sahil.html"
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/sahil/chibi.webp",
+      "reader": "library/read/characters/sahil.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/sahil/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/sahil/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/sahil/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/sahil/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/sahil/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/sahil/mecha.webp",
+          "label": "mecha"
+        },
+        {
+          "preview": "images/character-sheets/sahil/samurai.webp",
+          "label": "samurai"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "salt555",
       "name": "salt555",
       "group": "nous",
       "profile": "characters/salt555.md",
-      "sheets_page": "characters/sheets/salt555.md",
+      "sheets_page": "characters/salt555.md",
       "sheets": [
         {
           "style": "anime",
@@ -1941,15 +1942,6 @@
           "sha256": "d374cc596cfb0462d7617fca4b0dbce4a0339345ab09635a459116532e2c6724",
           "original_sha256": "41b4e0639921849d2baed862e3bad61e69555e22ea7b796d3b5d6c068d3740e9",
           "original_archive_path": "characters/salt555/styles/claymation-stop-motion/salt555__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/salt555/disney.webp",
-          "sha256": "644ac43460f5e3144884540627fc6fd65150af01947d6599f991cfca92ec10b4",
-          "original_sha256": "b2a1fa32165bab2a9cbdc42e37101eb57becc60456850f4cf3540967fc9dd608",
-          "original_archive_path": "characters/salt555/styles/disney/salt555__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -1988,21 +1980,43 @@
           "original_archive_path": "characters/salt555/styles/mecha/salt555__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/salt555/rick-and-morty.webp",
-          "sha256": "cad7daaaef8ba8a01c0e42e19ca48800cee43c0ee2892e2e6352e78412a94827",
-          "original_sha256": "f1042d6e7e5d5d372167c55720d611de2242dc030e7fecd5721b6860975448d6",
-          "original_archive_path": "characters/salt555/styles/rick-and-morty/salt555__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/salt555/anime.webp",
-      "browse_preview": "images/previews/library-salt555.webp",
-      "reader": "library/read/characters/salt555.html"
+      "browse_preview": "images/character-sheets/salt555/anime.webp",
+      "reader": "library/read/characters/salt555.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/salt555/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/salt555/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/salt555/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/salt555/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/salt555/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/salt555/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/salt555/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "scary-jerry",
@@ -2014,15 +2028,24 @@
       ],
       "publication_hold": false,
       "primary_reference": "images/scary-jerry-turnaround.png",
-      "browse_preview": "images/previews/library-scary-jerry.webp",
-      "reader": "library/read/characters/scary-jerry.html"
+      "browse_preview": "images/scary-jerry-turnaround.png",
+      "reader": "library/read/characters/scary-jerry.html",
+      "selected_references": [
+        {
+          "preview": "images/scary-jerry-turnaround.png",
+          "label": "Primary reference"
+        }
+      ],
+      "sheets_page": "characters/scary-jerry.md",
+      "sheets": [],
+      "additional_references": []
     },
     {
       "id": "shawncleta",
       "name": "shawncleta",
       "group": "nous",
       "profile": "characters/shawncleta.md",
-      "sheets_page": "characters/sheets/shawncleta.md",
+      "sheets_page": "characters/shawncleta.md",
       "sheets": [
         {
           "style": "anime",
@@ -2052,42 +2075,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/shawncleta/disney.webp",
-          "sha256": "846ec3e76294c48b05a32e1ceb42ca80beb64cc3ed2ba3dd11c0c5044c24cf10",
-          "original_sha256": "afe4e2c9862d57e5733b627786b02ed84a0e3122e3519605f3e4b3bf7cbc088d",
-          "original_archive_path": "characters/shawncleta/styles/disney/shawncleta__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/shawncleta/gothic.webp",
-          "sha256": "c80a5df18f557f89767d137dd0a518d0b300e798c5c7e9b8c6c2d6b9741c40b4",
-          "original_sha256": "b29b7512c9b254a45234037a7abd6bbf6f807cd9b02dc58b16afd27d68d6ff32",
-          "original_archive_path": "characters/shawncleta/styles/gothic/shawncleta__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/shawncleta/hyper-realistic.webp",
-          "sha256": "1bca78bbc074e4da7578c2d8c612ff906a062a379b0e4c9e1a79104d1766bfea",
-          "original_sha256": "1625d53cc0e2891ddec1682c8b953216ef6bb2a931ba56e81007df2ff2cf359a",
-          "original_archive_path": "characters/shawncleta/styles/hyper-realistic/shawncleta__sheet__hyper-realistic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/shawncleta/ink-pen-sketch.webp",
-          "sha256": "ad542267db9e44b2d0090522a88c0b9fead19451de0b4a6e2ff7f6e8891cabd0",
-          "original_sha256": "156ff74f6ea8a7f2eecf480c8808433d1d5619c8beba09e1defa686f3c2cce3d",
-          "original_archive_path": "characters/shawncleta/styles/ink-pen-sketch/shawncleta__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "mecha",
           "preview": "images/character-sheets/shawncleta/mecha.webp",
           "sha256": "9b86540852825ddf4f3f26aeef5b4e2c171a9bc0250cff1ac03e1e806e48f3e7",
@@ -2095,31 +2082,41 @@
           "original_archive_path": "characters/shawncleta/styles/mecha/shawncleta__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/shawncleta/rick-and-morty.webp",
-          "sha256": "49d4c6f4206b51126ff5dc5b2e95ab0cf614c056f1cb91ad3823c75899b46878",
-          "original_sha256": "bda4adc21eacdf8985be3c6321d0a58b80dc0744f251d5cd1c6a32df65d7994e",
-          "original_archive_path": "characters/shawncleta/styles/rick-and-morty/shawncleta__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/shawncleta/anime.webp",
-      "browse_preview": "images/previews/library-shawncleta.webp",
+      "browse_preview": "images/character-sheets/shawncleta/anime.webp",
       "reader": "library/read/characters/shawncleta.html",
       "aliases": [
         "Shawn Cleta"
-      ]
+      ],
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/shawncleta/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/shawncleta/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/shawncleta/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/shawncleta/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "sidbin",
-      "name": "Sidbin \u2014 Mirror Shade",
+      "name": "Sidbin — Mirror Shade",
       "group": "nous",
       "profile": "characters/sidbin.md",
-      "sheets_page": "characters/sheets/sidbin.md",
+      "sheets_page": "characters/sidbin.md",
       "sheets": [
         {
           "style": "anime",
@@ -2131,29 +2128,11 @@
           "height": 1024
         },
         {
-          "style": "chibi",
-          "preview": "images/character-sheets/sidbin/chibi.webp",
-          "sha256": "6e2783efbe2cbc5052728022925c50f39deb5ad92ed57a6c5f38ff0b3f2f4010",
-          "original_sha256": "9f4e99a597d780719be497c183642361c2d69c3bf9b2809314f0b87129189950",
-          "original_archive_path": "characters/sidbin/styles/chibi/sidbin__sheet__chibi__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "claymation-stop-motion",
           "preview": "images/character-sheets/sidbin/claymation-stop-motion.webp",
           "sha256": "c8a38e2f9c75536e33e911eb8fcae04e4f447c54ba04a642658b1a84d492f3ae",
           "original_sha256": "bb33a583360078c2eeb7def2d3c11534e99c5a804f7d762e18db8ec08dbc602a",
           "original_archive_path": "characters/sidbin/styles/claymation-stop-motion/sidbin__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/sidbin/disney.webp",
-          "sha256": "107c38582f173ae6d814274785d89e3265d59355530eaf06cb12c13d04a9efea",
-          "original_sha256": "53fb8dfad231cce0e9ba49e30ad919087e3942dc5bd8835ea0c391ac5480308b",
-          "original_archive_path": "characters/sidbin/styles/disney/sidbin__sheet__disney__v01.jpeg",
           "width": 1536,
           "height": 1024
         },
@@ -2192,28 +2171,50 @@
           "original_archive_path": "characters/sidbin/styles/mecha/sidbin__sheet__mecha__v01.jpeg",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/sidbin/rick-and-morty.webp",
-          "sha256": "d54cdae70401095311006ea40b57523eeee67a189ea1f866871b7a3a415325d9",
-          "original_sha256": "6161b646f8873028b228c0f311b933453f8a7eaad2bac97627a2062f4aef56b0",
-          "original_archive_path": "characters/sidbin/styles/rick-and-morty/sidbin__sheet__rick-and-morty__v01.jpeg",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/sidbin-sheet.png",
-      "browse_preview": "images/previews/library-sidbin.webp",
-      "reader": "library/read/characters/sidbin.html"
+      "browse_preview": "images/sidbin-sheet.png",
+      "reader": "library/read/characters/sidbin.html",
+      "selected_references": [
+        {
+          "preview": "images/sidbin-sheet.png",
+          "label": "Mirror Shade — Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/anime.webp",
+          "label": "Mirror Shade — anime"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/claymation-stop-motion.webp",
+          "label": "Mirror Shade — claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/gothic.webp",
+          "label": "Mirror Shade — gothic"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/hyper-realistic.webp",
+          "label": "Mirror Shade — hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/ink-pen-sketch.webp",
+          "label": "Mirror Shade — ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/sidbin/mecha.webp",
+          "label": "Mirror Shade — mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "sudo-nightwing",
       "name": "sudo-nightwing",
       "group": "nous",
       "profile": "characters/sudo-nightwing.md",
-      "sheets_page": "characters/sheets/sudo-nightwing.md",
+      "sheets_page": "characters/sudo-nightwing.md",
       "sheets": [
         {
           "style": "anime",
@@ -2223,65 +2224,27 @@
           "original_archive_path": "characters/sudo-nightwing/styles/anime/sudo-nightwing__sheet__anime__v01.png",
           "width": 1448,
           "height": 1086
-        },
-        {
-          "style": "chibi",
-          "preview": "images/character-sheets/sudo-nightwing/chibi.webp",
-          "sha256": "b08e7133e51a3b33bb04f92122b71a69fcd15580da2b823af1798683ddf5b81a",
-          "original_sha256": "ae0d98a89dc979c9d42968bf330ceca7f08867ed13f372f9de822313d82eb43a",
-          "original_archive_path": "characters/sudo-nightwing/styles/chibi/sudo-nightwing__sheet__chibi__v01.png",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/sudo-nightwing/disney.webp",
-          "sha256": "5c7712fdbb142c56b4ea04f16f5bb306855ade55da3aea35a15b2291d457a255",
-          "original_sha256": "3b8fe52e76cc1d59661bace0b95a0646142482c226890f132093d4c45dc5e938",
-          "original_archive_path": "characters/sudo-nightwing/styles/disney/sudo-nightwing__sheet__disney__v01.png",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/sudo-nightwing/gothic.webp",
-          "sha256": "fdf8256d9098c637c449b684f8c9ec8d6c32f0d226a5ad9a7e89c1bda440ca6e",
-          "original_sha256": "db72e9b786c2467db7d86010992b1ac258254c64c6d8590e3027c685d7cd8314",
-          "original_archive_path": "characters/sudo-nightwing/styles/gothic/sudo-nightwing__sheet__gothic__v01.png",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "mecha",
-          "preview": "images/character-sheets/sudo-nightwing/mecha.webp",
-          "sha256": "85a8a7f4a8ac812c97f7188387773ad6620bdc886f4bf622e6da24cf818c25ae",
-          "original_sha256": "d4bdab5157fa57c39b7411a2284c97c469a10c1f4743e090f5266e721ea83a54",
-          "original_archive_path": "characters/sudo-nightwing/styles/mecha/sudo-nightwing__sheet__mecha__v01.png",
-          "width": 1448,
-          "height": 1086
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/sudo-nightwing/rick-and-morty.webp",
-          "sha256": "9a2a5c60a48587e838db1b27bb5e704aed4ab1524aabe0f8fa72e440fb6df9dd",
-          "original_sha256": "52e61fa858ecbcc29e7a9a0d82dd265c91e2e12c24fb0695c4abb37e4ba08928",
-          "original_archive_path": "characters/sudo-nightwing/styles/rick-and-morty/sudo-nightwing__sheet__rick-and-morty__v01.png",
-          "width": 1448,
-          "height": 1086
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/sudo-nightwing/anime.webp",
       "visual_status": "supplementary-reference-art",
-      "browse_preview": "images/previews/library-sudo-nightwing.webp",
-      "reader": "library/read/characters/sudo-nightwing.html"
+      "browse_preview": "images/character-sheets/sudo-nightwing/anime.webp",
+      "reader": "library/read/characters/sudo-nightwing.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/sudo-nightwing/anime.webp",
+          "label": "Primary reference"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "suzu",
       "name": "Suzu",
       "group": "nous",
       "profile": "characters/suzu.md",
-      "sheets_page": "characters/sheets/suzu.md",
+      "sheets_page": "characters/suzu.md",
       "sheets": [
         {
           "style": "anime",
@@ -2311,29 +2274,11 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/suzu/disney.webp",
-          "sha256": "60ed8906c993f98097aaa41cdf94bf2c9b342865d97783c7f828bd2d2503aedc",
-          "original_sha256": "f74efb12f3fbb90f511b1805783c680a29cd50436ccb76f2d2d2c9f533aaf243",
-          "original_archive_path": "characters/suzu/styles/disney/suzu__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/suzu/gothic.webp",
           "sha256": "d6471e2175bec13d4cd0c0536ec4b4a976c86f7edc5d421781a7b684c1967b8b",
           "original_sha256": "8daef21dd764876d3cec84cab357139a94a8f13e76b87b0668344157de7ac265",
           "original_archive_path": "characters/suzu/styles/gothic/suzu__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/suzu/hyper-realistic.webp",
-          "sha256": "e97d86f94150671bc5b07b794f1d2bd7aab90645d4df378d35fe29bb0af27420",
-          "original_sha256": "3086858737ba8863d0075209c60ee5b3119405cce2db3b513684d4de4295cc06",
-          "original_archive_path": "characters/suzu/styles/hyper-realistic/suzu__sheet__hyper-realistic__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -2354,29 +2299,47 @@
           "original_archive_path": "characters/suzu/styles/mecha/suzu__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/suzu/rick-and-morty.webp",
-          "sha256": "f3964409f19ea5047ea016d51dc68774b51d5997d49eab66d32f5b2d5a52c3a6",
-          "original_sha256": "b3876c1dc5867375b77ec8486c9e9ac11bd124786c1a37266a3e8729331750ad",
-          "original_archive_path": "characters/suzu/styles/rick-and-morty/suzu__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/suzu/anime.webp",
       "visual_status": "supplementary-reference-art",
-      "browse_preview": "images/previews/library-suzu.webp",
-      "reader": "library/read/characters/suzu.html"
+      "browse_preview": "images/character-sheets/suzu/anime.webp",
+      "reader": "library/read/characters/suzu.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/suzu/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/suzu/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/suzu/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/suzu/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/suzu/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/suzu/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "tdamre",
       "name": "tdamre",
       "group": "nous",
       "profile": "characters/tdamre.md",
-      "sheets_page": "characters/sheets/tdamre.md",
+      "sheets_page": "characters/tdamre.md",
       "sheets": [
         {
           "style": "anime",
@@ -2402,15 +2365,6 @@
           "sha256": "e756e4803449095a54aedab784bb85a5b578818444a101b4bdc670ea4e0a2765",
           "original_sha256": "99562070a4ee6a290ebe2c4ba9581d033ee82850e491c25c37dc3ad8bed0dbae",
           "original_archive_path": "characters/tdamre/styles/claymation-stop-motion/tdamre__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/tdamre/disney.webp",
-          "sha256": "13fe4ad613a0961c102529303b197df9b613b493fae503aceb403bcec9550a7f",
-          "original_sha256": "2953bfbf6148c0fce51703dfdd880dcc9a4c5f97fdfd9d6a61d4eb044ee0cec9",
-          "original_archive_path": "characters/tdamre/styles/disney/tdamre__sheet__disney__v01.png",
           "width": 1536,
           "height": 1024
         },
@@ -2449,28 +2403,50 @@
           "original_archive_path": "characters/tdamre/styles/mecha/tdamre__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/tdamre/rick-and-morty.webp",
-          "sha256": "6c68be46852c14b393ec55d8847fd2661dcc707a98e0ba305f04c1d69884861e",
-          "original_sha256": "0064eb2a50b5a71bd852e54ff87f2fa0e8712c69665eec62ede8caca1ceef1f6",
-          "original_archive_path": "characters/tdamre/styles/rick-and-morty/tdamre__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/tdamre/anime.webp",
-      "browse_preview": "images/previews/library-tdamre.webp",
-      "reader": "library/read/characters/tdamre.html"
+      "browse_preview": "images/character-sheets/tdamre/anime.webp",
+      "reader": "library/read/characters/tdamre.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/tdamre/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/hyper-realistic.webp",
+          "label": "hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/tdamre/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "teknium",
       "name": "Teknium",
       "group": "nous",
       "profile": "characters/teknium.md",
-      "sheets_page": "characters/sheets/teknium.md",
+      "sheets_page": "characters/teknium.md",
       "sheets": [
         {
           "style": "anime",
@@ -2482,62 +2458,7 @@
           "height": 1024,
           "approval_status": "approved-supplementary",
           "label": "Anime",
-          "credit_markdown": "From [Sahil\u2019s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse)."
-        },
-        {
-          "style": "chess-themed-pose-expression",
-          "preview": "images/character-sheets/teknium/chess-themed-pose-expression.webp",
-          "sha256": "1e8075f1237fe2c48a8e6dd961a45750ba5b6a666a93a0d0e3065186b5c69481",
-          "original": "images/character-sheets/teknium/chess-themed-pose-expression.png",
-          "original_sha256": "00dde58e32a4f47a6dec16b419c8e31c6ae187781ec9f9d3f3d223646c2bf20d",
-          "width": 1448,
-          "height": 1086,
-          "approval_status": "approved-supplementary",
-          "label": "Chess-themed alternate \u2014 pose and expression sheet"
-        },
-        {
-          "style": "chibi",
-          "preview": "images/character-sheets/teknium/chibi.webp",
-          "sha256": "ab4d3d83ae487137582a39e81171ace199f58e9e9f175247e8cbc9cd4de87b86",
-          "original_sha256": "4d5b162a6fcc87589898ae377b453ef761e62ab5f31d4c5cbe8d0c463131040c",
-          "original_archive_path": "characters/teknium/styles/chibi/teknium__sheet__chibi__v01.jpeg",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Chibi"
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/teknium/disney.webp",
-          "sha256": "09dd190c6f34059d388a0a275270232d07d89efa50d18c244c2ec19edaed424e",
-          "original_sha256": "2a972e9ef0d8dfb25569782b619791331b1e30466d4e732887563d5f40abb3cc",
-          "original_archive_path": "characters/teknium/styles/disney/teknium__sheet__disney__v01.jpeg",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Disney"
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/teknium/gothic.webp",
-          "sha256": "48a60f31baa3f4ae8b0f05a8551d99ac0ed15bfa0a8e6196533046ce727ae6e8",
-          "original_sha256": "8cd7ee3f47f0d362832c4bfaf1f657b04dd44496fd6b26c636f54468df25e761",
-          "original_archive_path": "characters/teknium/styles/gothic/teknium__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Gothic"
-        },
-        {
-          "style": "ink-pen-sketch",
-          "preview": "images/character-sheets/teknium/ink-pen-sketch.webp",
-          "sha256": "a5a7c0b6ab7054fb299d130505d1fc40d90994938f85897de057622118e85272",
-          "original_sha256": "86e64843b204283eb36b87a255a8a5ad421213ddbcf899857f6cd2c74c8338bf",
-          "original_archive_path": "characters/teknium/styles/ink-pen-sketch/teknium__sheet__ink-pen-sketch__v01.png",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Ink / pen sketch"
+          "credit_markdown": "From [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse)."
         },
         {
           "style": "mecha",
@@ -2549,62 +2470,35 @@
           "height": 1024,
           "approval_status": "approved-supplementary",
           "label": "Mecha"
-        },
-        {
-          "style": "punk",
-          "preview": "images/character-sheets/teknium/punk.webp",
-          "sha256": "831afd953f556d3aad1552aa1e500f23547eeeb5ca40a0ea5b1ed46dbd60a894",
-          "original_sha256": "7f13132c3d821ad3bbbd657a94b68b6b1776f2a690ae80fa667d3ea136469445",
-          "original_archive_path": "characters/teknium/styles/punk/teknium__sheet__punk__v01.jpeg",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Punk"
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/teknium/rick-and-morty.webp",
-          "sha256": "b4e060471806d27448d539df18c0ec01cb9773a9f6617683b8a2010269e959c7",
-          "original_sha256": "85a586ba49544c936896f9506fa8dc5c89c8dcfddda627b7780ca96f972899c2",
-          "original_archive_path": "characters/teknium/styles/rick-and-morty/teknium__sheet__rick-and-morty__v01.jpeg",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "approved-supplementary",
-          "label": "Rick and Morty"
-        },
-        {
-          "style": "claymation-stop-motion",
-          "preview": "images/character-sheets/teknium/claymation-stop-motion.webp",
-          "sha256": "3943c7a6b4545220bface98610ae91e26b6669ff3b1aa84d722c73b1a23dfbee",
-          "original_sha256": "2e1d0040b541b867c8b5231bc0df5a1e7afa9a5c2f712c9796e93521622c2666",
-          "original_archive_path": "characters/teknium/styles/claymation-stop-motion/teknium__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "excluded-from-display"
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/teknium/hyper-realistic.webp",
-          "sha256": "0ebb23e97022805316cf70c2ce7cca3338591dfff17c3a530acc7623bc612118",
-          "original_sha256": "9bb52af3a8d81b5cc1af540f3018c551f5326e773acb353edb26897f1125eadb",
-          "original_archive_path": "characters/teknium/styles/hyper-realistic/teknium__sheet__hyper-realistic__v01.png",
-          "width": 1536,
-          "height": 1024,
-          "approval_status": "excluded-from-display"
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/teknium-leafage-shades.png",
+      "primary_reference": null,
       "alternate_art_approval": "individual-Mike-review-required",
-      "browse_preview": "images/previews/library-teknium.webp",
-      "reader": "library/read/characters/teknium.html"
+      "browse_preview": "images/character-sheets/teknium/anime.webp",
+      "reader": "library/read/characters/teknium.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/teknium/anime.webp",
+          "label": "Anime"
+        },
+        {
+          "preview": "images/character-sheets/teknium/mecha.webp",
+          "label": "Mecha"
+        },
+        {
+          "preview": "images/character-sheets/teknium/chess-themed-pose-expression.png",
+          "label": "Artwork"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "tinuviel",
-      "name": "Tinuviel \u2014 The Starry Wanderer",
+      "name": "Tinuviel — The Starry Wanderer",
       "group": "nous",
       "profile": "characters/tinuviel.md",
-      "sheets_page": "characters/sheets/tinuviel.md",
+      "sheets_page": "characters/tinuviel.md",
       "sheets": [
         {
           "style": "anime",
@@ -2625,33 +2519,6 @@
           "height": 1024
         },
         {
-          "style": "claymation-stop-motion",
-          "preview": "images/character-sheets/tinuviel/claymation-stop-motion.webp",
-          "sha256": "819597383d7caf6c8d6c52815e72345b702eef0d269ce871af90d0137218d1e2",
-          "original_sha256": "7f87e7f4a31dbe9c172100db07ea726e636f867562d723dacd7fdf56440308ae",
-          "original_archive_path": "characters/tinuviel/styles/claymation-stop-motion/tinuviel__sheet__claymation-stop-motion__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "disney",
-          "preview": "images/character-sheets/tinuviel/disney.webp",
-          "sha256": "852b50cd9156849ab862bac7d53082cb41493d8a61d38ceeb2453c945ea9bf88",
-          "original_sha256": "b61051325147702f18d2661aa7f87e2f98c840ad1aea6ebee40c46c0fdcf6582",
-          "original_archive_path": "characters/tinuviel/styles/disney/tinuviel__sheet__disney__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "gothic",
-          "preview": "images/character-sheets/tinuviel/gothic.webp",
-          "sha256": "20f8e9ee510a6f529431253f118d8b7835bddc726f9b202d0540aaf33291b405",
-          "original_sha256": "29863c0361d37f00b9358e8ce7d578f2c31469f16e1d73193a6bbba68e470bda",
-          "original_archive_path": "characters/tinuviel/styles/gothic/tinuviel__sheet__gothic__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "hyper-realistic",
           "preview": "images/character-sheets/tinuviel/hyper-realistic.webp",
           "sha256": "6a0a82440d5a97f31438b51ccbe68c127d0fe5b1ea1a4a082e9a29f616797d6c",
@@ -2668,37 +2535,42 @@
           "original_archive_path": "characters/tinuviel/styles/ink-pen-sketch/tinuviel__sheet__ink-pen-sketch__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "mecha",
-          "preview": "images/character-sheets/tinuviel/mecha.webp",
-          "sha256": "ec8280da79befcd4383e6e3c8890b9dd257a305b294744367803f6f3bd3628de",
-          "original_sha256": "5b5f1bfc211dfea2f3143de5d5f7802608ab5a9903d6e80a838a7a77f0a121b8",
-          "original_archive_path": "characters/tinuviel/styles/mecha/tinuviel__sheet__mecha__v01.jpeg",
-          "width": 1535,
-          "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/tinuviel/rick-and-morty.webp",
-          "sha256": "d1a5f1feb0c8ac4cf673382fb45d45d875509367322b864f9d1b5ac994e842dd",
-          "original_sha256": "a269fab184f2f06afccc59718fa40e67184b1fe33f170bc0e2513c433dfbe5a0",
-          "original_archive_path": "characters/tinuviel/styles/rick-and-morty/tinuviel__sheet__rick-and-morty__v01.jpeg",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/tinuviel-sheet.png",
-      "browse_preview": "images/previews/library-tinuviel.webp",
-      "reader": "library/read/characters/tinuviel.html"
+      "browse_preview": "images/tinuviel-sheet.png",
+      "reader": "library/read/characters/tinuviel.html",
+      "selected_references": [
+        {
+          "preview": "images/tinuviel-sheet.png",
+          "label": "The Starry Wanderer — Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/tinuviel/anime.webp",
+          "label": "The Starry Wanderer — anime"
+        },
+        {
+          "preview": "images/character-sheets/tinuviel/chibi.webp",
+          "label": "The Starry Wanderer — chibi"
+        },
+        {
+          "preview": "images/character-sheets/tinuviel/hyper-realistic.webp",
+          "label": "The Starry Wanderer — hyper realistic"
+        },
+        {
+          "preview": "images/character-sheets/tinuviel/ink-pen-sketch.webp",
+          "label": "The Starry Wanderer — ink pen sketch"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "tunacookie",
       "name": "TunaCookie",
       "group": "nous",
       "profile": "characters/tunacookie.md",
-      "sheets_page": "characters/sheets/tunacookie.md",
+      "sheets_page": "characters/tunacookie.md",
       "sheets": [
         {
           "style": "anime",
@@ -2728,15 +2600,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/tunacookie/disney.webp",
-          "sha256": "65fd06a832401e213dce34cc280eb02362ff6818f9925949e1ec6251c7f2d0cc",
-          "original_sha256": "4001cc7d84145de7cbeee50e2108eb2829aa4a1fad5ccd09a7cc270b19a78a90",
-          "original_archive_path": "characters/tunacookie/styles/disney/tunacookie__sheet__disney__v01.png",
-          "width": 1448,
-          "height": 1086
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/tunacookie/gothic.webp",
           "sha256": "bd3e9002a1791e0434bea6289073918f9266ec8f9bc5681caeb6db066a55d1f4",
@@ -2744,15 +2607,6 @@
           "original_archive_path": "characters/tunacookie/styles/gothic/tunacookie__sheet__gothic__v01.png",
           "width": 1448,
           "height": 1086
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/tunacookie/hyper-realistic.webp",
-          "sha256": "6ab0c19c2f683b7a19d9bcbfe5e2f3dba953caebec5827c06f60717ac7b6594a",
-          "original_sha256": "82e9161e03a3e25461bf89ff9cde06e6ff7f92d67f1e20068e886b508ffee6ef",
-          "original_archive_path": "characters/tunacookie/styles/hyper-realistic/tunacookie__sheet__hyper-realistic__v01.png",
-          "width": 1536,
-          "height": 1024
         },
         {
           "style": "ink-pen-sketch",
@@ -2771,47 +2625,47 @@
           "original_archive_path": "characters/tunacookie/styles/mecha/tunacookie__sheet__mecha__v01.png",
           "width": 1448,
           "height": 1086
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/tunacookie/rick-and-morty.webp",
-          "sha256": "83a8b43c4c979603a3c56b81c248b11c3bdc8995450d41e213330d75afe3df26",
-          "original_sha256": "e794ac4bb88011cfce3d2e06fc0a9b56be0def6fc4fda3d1c8aa660119abddf9",
-          "original_archive_path": "characters/tunacookie/styles/rick-and-morty/tunacookie__sheet__rick-and-morty__v01.png",
-          "width": 1448,
-          "height": 1086
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/character-sheets/tunacookie/anime.webp",
-      "browse_preview": "images/previews/library-tunacookie.webp",
-      "reader": "library/read/characters/tunacookie.html"
+      "browse_preview": "images/character-sheets/tunacookie/anime.webp",
+      "reader": "library/read/characters/tunacookie.html",
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/tunacookie/anime.webp",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/tunacookie/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/tunacookie/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/tunacookie/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/tunacookie/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/tunacookie/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "turbo-fit",
       "name": "Sovthpaw",
       "group": "nous",
       "profile": "characters/turbo-fit.md",
-      "sheets_page": "characters/sheets/turbo-fit.md",
+      "sheets_page": "characters/turbo-fit.md",
       "sheets": [
-        {
-          "style": "anime",
-          "preview": "images/character-sheets/turbo-fit/anime.webp",
-          "sha256": "6b6224ec83d2074f3c7f3108d3473eb7dd30f414b21e3c4bb920dde0e84da5e3",
-          "original_sha256": "bae9f52c9a6f45122aee5843e9b9786ae4552cfdbab6b3338323f8b32d579bdc",
-          "original_archive_path": "characters/turbo-fit/styles/anime/turbo-fit__sheet__anime__v01.png",
-          "width": 1254,
-          "height": 1254
-        },
-        {
-          "style": "chibi",
-          "preview": "images/character-sheets/turbo-fit/chibi.webp",
-          "sha256": "9a26157a79dafba98a306e973cc4dab0de01281377811b663b139ef3c4c96d21",
-          "original_sha256": "64ccc33bb343d0f2f177e5f43937c1f62ea10f21f5548e6fe4d5c81f6c27beb7",
-          "original_archive_path": "characters/turbo-fit/styles/chibi/turbo-fit__sheet__chibi__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
         {
           "style": "claymation-stop-motion",
           "preview": "images/character-sheets/turbo-fit/claymation-stop-motion.webp",
@@ -2822,29 +2676,11 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/turbo-fit/disney.webp",
-          "sha256": "952d59544f08d0911fc4c34ac8ccbfa45d0edc93a32451002952046d7b53e732",
-          "original_sha256": "3962dee70f94b95abd94acbe47bf01db5f4cc93af66d6cf115c85c8e58cb25e3",
-          "original_archive_path": "characters/turbo-fit/styles/disney/turbo-fit__sheet__disney__v01.jpeg",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/turbo-fit/gothic.webp",
           "sha256": "d9cbdb151d5e9132e8afaa1f7086647e8da916fb9c62339cd4bacef00eadb4ed",
           "original_sha256": "f1fd537e71c1990c681f3e20c5a44d8080ed71137917edfd97c6119de1152ef6",
           "original_archive_path": "characters/turbo-fit/styles/gothic/turbo-fit__sheet__gothic__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "style": "hyper-realistic",
-          "preview": "images/character-sheets/turbo-fit/hyper-realistic.webp",
-          "sha256": "06fe518b0cb13c465880cef268b6ff37d175a6a1ba9429f9a9e772282bc04ca7",
-          "original_sha256": "33721ef84105e04f662906f7d74c0e7fd5ff035590f6192a170a933b5948601a",
-          "original_archive_path": "characters/turbo-fit/styles/hyper-realistic/turbo-fit__sheet__hyper-realistic__v01.jpeg",
           "width": 1536,
           "height": 1024
         },
@@ -2865,20 +2701,11 @@
           "original_archive_path": "characters/turbo-fit/styles/mecha/turbo-fit__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/turbo-fit/rick-and-morty.webp",
-          "sha256": "5d88c67028c8096168c0d687fe12bc301343ce0f44319463de2206b1ee3a5e19",
-          "original_sha256": "422bdf2e5ca122f399eaba3a23769e029241093589f8b41f678e225b5af1855c",
-          "original_archive_path": "characters/turbo-fit/styles/rick-and-morty/turbo-fit__sheet__rick-and-morty__v01.jpeg",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
-      "primary_reference": "images/turbo-fit-sheet.png",
-      "browse_preview": "images/previews/library-turbo-fit.webp",
+      "primary_reference": null,
+      "browse_preview": "images/character-sheets/turbo-fit/claymation-stop-motion.webp",
       "reader": "library/read/characters/turbo-fit.html",
       "aliases": [
         "TurboFit",
@@ -2886,14 +2713,33 @@
         "Sovthpaw",
         "Turbo Fit",
         "Sovthpaw / Turbo Fit"
-      ]
+      ],
+      "selected_references": [
+        {
+          "preview": "images/character-sheets/turbo-fit/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/turbo-fit/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/turbo-fit/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/turbo-fit/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     },
     {
       "id": "witcheer",
       "name": "Witcheer",
       "group": "nous",
       "profile": "characters/witcheer.md",
-      "sheets_page": "characters/sheets/witcheer.md",
+      "sheets_page": "characters/witcheer.md",
       "sheets": [
         {
           "style": "anime",
@@ -2923,15 +2769,6 @@
           "height": 1024
         },
         {
-          "style": "disney",
-          "preview": "images/character-sheets/witcheer/disney.webp",
-          "sha256": "e2397c446bdaa0fc67b9d0efa466955dd30cf68e0ffd79e10b155dd28f2b0aec",
-          "original_sha256": "1fa3d9e09831d52e32bd485ec630c2df2da2a5f633dfda944c5bc96a5504ce95",
-          "original_archive_path": "characters/witcheer/styles/disney/witcheer__sheet__disney__v01.png",
-          "width": 1536,
-          "height": 1024
-        },
-        {
           "style": "gothic",
           "preview": "images/character-sheets/witcheer/gothic.webp",
           "sha256": "116fae809b7de0ca65e246f25403f07dfc5e144d1d3bc591fbd66fef5154053e",
@@ -2957,21 +2794,49 @@
           "original_archive_path": "characters/witcheer/styles/mecha/witcheer__sheet__mecha__v01.png",
           "width": 1536,
           "height": 1024
-        },
-        {
-          "style": "rick-and-morty",
-          "preview": "images/character-sheets/witcheer/rick-and-morty.webp",
-          "sha256": "cad5db9cbd360cb0e2ce1dd488dbf814b19ceb961d427e9b871b114a4cc53944",
-          "original_sha256": "299de3b2c9a7c79fa6b161e266ebe3ef973e03937c4097913d7e99300b5a6fbf",
-          "original_archive_path": "characters/witcheer/styles/rick-and-morty/witcheer__sheet__rick-and-morty__v01.png",
-          "width": 1536,
-          "height": 1024
         }
       ],
       "publication_hold": false,
       "primary_reference": "images/witcheer-character-sheet.png",
-      "browse_preview": "images/previews/library-witcheer.webp",
-      "reader": "library/read/characters/witcheer.html"
+      "browse_preview": "images/witcheer-character-sheet.png",
+      "reader": "library/read/characters/witcheer.html",
+      "selected_references": [
+        {
+          "preview": "images/witcheer-character-sheet.png",
+          "label": "Primary reference"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/anime.webp",
+          "label": "anime"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/chibi.webp",
+          "label": "chibi"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/claymation-stop-motion.webp",
+          "label": "claymation stop motion"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/gothic.webp",
+          "label": "gothic"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/ink-pen-sketch.webp",
+          "label": "ink pen sketch"
+        },
+        {
+          "preview": "images/character-sheets/witcheer/mecha.webp",
+          "label": "mecha"
+        }
+      ],
+      "additional_references": []
     }
+  ],
+  "retired_pages": [
+    "scenes/campfire.md",
+    "scenes/beach-finale.md",
+    "scenes/carnival.md"
   ]
 }
+

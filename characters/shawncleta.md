@@ -1,10 +1,20 @@
 # shawncleta
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![shawncleta — Primary reference](../images/character-sheets/shawncleta/anime.webp)](../images/character-sheets/shawncleta/anime.webp)
+
+[![shawncleta — chibi](../images/character-sheets/shawncleta/chibi.webp)](../images/character-sheets/shawncleta/chibi.webp)
+
+[![shawncleta — claymation stop motion](../images/character-sheets/shawncleta/claymation-stop-motion.webp)](../images/character-sheets/shawncleta/claymation-stop-motion.webp)
+
+[![shawncleta — mecha](../images/character-sheets/shawncleta/mecha.webp)](../images/character-sheets/shawncleta/mecha.webp)
+
+## About
+
 **Archive:** Nous
-
-![shawncleta character sheet](../images/character-sheets/shawncleta/anime.webp)
-
-[Browse all character sheets](./sheets/shawncleta.md) · [All characters](./README.md)
 
 ## Character reference
 
@@ -15,3 +25,4 @@ Story roles, affiliations, powers, and relationships remain open unless separate
 ## Confirmed video appearance
 
 The production notes for [Thank You Nous Research](../music-videos/thank-you-nous-research-arts-bro.md) identify **Shawn Cleta** as the person in the garden after sunrise and the blue pixel-faced figure giving an **o7 salute** around **02:34**.
+

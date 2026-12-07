@@ -1,10 +1,24 @@
 # realtimeuk
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![realtimeuk — Primary reference](../images/character-sheets/realtimeuk/anime.webp)](../images/character-sheets/realtimeuk/anime.webp)
+
+[![realtimeuk — chibi](../images/character-sheets/realtimeuk/chibi.webp)](../images/character-sheets/realtimeuk/chibi.webp)
+
+[![realtimeuk — claymation stop motion](../images/character-sheets/realtimeuk/claymation-stop-motion.webp)](../images/character-sheets/realtimeuk/claymation-stop-motion.webp)
+
+[![realtimeuk — gothic](../images/character-sheets/realtimeuk/gothic.webp)](../images/character-sheets/realtimeuk/gothic.webp)
+
+[![realtimeuk — ink pen sketch](../images/character-sheets/realtimeuk/ink-pen-sketch.webp)](../images/character-sheets/realtimeuk/ink-pen-sketch.webp)
+
+[![realtimeuk — mecha](../images/character-sheets/realtimeuk/mecha.webp)](../images/character-sheets/realtimeuk/mecha.webp)
+
+## About
+
 **Archive:** Nous
-
-![realtimeuk character sheet](../images/character-sheets/realtimeuk/anime.webp)
-
-[Browse all character sheets](./sheets/realtimeuk.md) · [All characters](./README.md)
 
 ## Character reference
 
@@ -15,3 +29,4 @@ Story roles, affiliations, powers, and relationships remain open unless separate
 ## Confirmed video appearance
 
 realtimeuk plays cards with I Sneeze Kittens around **00:33–00:35** in [Thank You Nous Research](../music-videos/thank-you-nous-research-arts-bro.md). See [I Sneeze Kittens’ profile](./isneezekittens.md) for the preserved card-table still.
+

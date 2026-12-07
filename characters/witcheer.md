@@ -1,6 +1,24 @@
 # Witcheer
 
-![Witcheer character reference sheet](../images/witcheer-character-sheet.png)
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Witcheer — Primary reference](../images/witcheer-character-sheet.png)](../images/witcheer-character-sheet.png)
+
+[![Witcheer — anime](../images/character-sheets/witcheer/anime.webp)](../images/character-sheets/witcheer/anime.webp)
+
+[![Witcheer — chibi](../images/character-sheets/witcheer/chibi.webp)](../images/character-sheets/witcheer/chibi.webp)
+
+[![Witcheer — claymation stop motion](../images/character-sheets/witcheer/claymation-stop-motion.webp)](../images/character-sheets/witcheer/claymation-stop-motion.webp)
+
+[![Witcheer — gothic](../images/character-sheets/witcheer/gothic.webp)](../images/character-sheets/witcheer/gothic.webp)
+
+[![Witcheer — ink pen sketch](../images/character-sheets/witcheer/ink-pen-sketch.webp)](../images/character-sheets/witcheer/ink-pen-sketch.webp)
+
+[![Witcheer — mecha](../images/character-sheets/witcheer/mecha.webp)](../images/character-sheets/witcheer/mecha.webp)
+
+## About
 
 > **Nous — confirmed appearance**
 
@@ -53,3 +71,4 @@ The sheet describes Witcheer as a slick, cunning, charismatic trickster who turn
 **[Download Witcheer — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v1/Witcheer-rigged.zip)**
 
 Includes a GLB with skeleton, skin weights, embedded textures, and animation clips. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse all four model downloads](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v1).
+

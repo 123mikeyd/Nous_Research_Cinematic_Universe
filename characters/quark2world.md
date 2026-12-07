@@ -1,12 +1,30 @@
 # quark2world
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![quark2world — anime](../images/character-sheets/quark2world/anime.webp)](../images/character-sheets/quark2world/anime.webp)
+
+[![quark2world — chibi](../images/character-sheets/quark2world/chibi.webp)](../images/character-sheets/quark2world/chibi.webp)
+
+[![quark2world — claymation stop motion](../images/character-sheets/quark2world/claymation-stop-motion.webp)](../images/character-sheets/quark2world/claymation-stop-motion.webp)
+
+[![quark2world — gothic](../images/character-sheets/quark2world/gothic.webp)](../images/character-sheets/quark2world/gothic.webp)
+
+[![quark2world — hyper realistic](../images/character-sheets/quark2world/hyper-realistic.webp)](../images/character-sheets/quark2world/hyper-realistic.webp)
+
+[![quark2world — ink pen sketch](../images/character-sheets/quark2world/ink-pen-sketch.webp)](../images/character-sheets/quark2world/ink-pen-sketch.webp)
+
+[![quark2world — mecha](../images/character-sheets/quark2world/mecha.webp)](../images/character-sheets/quark2world/mecha.webp)
+
+[![quark2world — Artwork](../images/quark2world-sheet.png)](../images/quark2world-sheet.png)
+
+## About
+
 > **Quark — community creator and NRCU character**
 
-![Quark — main portrait](../images/quark2world-main.png)
-
 ## Approved character sheet
-
-![Quark — approved NRCU character sheet](../images/quark2world-sheet.png)
 
 This is Quark’s approved NRCU character design. The full sheet is preserved intact, including turnarounds, facial studies, clothing, accessories, and an alternate lower-body option.
 
@@ -58,14 +76,9 @@ Official Hermes documentation credits **@quark2world** with custom skins for the
 
 The public YouTube channel [amglolification](https://www.youtube.com/@amglolification) hosts both a HermelinChat video and [“Tekpunk — One More Prompt | Hackathon Fuel”](../music-videos/tekpunk-one-more-prompt.md). This is Quark’s confirmed channel.
 
-## Featured artwork
-
-[![Comic page by Quark2World, featuring an industrial sunset and a shared meal](../images/spotlights/quark2world-comic.png)](../images/spotlights/quark2world-comic.png)
-
-**Artwork by Quark2World.** Featured in the archive’s Picture of the Month. The scene is presented as artwork, not an inferred new event in the character’s biography.
-
-[Browse supplementary style sheets](./sheets/quark2world.md). These interpretations do not replace the selected portrait and approved character sheet above.
-
 ## Open character lore
 
 Quark’s approved visual design, creative work, and game contributions are established separately from fictional lore. His NRCU in-universe title, affiliation, abilities, team membership, and detailed backstory remain open.
+
+[Other artwork — Art Department](../artists/README.md)
+

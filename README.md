@@ -1,48 +1,16 @@
-# NRCU — Characters
+# Nous Research Cinematic Universe
 
-Choose a name for all its art and sheets.
+A community-made world of characters, artwork, music and stories.
 
-[Search the gallery](https://123mikeyd.github.io/Nous_Research_Cinematic_Universe/)
+## [Characters](characters/README.md)
 
-- [adolan](characters/art/adolan.md)
-- [ArtsBro](characters/art/artsbro.md)
-- [CoffeeBlender](characters/art/coffeeblender.md)
-- [Cthulhu](characters/art/cthulhu.md)
-- [Doge Man](characters/art/doge-man.md)
-- [Don Piedro](characters/art/don-piedro.md)
-- [drahcir_rahl](characters/art/drahcir-rahl.md)
-- [ee.dd](characters/art/ee-dd.md)
-- [Emo / Emozilla](characters/art/emozilla.md)
-- [FatCat](characters/art/fatcat.md)
-- [Fleety13](characters/art/fleety.md)
-- [GGB — Gummy Bee](characters/art/ggb.md)
-- [Gille](characters/art/gille.md)
-- [Gottz](characters/art/gottz.md)
-- [Hermes User 123321](characters/art/hermes-user-123321.md)
-- [I Sneeze Kittens](characters/art/isneezekittens.md)
-- [Mephisto](characters/art/mephisto.md)
-- [MGF.654](characters/art/mgf-654.md)
-- [Noctis](characters/art/noctis.md)
-- [Nous Girl](characters/art/nous-girl.md)
-- [quark2world](characters/art/quark2world.md)
-- [realtimeuk](characters/art/realtimeuk.md)
-- [Sahil](characters/art/sahil.md)
-- [salt555](characters/art/salt555.md)
-- [Scary Jerry](characters/art/scary-jerry.md)
-- [shawncleta](characters/art/shawncleta.md)
-- [Sidbin — Mirror Shade](characters/art/sidbin.md)
-- [Sovthpaw](characters/art/turbo-fit.md)
-- [sudo-nightwing](characters/art/sudo-nightwing.md)
-- [Suzu](characters/art/suzu.md)
-- [tdamre](characters/art/tdamre.md)
-- [Teknium](characters/art/teknium.md)
-- [Tinuviel — The Starry Wanderer](characters/art/tinuviel.md)
-- [TunaCookie](characters/art/tunacookie.md)
-- [Witcheer](characters/art/witcheer.md)
+Meet the characters and see their design sheets, together on each character’s page.
 
-<details>
-<summary>More from the archive</summary>
+## [Art Department](artists/README.md)
 
-[Credits](CREDITS.md) · [Stories, videos & archive guide](ARCHIVE-GUIDE.md) · [Djm’s art](artists/djm/index.html) · [Content notice](CONTENT-NOTICE.md)
+Illustrations, scenes, comics, music and videos by **Djm, Arts Bro, Quark2world, Sahil and mikeyD**, plus **Lost and Found** for other artwork and pieces with unconfirmed credits.
 
-</details>
+---
+
+[Credits](CREDITS.md) · [Content notice](CONTENT-NOTICE.md)
+

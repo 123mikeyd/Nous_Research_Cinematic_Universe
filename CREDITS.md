@@ -18,8 +18,8 @@ The co-artist credit does not make every artwork a joint work, transfer ownershi
 - **Djm:** artist behind recurring weekly community artwork for Nous Research and Hermes. [Djm — The Weekly Art](https://123mikeyd.github.io/Nous_Research_Cinematic_Universe/artists/djm/) presents twelve selected works from his larger, ongoing body of work, all credited to him.
 
 - **Horizon:** original [FatCat artwork](./characters/fatcat.md). Sahil’s collected style variations are credited separately; FatCat’s story role remains open.
-- **Quark2World:** the [featured comic](./images/spotlights/quark2world-comic.png).
-- **Sahil’s Hermes Multiverse collection:** linked on the supplementary sheet pages. Inclusion preserves creative variations without automatically making them primary designs or adopting printed lore.
+- **Quark2World:** the [featured comic](./artists/quark2world.md).
+- **Sahil’s Hermes Multiverse collection:** credited here for the retained style sheets in Characters. Inclusion preserves creative variations without automatically making them primary designs or adopting printed lore.
 
 ## Reading the character bible
 
@@ -28,6 +28,6 @@ The co-artist credit does not make every artwork a joint work, transfer ownershi
 - **Community identity and creator work:** real contributions, kept separate from fictional biography.
 - **Open lore:** details that have not been established. Missing stories and artwork stay open rather than being invented.
 
-All Nous: the library is one alphabetical cast, not a hierarchy or a statement of squad membership. Gille and CoffeeBlender share a reading page while remaining separate identities.
+All Nous: the library is one alphabetical cast, not a hierarchy or a statement of squad membership. Gille and CoffeeBlender each have their own character page.
 
-[Browse all profiles](./characters/README.md) · [Archive guide](./README.md) · [Content notice](./CONTENT-NOTICE.md)
+[Browse all profiles](./characters/README.md) · [Art Department](./artists/README.md) · [Content notice](./CONTENT-NOTICE.md)

@@ -1,22 +1,6 @@
 # TunaCookie
 
-[← All characters](../../README.md)
+[Character profile and sheets](../tunacookie.md)
 
-[![TunaCookie — Primary reference](../../images/character-sheets/tunacookie/anime.webp)](../../images/character-sheets/tunacookie/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![TunaCookie — chibi](../../images/character-sheets/tunacookie/chibi.webp)](../../images/character-sheets/tunacookie/chibi.webp)
-
-[![TunaCookie — claymation stop motion](../../images/character-sheets/tunacookie/claymation-stop-motion.webp)](../../images/character-sheets/tunacookie/claymation-stop-motion.webp)
-
-[![TunaCookie — gothic](../../images/character-sheets/tunacookie/gothic.webp)](../../images/character-sheets/tunacookie/gothic.webp)
-
-[![TunaCookie — ink pen sketch](../../images/character-sheets/tunacookie/ink-pen-sketch.webp)](../../images/character-sheets/tunacookie/ink-pen-sketch.webp)
-
-[![TunaCookie — mecha](../../images/character-sheets/tunacookie/mecha.webp)](../../images/character-sheets/tunacookie/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../tunacookie.md)
-
-</details>

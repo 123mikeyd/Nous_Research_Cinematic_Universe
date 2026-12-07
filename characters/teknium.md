@@ -1,6 +1,16 @@
-# ⚡ Teknium
+# Teknium
 
-![Teknium](../images/teknium-leafage-shades.png)
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Teknium — Anime](../images/character-sheets/teknium/anime.webp)](../images/character-sheets/teknium/anime.webp)
+
+[![Teknium — Mecha](../images/character-sheets/teknium/mecha.webp)](../images/character-sheets/teknium/mecha.webp)
+
+[![Teknium — Artwork](../images/character-sheets/teknium/chess-themed-pose-expression.png)](../images/character-sheets/teknium/chess-themed-pose-expression.png)
+
+## About
 
 ## Core Stats
 
@@ -25,59 +35,11 @@ His character brings together technical vision, determination, and the willingne
 
 ## Design Notes
 
-Teknium is the squad's green-haired leader. His spiky hair carries visible leafage, and he wears one connected sheet of red triangular shades. The lenses of the glasses are red with white reflective shimmer effects. He wears a green or blue most often.
-
-
-## Supplementary art
-
-Selected Teknium style sheets are collected below as supplementary visual references. These alternate interpretations do not replace the established primary reference or character lore. Click any sheet to view it separately.
-
-Style variations from [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse); the chess-themed pose and expression sheet is presented separately.
-
-<!-- BEGIN GENERATED APPROVED ART -->
-
-### Anime
-
-[![Teknium — Anime](../images/character-sheets/teknium/anime.webp)](../images/character-sheets/teknium/anime.webp)
-
-### Chess-themed alternate — pose and expression sheet
-
-[![Teknium — Chess-themed alternate — pose and expression sheet](../images/character-sheets/teknium/chess-themed-pose-expression.webp)](../images/character-sheets/teknium/chess-themed-pose-expression.png)
-
-### Chibi
-
-[![Teknium — Chibi](../images/character-sheets/teknium/chibi.webp)](../images/character-sheets/teknium/chibi.webp)
-
-### Disney
-
-[![Teknium — Disney](../images/character-sheets/teknium/disney.webp)](../images/character-sheets/teknium/disney.webp)
-
-### Gothic
-
-[![Teknium — Gothic](../images/character-sheets/teknium/gothic.webp)](../images/character-sheets/teknium/gothic.webp)
-
-### Ink / pen sketch
-
-[![Teknium — Ink / pen sketch](../images/character-sheets/teknium/ink-pen-sketch.webp)](../images/character-sheets/teknium/ink-pen-sketch.webp)
-
-### Mecha
-
-[![Teknium — Mecha](../images/character-sheets/teknium/mecha.webp)](../images/character-sheets/teknium/mecha.webp)
-
-### Punk
-
-[![Teknium — Punk](../images/character-sheets/teknium/punk.webp)](../images/character-sheets/teknium/punk.webp)
-
-### Rick and Morty
-
-[![Teknium — Rick and Morty](../images/character-sheets/teknium/rick-and-morty.webp)](../images/character-sheets/teknium/rick-and-morty.webp)
-
-<!-- END GENERATED APPROVED ART -->
-
-[Content notice](../CONTENT-NOTICE.md).
+Teknium is the squad's green-haired leader. His spiky hair carries visible leafage, and he wears one connected sheet of red triangular shades. The lenses of the glasses are red with white reflective shimmer effects.
 
 ## Optional 3D model download
 
 **[Download Teknium — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v1/Teknium-rigged.zip)**
 
 Includes a GLB with skeleton, skin weights, embedded textures, and animation clips. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse all four model downloads](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v1).
+

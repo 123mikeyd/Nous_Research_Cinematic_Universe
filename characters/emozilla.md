@@ -1,4 +1,8 @@
-# Jeffrey Quesnelle (Emozilla)
+# Emo / Emozilla
+
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## About
 
 > **Public AI-research identity and Nous Research co-founder/CTO.**
 
@@ -30,3 +34,4 @@ This archive does not assign fictional powers, squad membership, backstory, gear
 
 - [Jeffrey Quesnelle — personal homepage](https://jeffq.com/)
 - [emozilla on X](https://x.com/theemozilla)
+

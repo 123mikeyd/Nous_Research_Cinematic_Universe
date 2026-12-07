@@ -1,12 +1,6 @@
 # GGB — Gummy Bee
 
-[← All characters](../../README.md)
+[Character profile and sheets](../ggb.md)
 
-[![GGB — Gummy Bee — Primary reference](../../images/ggb-reference-02.png)](../../images/ggb-reference-02.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../ggb.md)
-
-</details>

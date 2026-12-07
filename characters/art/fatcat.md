@@ -1,24 +1,6 @@
 # FatCat
 
-[← All characters](../../README.md)
+[Character profile and sheets](../fatcat.md)
 
-[![FatCat — Primary reference](../../images/character-sheets/fatcat/anime.webp)](../../images/character-sheets/fatcat/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![FatCat — chibi](../../images/character-sheets/fatcat/chibi.webp)](../../images/character-sheets/fatcat/chibi.webp)
-
-[![FatCat — claymation stop motion](../../images/character-sheets/fatcat/claymation-stop-motion.webp)](../../images/character-sheets/fatcat/claymation-stop-motion.webp)
-
-[![FatCat — gothic](../../images/character-sheets/fatcat/gothic.webp)](../../images/character-sheets/fatcat/gothic.webp)
-
-[![FatCat — hyper realistic](../../images/character-sheets/fatcat/hyper-realistic.webp)](../../images/character-sheets/fatcat/hyper-realistic.webp)
-
-[![FatCat — ink pen sketch](../../images/character-sheets/fatcat/ink-pen-sketch.webp)](../../images/character-sheets/fatcat/ink-pen-sketch.webp)
-
-[![FatCat — mecha](../../images/character-sheets/fatcat/mecha.webp)](../../images/character-sheets/fatcat/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../fatcat.md)
-
-</details>

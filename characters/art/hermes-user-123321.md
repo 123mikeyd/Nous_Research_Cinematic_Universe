@@ -1,20 +1,6 @@
 # Hermes User 123321
 
-[← All characters](../../README.md)
+[Character profile and sheets](../hermes-user-123321.md)
 
-[![Hermes User 123321 — anime](../../images/character-sheets/hermes-user-123321/anime.webp)](../../images/character-sheets/hermes-user-123321/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Hermes User 123321 — chibi](../../images/character-sheets/hermes-user-123321/chibi.webp)](../../images/character-sheets/hermes-user-123321/chibi.webp)
-
-[![Hermes User 123321 — gothic](../../images/character-sheets/hermes-user-123321/gothic.webp)](../../images/character-sheets/hermes-user-123321/gothic.webp)
-
-[![Hermes User 123321 — ink pen sketch](../../images/character-sheets/hermes-user-123321/ink-pen-sketch.webp)](../../images/character-sheets/hermes-user-123321/ink-pen-sketch.webp)
-
-[![Hermes User 123321 — mecha](../../images/character-sheets/hermes-user-123321/mecha.webp)](../../images/character-sheets/hermes-user-123321/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../hermes-user-123321.md)
-
-</details>

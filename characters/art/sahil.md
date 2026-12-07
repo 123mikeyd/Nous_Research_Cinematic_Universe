@@ -1,24 +1,6 @@
 # Sahil
 
-[← All characters](../../README.md)
+[Character profile and sheets](../sahil.md)
 
-[![Sahil — chibi](../../images/character-sheets/sahil/chibi.webp)](../../images/character-sheets/sahil/chibi.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Sahil — claymation stop motion](../../images/character-sheets/sahil/claymation-stop-motion.webp)](../../images/character-sheets/sahil/claymation-stop-motion.webp)
-
-[![Sahil — gothic](../../images/character-sheets/sahil/gothic.webp)](../../images/character-sheets/sahil/gothic.webp)
-
-[![Sahil — hyper realistic](../../images/character-sheets/sahil/hyper-realistic.webp)](../../images/character-sheets/sahil/hyper-realistic.webp)
-
-[![Sahil — ink pen sketch](../../images/character-sheets/sahil/ink-pen-sketch.webp)](../../images/character-sheets/sahil/ink-pen-sketch.webp)
-
-[![Sahil — mecha](../../images/character-sheets/sahil/mecha.webp)](../../images/character-sheets/sahil/mecha.webp)
-
-[![Sahil — samurai](../../images/character-sheets/sahil/samurai.webp)](../../images/character-sheets/sahil/samurai.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../sahil.md)
-
-</details>

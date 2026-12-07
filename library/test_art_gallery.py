@@ -1,36 +1,36 @@
-"""Catalog coverage and direct-gallery regressions. Run after build.py."""
+"""Catalog is text-first and uses only canonical profile images."""
 import json
-import unittest
-from pathlib import Path
-from html.parser import HTMLParser
-from urllib.parse import urlsplit,unquote
-ROOT=Path(__file__).resolve().parents[1]
-class Links(HTMLParser):
-    def __init__(self,text):
-        super().__init__();self.links=[];self.feed(text)
-    def handle_starttag(self,tag,attrs):
-        for k,v in attrs:
-            if k in ('src','href'):self.links.append(v)
-class GalleryTest(unittest.TestCase):
-    def test_complete_catalog_and_art(self):
-        manifest=json.loads((ROOT/'library/characters.json').read_text())['characters']
-        inventory=json.loads((ROOT/'library/art-inventory.json').read_text())
-        self.assertEqual({m['id'] for m in manifest if not m.get('publication_hold')},{i for c in inventory.values() for i in c['members']})
-        for c in manifest:
-            if c.get('publication_hold'):continue
-            entry=next(v for v in inventory.values() if c['id'] in v['members'])
-            for sheet in c.get('sheets',[]):
-                if c.get('alternate_art_approval')=='individual-Mike-review-required' and sheet.get('approval_status')!='approved-supplementary':continue
-                self.assertIn(sheet['preview'],entry['art'])
-            for image in entry['art']:self.assertTrue((ROOT/image).is_file(),image)
-        self.assertIn('heartbreaker',inventory)
-        self.assertIn('emozilla',inventory)
-        self.assertGreaterEqual(len(inventory['nous-girl']['art']),10)
-    def test_gallery_links_resolve(self):
-        inventory=json.loads((ROOT/'library/art-inventory.json').read_text())
-        for source in ['index.html','library/index.html']+[c['reader'] for c in inventory.values()]:
-            for url in Links((ROOT/source).read_text(encoding='utf-8')).links:
-                p=urlsplit(url)
-                if p.scheme or p.netloc or not p.path:continue
-                self.assertTrue((ROOT/source).parent.joinpath(unquote(p.path)).exists(),source+' -> '+url)
-if __name__=='__main__':unittest.main()
+from test_archive import SiteFixture
+
+class CatalogTest(SiteFixture):
+    def test_two_doors_and_separate_character_catalog(self):
+        self.entries[0]['sheets'] = [{'preview': 'images/rejected.png', 'approval_status': 'approved-supplementary'}]
+        self.entries[0]['primary_reference'] = 'images/rejected.png'
+        self.entries[0]['browse_preview'] = 'images/rejected.png'
+        self.save_manifest()
+        self.build()
+        self.assertTrue((self.root / 'index.html').is_file(), 'Home must be generated')
+        home = self.text('index.html')
+        self.assertIn('class="doors"', home)
+        self.assertIn('library/index.html', home)
+        self.assertIn('library/read/artists/README.html', home)
+        self.assertNotIn('<img', home)
+        catalog = self.text('library/index.html')
+        self.assertIn('read/characters/coffeeblender.html', catalog)
+        self.assertIn('read/characters/gille.html', catalog)
+        self.assertIn('read/artists/README.html', catalog)
+        self.assertNotIn('<img', catalog)
+        inventory = json.loads(self.text('library/art-inventory.json'))
+        self.assertEqual(set(inventory), {'coffeeblender', 'gille'})
+        for slug in inventory:
+            self.assertEqual(inventory[slug]['members'], [slug])
+            self.assertEqual(inventory[slug]['art'], ['images/' + slug + '.png'])
+        self.assertNotIn('rejected.png', self.text('library/art-inventory.json'))
+
+    def test_character_with_no_selected_art_is_still_readable(self):
+        self.entries[1]['selected_references'] = []
+        self.put('characters/gille.md', '# Gille\n\nUnique Gille profile.\n')
+        self.save_manifest()
+        self.build()
+        self.assertEqual(json.loads(self.text('library/art-inventory.json'))['gille']['art'], [])
+        self.assertIn('Unique Gille profile.', self.text('library/read/characters/gille.html'))

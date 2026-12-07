@@ -1,10 +1,26 @@
 # Sahil
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![Sahil — chibi](../images/character-sheets/sahil/chibi.webp)](../images/character-sheets/sahil/chibi.webp)
+
+[![Sahil — claymation stop motion](../images/character-sheets/sahil/claymation-stop-motion.webp)](../images/character-sheets/sahil/claymation-stop-motion.webp)
+
+[![Sahil — gothic](../images/character-sheets/sahil/gothic.webp)](../images/character-sheets/sahil/gothic.webp)
+
+[![Sahil — hyper realistic](../images/character-sheets/sahil/hyper-realistic.webp)](../images/character-sheets/sahil/hyper-realistic.webp)
+
+[![Sahil — ink pen sketch](../images/character-sheets/sahil/ink-pen-sketch.webp)](../images/character-sheets/sahil/ink-pen-sketch.webp)
+
+[![Sahil — mecha](../images/character-sheets/sahil/mecha.webp)](../images/character-sheets/sahil/mecha.webp)
+
+[![Sahil — samurai](../images/character-sheets/sahil/samurai.webp)](../images/character-sheets/sahil/samurai.webp)
+
+## About
+
 **Archive:** Nous
-
-![Sahil character sheet](../images/character-sheets/sahil/anime.webp)
-
-[Browse all character sheets](./sheets/sahil.md) · [All characters](./README.md)
 
 ## Creator credit
 
@@ -21,3 +37,4 @@ Sahil created **Hermes Agent Radio**, a radio station for the Nous / Hermes comm
 Sahil is included in the NRCU character library with reference sheets from [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/sahil).
 
 Story roles, affiliations, powers, and relationships remain open unless separately established. Archive inclusion does not assert employment or fictional allegiance.
+

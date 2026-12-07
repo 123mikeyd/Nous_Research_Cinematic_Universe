@@ -1,20 +1,6 @@
 # Tinuviel — The Starry Wanderer
 
-[← All characters](../../README.md)
+[Character profile and sheets](../tinuviel.md)
 
-[![Tinuviel — The Starry Wanderer — Primary reference](../../images/tinuviel-sheet.png)](../../images/tinuviel-sheet.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Tinuviel — The Starry Wanderer — anime](../../images/character-sheets/tinuviel/anime.webp)](../../images/character-sheets/tinuviel/anime.webp)
-
-[![Tinuviel — The Starry Wanderer — chibi](../../images/character-sheets/tinuviel/chibi.webp)](../../images/character-sheets/tinuviel/chibi.webp)
-
-[![Tinuviel — The Starry Wanderer — hyper realistic](../../images/character-sheets/tinuviel/hyper-realistic.webp)](../../images/character-sheets/tinuviel/hyper-realistic.webp)
-
-[![Tinuviel — The Starry Wanderer — ink pen sketch](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../tinuviel.md)
-
-</details>

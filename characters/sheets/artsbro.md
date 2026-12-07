@@ -1,7 +1,6 @@
-# ArtsBro — Mask details
+# ArtsBro
 
-[Character profile](../artsbro.md) · [All characters](../README.md)
+[Character profile and sheets](../artsbro.md)
 
-![ArtsBro — fully concealing mask, front and side views](../../images/artsbro-mask-details.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-The black hood and full mask keep his face concealed.

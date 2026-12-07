@@ -1,16 +1,24 @@
 # Don Piedro
 
-## Primary supplied character sheet
+[← Characters](./README.md) · [Art Department](../artists/README.md)
 
-[![Don Piedro — supplied character sheet, three full-body renders](../images/don-piedro-supplied-sheet.png)](../images/don-piedro-supplied-sheet.png)
+## Character sheets
 
-[Download the original PNG](../images/don-piedro-supplied-sheet.png)
+[![Don Piedro — Optional alternate art — anime](../images/character-sheets/don-piedro/anime.webp)](../images/character-sheets/don-piedro/anime.webp)
 
-This is the supplied character sheet. The [optional alternate art](sheets/don-piedro.md) is retained separately and does not replace it.
+[![Don Piedro — Optional alternate art — chibi](../images/character-sheets/don-piedro/chibi.webp)](../images/character-sheets/don-piedro/chibi.webp)
+
+[![Don Piedro — Optional alternate art — claymation stop motion](../images/character-sheets/don-piedro/claymation-stop-motion.webp)](../images/character-sheets/don-piedro/claymation-stop-motion.webp)
+
+[![Don Piedro — Optional alternate art — hyper realistic](../images/character-sheets/don-piedro/hyper-realistic.webp)](../images/character-sheets/don-piedro/hyper-realistic.webp)
+
+[![Don Piedro — Optional alternate art — ink pen sketch](../images/character-sheets/don-piedro/ink-pen-sketch.webp)](../images/character-sheets/don-piedro/ink-pen-sketch.webp)
+
+[![Don Piedro — Optional alternate art — mecha](../images/character-sheets/don-piedro/mecha.webp)](../images/character-sheets/don-piedro/mecha.webp)
+
+## About
 
 ## Earlier appearance reference
-
-![Don Piedro — Hermes Biggest Fanboy](../images/don-piedro-hermes-biggest-fanboy.png)
 
 > **Community cameo — initial visual reference**
 
@@ -32,4 +40,5 @@ Two community members race go-karts (Tunacookie and GottZ.) Don Piedro zooms thr
 
 ## Deliberate unknowns
 
-The archive does **not** yet establish Don Piedro’s role, affiliation, abilities, backstory, or team membership. The supplied sheet establishes a visual reference, not those story details.
+The archive does **not** yet establish Don Piedro’s role, affiliation, abilities, backstory, or team membership. The character references do not establish those story details.
+

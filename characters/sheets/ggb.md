@@ -1,11 +1,6 @@
-# GGB — Gummy Bee — Character Sheets
+# GGB — Gummy Bee
 
-[Character profile](../ggb.md) · [All characters](../README.md) · [Visual library](../../library/index.html)
+[Character profile and sheets](../ggb.md)
 
-Supplementary character art from [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse). Existing primary references and character lore remain unchanged. Printed sheet details describe that interpretation, not automatic affiliation or biography.
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-No character sheets are included for this character in the imported collection.
-
-## Full-resolution originals
-
-[Source full-resolution release ZIP](https://github.com/Sahil-SS9/hermes-multiverse/releases/download/v0.2.0-wip/hermes-multiverse-v0.2.0-wip-full-resolution.zip). The smaller WebP copies above are for browsing. The [content notice](../../CONTENT-NOTICE.md) applies.

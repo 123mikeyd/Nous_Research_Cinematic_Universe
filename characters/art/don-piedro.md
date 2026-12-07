@@ -1,22 +1,6 @@
 # Don Piedro
 
-[← All characters](../../README.md)
+[Character profile and sheets](../don-piedro.md)
 
-[![Don Piedro — Optional alternate art — anime](../../images/character-sheets/don-piedro/anime.webp)](../../images/character-sheets/don-piedro/anime.webp)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-[![Don Piedro — Optional alternate art — chibi](../../images/character-sheets/don-piedro/chibi.webp)](../../images/character-sheets/don-piedro/chibi.webp)
-
-[![Don Piedro — Optional alternate art — claymation stop motion](../../images/character-sheets/don-piedro/claymation-stop-motion.webp)](../../images/character-sheets/don-piedro/claymation-stop-motion.webp)
-
-[![Don Piedro — Optional alternate art — hyper realistic](../../images/character-sheets/don-piedro/hyper-realistic.webp)](../../images/character-sheets/don-piedro/hyper-realistic.webp)
-
-[![Don Piedro — Optional alternate art — ink pen sketch](../../images/character-sheets/don-piedro/ink-pen-sketch.webp)](../../images/character-sheets/don-piedro/ink-pen-sketch.webp)
-
-[![Don Piedro — Optional alternate art — mecha](../../images/character-sheets/don-piedro/mecha.webp)](../../images/character-sheets/don-piedro/mecha.webp)
-
-<details>
-<summary>Profile & credits</summary>
-
-[Original profile](../don-piedro.md)
-
-</details>

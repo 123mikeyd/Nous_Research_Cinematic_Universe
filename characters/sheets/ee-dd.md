@@ -1,9 +1,6 @@
-# ee.dd — Visual Reference
+# ee.dd
 
-[Character profile](../ee-dd.md) · [All characters](../README.md)
+[Character profile and sheets](../ee-dd.md)
 
-![ee.dd landscape avatar](../../images/ee-dd-landscape.png)
+[← Characters](../README.md) · [Art Department](../../artists/README.md)
 
-A canoe forms the mouth of a Pepe-like face, with white cloth on a drying line forming the eyes.
-
-Included for archival reference under the [content notice](../../CONTENT-NOTICE.md); no reuse license is stated.

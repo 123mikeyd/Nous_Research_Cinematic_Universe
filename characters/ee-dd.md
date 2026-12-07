@@ -1,5 +1,13 @@
 # ee.dd
 
+[← Characters](./README.md) · [Art Department](../artists/README.md)
+
+## Character sheets
+
+[![ee.dd — Primary reference](../images/ee-dd-landscape.png)](../images/ee-dd-landscape.png)
+
+## About
+
 > **Nous · Community moderator**
 
 ## Confirmed facts
@@ -17,8 +25,6 @@ The avatar’s reference is treated as a third-party meme-style visual cameo onl
 
 ## Landscape avatar
 
-![ee.dd landscape avatar](../images/ee-dd-landscape.png)
-
 ee.dd’s avatar is a landscape that resolves into a Pepe-like face when viewed from a distance: a canoe forms the mouth, and white cloth hanging on a drying line forms the eyes.
 
 Included for archival reference under the [content notice](../CONTENT-NOTICE.md); no reuse license is stated.
@@ -26,3 +32,4 @@ Included for archival reference under the [content notice](../CONTENT-NOTICE.md)
 ## Deliberate boundaries
 
 This archive records ee.dd’s place in the Nous cast, community role, video cameo, and the landscape avatar. Fictional backstory and abilities remain open.
+
