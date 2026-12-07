@@ -20,8 +20,6 @@
 
 [![Sovthpaw — mecha](../../images/character-sheets/turbo-fit/mecha.webp)](../../images/character-sheets/turbo-fit/mecha.webp)
 
-[![Sovthpaw — rick and morty](../../images/character-sheets/turbo-fit/rick-and-morty.webp)](../../images/character-sheets/turbo-fit/rick-and-morty.webp)
-
 <details>
 <summary>Profile & credits</summary>
 
