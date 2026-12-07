@@ -10,10 +10,6 @@
 
 [![Teknium — Chibi](../../images/character-sheets/teknium/chibi.webp)](../../images/character-sheets/teknium/chibi.webp)
 
-[![Teknium — Gothic](../../images/character-sheets/teknium/gothic.webp)](../../images/character-sheets/teknium/gothic.webp)
-
-[![Teknium — Ink / pen sketch](../../images/character-sheets/teknium/ink-pen-sketch.webp)](../../images/character-sheets/teknium/ink-pen-sketch.webp)
-
 [![Teknium — Mecha](../../images/character-sheets/teknium/mecha.webp)](../../images/character-sheets/teknium/mecha.webp)
 
 [![Teknium — Punk](../../images/character-sheets/teknium/punk.webp)](../../images/character-sheets/teknium/punk.webp)
