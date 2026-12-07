@@ -2,8 +2,6 @@
 
 [← All characters](../../README.md)
 
-[![Teknium — Primary reference](../../images/teknium-leafage-shades.png)](../../images/teknium-leafage-shades.png)
-
 [![Teknium — Anime](../../images/character-sheets/teknium/anime.webp)](../../images/character-sheets/teknium/anime.webp)
 
 [![Teknium — Chess themed alternate — pose and expression sheet](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)](../../images/character-sheets/teknium/chess-themed-pose-expression.webp)
