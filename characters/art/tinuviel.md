@@ -10,17 +10,11 @@
 
 [![Tinuviel — The Starry Wanderer — claymation stop motion](../../images/character-sheets/tinuviel/claymation-stop-motion.webp)](../../images/character-sheets/tinuviel/claymation-stop-motion.webp)
 
-[![Tinuviel — The Starry Wanderer — disney](../../images/character-sheets/tinuviel/disney.webp)](../../images/character-sheets/tinuviel/disney.webp)
-
 [![Tinuviel — The Starry Wanderer — gothic](../../images/character-sheets/tinuviel/gothic.webp)](../../images/character-sheets/tinuviel/gothic.webp)
 
 [![Tinuviel — The Starry Wanderer — hyper realistic](../../images/character-sheets/tinuviel/hyper-realistic.webp)](../../images/character-sheets/tinuviel/hyper-realistic.webp)
 
 [![Tinuviel — The Starry Wanderer — ink pen sketch](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)](../../images/character-sheets/tinuviel/ink-pen-sketch.webp)
-
-[![Tinuviel — The Starry Wanderer — mecha](../../images/character-sheets/tinuviel/mecha.webp)](../../images/character-sheets/tinuviel/mecha.webp)
-
-[![Tinuviel — The Starry Wanderer — rick and morty](../../images/character-sheets/tinuviel/rick-and-morty.webp)](../../images/character-sheets/tinuviel/rick-and-morty.webp)
 
 <details>
 <summary>Profile & credits</summary>
