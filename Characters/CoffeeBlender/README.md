@@ -2,7 +2,7 @@
 
 [Characters](../README.md) · [Art Department](../../Art-Department/README.md) · [Home](../../README.md)
 
-CoffeeBlender likes coffee.
+CoffeeBlender likes coffee. They get student discounts because they’re a student of things. If you’ve had a blended coffee, you know CoffeeBlender.
 
 ## Design references
 
