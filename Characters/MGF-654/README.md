@@ -12,17 +12,11 @@ Reference sheets: [Sahil’s Hermes Multiverse collection](https://github.com/Sa
 
 [![MGF.654 — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
 
-[![MGF.654 — disney](references/disney.webp)](references/disney.webp)
-
 [![MGF.654 — gothic](references/gothic.webp)](references/gothic.webp)
-
-[![MGF.654 — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
 
 [![MGF.654 — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
 
 [![MGF.654 — mecha](references/mecha.webp)](references/mecha.webp)
-
-[![MGF.654 — rick and morty](references/rick-and-morty.webp)](references/rick-and-morty.webp)
 
 [Credits](../../CREDITS.md)
 
