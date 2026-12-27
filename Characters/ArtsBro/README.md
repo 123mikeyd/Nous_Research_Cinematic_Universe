@@ -24,3 +24,8 @@ Behind the fully concealed face is an artist who chooses to share through what h
 
 ArtsBro wears layered black hooded robes, gloves, and boots. His face stays hidden behind a full mask with purple, magenta, and cyan coloring and a bright central motif.
 
+## Optional 3D model download
+
+**[Download Arts Bro — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/ArtsBro-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).

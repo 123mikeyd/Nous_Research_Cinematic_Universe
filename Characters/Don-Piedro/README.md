@@ -32,5 +32,10 @@ Tunacookie and GottZ race go-karts; Don Piedro zooms past, leaving both racers i
 
 Don Piedro’s role, affiliation, abilities, backstory, and team membership remain unestablished by these references.
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download Don Piedro — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/DonPiedro-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)

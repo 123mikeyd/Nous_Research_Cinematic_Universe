@@ -31,5 +31,10 @@ Suzu appears in [“Thank You Nous Research” by Arts Bro](../../Art-Department
 
 Suzu’s role, affiliation, abilities, team membership, detailed lore, and character-sheet design remain unestablished; the possible relationship to Nous Girl is unconfirmed.
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download Suzu — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/Suzu-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)

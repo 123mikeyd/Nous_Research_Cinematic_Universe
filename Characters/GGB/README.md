@@ -24,5 +24,10 @@ Watch [*GGB Introduction* on YouTube](https://youtu.be/YSkovtkyOmg).
 
 GGB's hive, origin, affiliations, and the full limits of gummy-bee magic are not yet documented.
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download GGB — static 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/GGB-static.zip)**
+
+Includes a GLB with embedded textures. This model has no skeleton or animations. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)

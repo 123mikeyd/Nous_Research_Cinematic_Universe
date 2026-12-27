@@ -22,5 +22,10 @@ Tunacookie is one of the go-kart racers passed by Don Piedro around **01:08** in
 
 Reference sheets: [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/tunacookie).
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download TunaCookie — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/TunaCookie-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)

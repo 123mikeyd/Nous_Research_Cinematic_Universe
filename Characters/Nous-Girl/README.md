@@ -42,5 +42,10 @@ Nous Girl appears around **02:00** in [*Thank You Nous Research* by Arts Bro](..
 
 The essential design features are the correct hair and large headphones. She appears to be anime. Her exact role, abilities, and wider NRCU chronology remain open, as does which supplementary-study details are standard rather than exploratory.
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download Nous Girl — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/NousGirl-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)

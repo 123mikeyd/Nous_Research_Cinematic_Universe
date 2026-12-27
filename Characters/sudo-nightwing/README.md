@@ -45,5 +45,10 @@ When the incoming attacks slip through Teknium's hologram, sudo-nightwing is one
 - [GitHub commit search: samherring99 in NousResearch](https://api.github.com/search/commits?q=author:samherring99+org:NousResearch&per_page=100)
 - [GitHub commit search: samherring99 in hermes-agent](https://api.github.com/search/commits?q=author:samherring99+repo:NousResearch/hermes-agent&per_page=100)
 
-[Credits](../../CREDITS.md)
+## Optional 3D model download
 
+**[Download sudo-nightwing — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/SudoNightwing-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+
+[Credits](../../CREDITS.md)
