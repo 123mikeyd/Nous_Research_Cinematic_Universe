@@ -1,4 +1,4 @@
-# Gottz
+# GottZ
 
 [Characters](../README.md) · [Art Department](../../Art-Department/README.md) · [Home](../../README.md)
 
@@ -10,19 +10,19 @@ GottZ stands **193 cm** tall. The rider has a lean, broad-shouldered build, a sh
 
 ## Design references
 
-[![Gottz — Primary reference](references/anime.webp)](references/anime.webp)
+[![GottZ — Primary reference](references/anime.webp)](references/anime.webp)
 
-[![Gottz — chibi](references/chibi.webp)](references/chibi.webp)
+[![GottZ — chibi](references/chibi.webp)](references/chibi.webp)
 
-[![Gottz — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
+[![GottZ — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
 
-[![Gottz — gothic](references/gothic.webp)](references/gothic.webp)
+[![GottZ — gothic](references/gothic.webp)](references/gothic.webp)
 
-[![Gottz — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
+[![GottZ — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
 
-[![Gottz — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
+[![GottZ — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
 
-[![Gottz — mecha](references/mecha.webp)](references/mecha.webp)
+[![GottZ — mecha](references/mecha.webp)](references/mecha.webp)
 
 ## Character reference
 
@@ -32,6 +32,6 @@ Street Rider sheets by GottZ (ComfyUI / Qwen Image 2.1). Earlier reference sheet
 
 **[Download GottZ — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v3/Gottz-rigged.zip)**
 
-Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
+This model shows the earlier design, not the Street Rider sheets above. Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
 
 [Credits](../../CREDITS.md)

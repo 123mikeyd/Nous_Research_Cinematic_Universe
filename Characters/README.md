@@ -18,7 +18,7 @@ Character introductions and retained design references.
 - [GGB — Gummy Bee](GGB/README.md)
 - [Gille](Gille/README.md)
 - [Glitchwave — Darius Vale](Glitchwave/README.md)
-- [Gottz](Gottz/README.md)
+- [GottZ](GottZ/README.md)
 - [Hermes User 123321](Hermes-User-123321/README.md)
 - [I Sneeze Kittens](I-Sneeze-Kittens/README.md)
 - [Mephisto](Mephisto/README.md)
