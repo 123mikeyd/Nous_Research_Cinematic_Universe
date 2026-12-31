@@ -1,4 +1,4 @@
-# Gottz
+# GottZ
 
 [Characters](../README.md) · [Art Department](../../Art-Department/README.md) · [Home](../../README.md)
 
@@ -6,19 +6,19 @@ GottZ is one of the go-kart racers passed by Don Piedro around **01:08** in [Tha
 
 ## Design references
 
-[![Gottz — Primary reference](references/anime.webp)](references/anime.webp)
+[![GottZ — Primary reference](references/anime.webp)](references/anime.webp)
 
-[![Gottz — chibi](references/chibi.webp)](references/chibi.webp)
+[![GottZ — chibi](references/chibi.webp)](references/chibi.webp)
 
-[![Gottz — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
+[![GottZ — claymation stop motion](references/claymation-stop-motion.webp)](references/claymation-stop-motion.webp)
 
-[![Gottz — gothic](references/gothic.webp)](references/gothic.webp)
+[![GottZ — gothic](references/gothic.webp)](references/gothic.webp)
 
-[![Gottz — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
+[![GottZ — hyper realistic](references/hyper-realistic.webp)](references/hyper-realistic.webp)
 
-[![Gottz — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
+[![GottZ — ink pen sketch](references/ink-pen-sketch.webp)](references/ink-pen-sketch.webp)
 
-[![Gottz — mecha](references/mecha.webp)](references/mecha.webp)
+[![GottZ — mecha](references/mecha.webp)](references/mecha.webp)
 
 ## Character reference
 
