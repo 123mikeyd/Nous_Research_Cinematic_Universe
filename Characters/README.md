@@ -21,6 +21,7 @@ Character introductions and retained design references.
 - [Gottz](Gottz/README.md)
 - [Hermes User 123321](Hermes-User-123321/README.md)
 - [I Sneeze Kittens](I-Sneeze-Kittens/README.md)
+- [IG-88 (yungSNAT)](IG-88/README.md)
 - [Mephisto](Mephisto/README.md)
 - [MGF.654](MGF-654/README.md)
 - [Noctis](Noctis/README.md)
