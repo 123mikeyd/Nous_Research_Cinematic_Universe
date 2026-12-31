@@ -4,6 +4,10 @@
 
 GottZ is one of the go-kart racers passed by Don Piedro around **01:08** in [Thank You Nous Research](../../Art-Department/Arts-Bro/Films-and-Music/thank-you-nous-research-arts-bro.md), alongside Tunacookie.
 
+## Street Rider
+
+GottZ stands **193 cm** tall. The rider has a lean, broad-shouldered build, a shaved head and a long, dark beard. A high collar frames the graphite helmet, with a single amber visor above the angular chin guard. The black leather jacket closes diagonally.
+
 ## Design references
 
 [![GottZ — Primary reference](references/anime.webp)](references/anime.webp)
@@ -22,7 +26,7 @@ GottZ is one of the go-kart racers passed by Don Piedro around **01:08** in [Tha
 
 ## Character reference
 
-Reference sheets: GottZ’s own **Street Rider** set, new artwork supplied by GottZ in December 2026. They are design proposals, not model-scale drawings. The character’s original sheets came from [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/gottz), which remains credited.
+Street Rider sheets by GottZ (ComfyUI / Qwen Image 2.1). Earlier reference sheets: [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/gottz).
 
 ## Optional 3D model download
 
