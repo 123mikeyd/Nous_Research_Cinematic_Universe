@@ -16,10 +16,14 @@ Behind the skeletal grin, Scary Jerry is a helpful community member who enjoys h
 
 Character reference sheet included for archival reference; no reuse license is stated.
 
-## Optional 3D model download
+## Animated 3D model
 
-**[Download Scary Jerry — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v2/ScaryJerry-rigged.zip)**
+![Scary Jerry spins, kicks with his blue boot and returns to guard](references/spinning-back-kick.webp)
 
-Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+**[Download Scary Jerry — animated model and Blender project (ZIP, 46.6 MiB)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/raw/refs/heads/main/Characters/Scary-Jerry/ScaryJerry-rigged.zip)**
+
+Open `ScaryJerry.blend` in Blender 4.5 LTS and press Space to play **Spinning Back Kick**. The ZIP includes a slow-motion replay, close-ups of the collar, sample dialogue and lip-sync timing.
+
+For games, import `ScaryJerry.glb` with embedded textures and ten animation clips. Select `Idle` to start at rest. The new 127-joint rig uses different bone names from the earlier 49-bone Mixamo rig, so older animations need retargeting.
 
 [Credits](../../CREDITS.md)
