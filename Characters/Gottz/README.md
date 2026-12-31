@@ -22,12 +22,12 @@ GottZ is one of the go-kart racers passed by Don Piedro around **01:08** in [Tha
 
 ## Character reference
 
-Reference sheets: [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/gottz).
+Reference sheets: GottZ’s own **Street Rider** set, new artwork supplied by GottZ in December 2026. They are design proposals, not model-scale drawings. The character’s original sheets came from [Sahil’s Hermes Multiverse collection](https://github.com/Sahil-SS9/hermes-multiverse/tree/15af249624130b7823a151d2390d93ae05ba93de/characters/gottz), which remains credited.
 
 ## Optional 3D model download
 
 **[Download GottZ — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v3/Gottz-rigged.zip)**
 
-Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
+This model shows the earlier design, not the Street Rider sheets above. Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
 
 [Credits](../../CREDITS.md)
