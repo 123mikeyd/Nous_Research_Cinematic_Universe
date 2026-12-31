@@ -19,6 +19,7 @@ The co-artist credit does not make every artwork a joint work, transfer ownershi
 
 - **Horizon:** original [FatCat artwork](Characters/FatCat/README.md). Sahil’s collected style variations are credited separately; FatCat’s story role remains open.
 - **Quark2World:** the [featured comic](Art-Department/Quark2world/README.md).
+- **Lokee86:** the animated [Scary Jerry](Characters/Scary-Jerry/README.md) model: the 127-joint rig, Blender project, ten animation clips including the Spinning Back Kick, and the sample dialogue take.
 - **Sahil’s Hermes Multiverse collection:** credited here for the retained style sheets in Characters. Inclusion preserves creative variations without automatically making them primary designs or adopting printed lore.
 
 ## Reading the character bible
