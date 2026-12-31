@@ -63,5 +63,11 @@ Tinuviel does not wield a weapon in the traditional sense. Her power is influenc
 
 Tinuviel is the squad's mystical guide and guardian. Long flowing dark hair, a dark blue gown adorned with golden celestial patterns and star/constellation motifs. She is barefoot — moving like starlight, grounded yet ethereal. In the story scenes, she holds a ship's wheel (helm) and a celestial astrolabe, symbolizing her role as navigator and guide. The starry dress pattern reflects her cosmic nature and connection to the Open Source Alliance.
 
+## Optional 3D model download
+
+**[Download Tinuviel — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v3/Tinuviel-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
+
 [Credits](../../CREDITS.md)
 

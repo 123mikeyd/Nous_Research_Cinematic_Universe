@@ -17,3 +17,9 @@ When Darius regained consciousness, his brain had become a living computer. He c
 [![Glitchwave in a layered hooded cloak with violet and red glitch accents, alongside unhooded portraits, expressions and costume details](references/glitchwave-sheet.png)](references/glitchwave-sheet.png)
 
 *Origin story and character sheet submitted by Glitch.*
+
+## Optional 3D model download
+
+**[Download Glitchwave — rigged 3D model (ZIP)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v3/Glitchwave-rigged.zip)**
+
+Includes a GLB with skeleton, skin weights, and embedded textures. No animations are included. Unzip and import the GLB into Blender or another glTF-compatible application. [Browse the full model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v3).
