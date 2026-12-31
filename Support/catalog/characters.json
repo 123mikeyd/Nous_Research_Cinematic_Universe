@@ -737,6 +737,10 @@
         {
           "preview": "Characters/Scary-Jerry/references/scary-jerry-turnaround.png",
           "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Scary-Jerry/references/spinning-back-kick.webp",
+          "label": "Spinning Back Kick animation"
         }
       ]
     },
