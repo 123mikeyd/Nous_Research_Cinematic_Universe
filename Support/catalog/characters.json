@@ -338,35 +338,35 @@
     },
     {
       "id": "gottz",
-      "name": "Gottz",
-      "profile": "Characters/Gottz/README.md",
+      "name": "GottZ",
+      "profile": "Characters/GottZ/README.md",
       "selected_references": [
         {
-          "preview": "Characters/Gottz/references/anime.webp",
+          "preview": "Characters/GottZ/references/anime.webp",
           "label": "Primary reference"
         },
         {
-          "preview": "Characters/Gottz/references/chibi.webp",
+          "preview": "Characters/GottZ/references/chibi.webp",
           "label": "chibi"
         },
         {
-          "preview": "Characters/Gottz/references/claymation-stop-motion.webp",
+          "preview": "Characters/GottZ/references/claymation-stop-motion.webp",
           "label": "claymation stop motion"
         },
         {
-          "preview": "Characters/Gottz/references/gothic.webp",
+          "preview": "Characters/GottZ/references/gothic.webp",
           "label": "gothic"
         },
         {
-          "preview": "Characters/Gottz/references/hyper-realistic.webp",
+          "preview": "Characters/GottZ/references/hyper-realistic.webp",
           "label": "hyper realistic"
         },
         {
-          "preview": "Characters/Gottz/references/ink-pen-sketch.webp",
+          "preview": "Characters/GottZ/references/ink-pen-sketch.webp",
           "label": "ink pen sketch"
         },
         {
-          "preview": "Characters/Gottz/references/mecha.webp",
+          "preview": "Characters/GottZ/references/mecha.webp",
           "label": "mecha"
         }
       ]
