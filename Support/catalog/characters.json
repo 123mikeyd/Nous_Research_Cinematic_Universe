@@ -737,6 +737,14 @@
         {
           "preview": "Characters/Scary-Jerry/references/scary-jerry-turnaround.png",
           "label": "Primary reference"
+        },
+        {
+          "preview": "Characters/Scary-Jerry/references/spinning-back-kick.webp",
+          "label": "Spinning Back Kick animation"
+        },
+        {
+          "preview": "Characters/Scary-Jerry/references/costume-cutaway.png",
+          "label": "Dressed model, costume cutaway and separate skeleton"
         }
       ]
     },
