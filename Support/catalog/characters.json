@@ -743,6 +743,10 @@
           "label": "Spinning Back Kick animation"
         },
         {
+          "preview": "Characters/Scary-Jerry/references/lod-comparison.png",
+          "label": "Scary Jerry and costume skeleton at LOD0 and LOD1"
+        },
+        {
           "preview": "Characters/Scary-Jerry/references/costume-cutaway.png",
           "label": "Dressed model, costume cutaway and separate skeleton"
         }

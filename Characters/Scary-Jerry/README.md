@@ -20,17 +20,30 @@ Character reference sheet included for archival reference; no reuse license is s
 
 ![Scary Jerry spins, kicks with his blue boot and returns to guard](references/spinning-back-kick.webp)
 
-**[Download Scary Jerry — both models and Blender project (ZIP, 75.7 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/bb981e71377769d454c2e583c6aaeb469a30eca0/ScaryJerry-rigged.zip)**
+**[Download the LOD1 models and Blender project (ZIP, 66.8 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/ScaryJerry-LOD1.zip)** · [Checksums](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/SHA256SUMS)
 
-- **For games**, import `ScaryJerry.glb` (39,925 triangles). The dressed model keeps the visible bones at the neck and cuffs and omits the skeleton hidden by the outfit.
-- **For new costumes**, start with `ScaryJerry-Skeleton.glb` (36,602 triangles). The full skeleton has a black outline from skull to toes.
+Use **LOD0** for close-ups and **LOD1** when Jerry is smaller on screen. LOD1 cuts the triangle count by about half while keeping the same 127 joints and ten animation clips. Select a triangle count to download that GLB. Each count includes the removable black outline.
 
-Both counts include outlines. Both models share a 127-joint rig and ten animation clips. Each GLB embeds its own textures. Select `Idle` for a resting pose. Animations made for the older 49-bone Mixamo rig need retargeting.
+| Model | LOD0 | LOD1 |
+| --- | ---: | ---: |
+| Dressed Jerry | &ensp;[30,949](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/LOD0/ScaryJerry.glb) | &emsp;[15,186](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/LOD1/ScaryJerry-LOD1.glb) |
+| Costume skeleton | &ensp;[29,030](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/LOD0/ScaryJerry-Skeleton.glb) | &emsp;[14,070](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/7bf16b3a8782fe91480e7b420fa72e7a6bcb0e05/LOD1/ScaryJerry-Skeleton-LOD1.glb) |
+
+[![Jerry and the separate skeleton waving and kicking at both levels of detail](references/lod-comparison.png)](references/lod-comparison.png)
+
+Set up the switch in your game engine. Keep the animation time in sync and switch the outline with the body. Each GLB embeds textures for its own mesh. Select `Idle` for a resting pose. Animations made for the older 49-bone Mixamo rig need retargeting.
+
+The dressed model keeps the visible bones at the neck and cuffs and omits the anatomy hidden by the outfit. Use the separate full skeleton to fit new costumes.
 
 [![Dressed Jerry, the bones that remain when the costume fades, and the separate full skeleton](references/costume-cutaway.png)](references/costume-cutaway.png)
 
-Open `ScaryJerry.blend` in Blender 4.5 LTS and press Space to play **Spinning Back Kick**. Switch scenes to see the same motion on the bare skeleton. If your importer loads every scene, use the single-model Blender files in `game-only/`. The ZIP also includes a side-by-side video, sample dialogue and lip-sync timing.
+Open `ScaryJerry-LOD1.blend` in Blender 4.5 LTS and press Space to play **Spinning Back Kick**. Switch scenes to see the same motion on the bare skeleton. If your importer loads every scene, use the single-model Blender files in `game-only/`. The ZIP also includes separate surface and outline exports, a comparison video, sample dialogue and lip-sync timing.
 
-Models, rig, animation and sample dialogue contributed by [Lokee86](https://github.com/Lokee86). Earlier versions remain available in [rigged-models-v4](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v4) (original animated model) and [rigged-models-v2](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2) (49-bone rig).
+Models, rig, animation and sample dialogue contributed by [Lokee86](https://github.com/Lokee86).
+
+### Earlier versions
+
+- [Previous Blender project and GLBs (ZIP, 75.7 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/bb981e71377769d454c2e583c6aaeb469a30eca0/ScaryJerry-rigged.zip) with 39,925 triangles for Jerry and 36,602 for the skeleton.
+- [Original animated model](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v4) and [49-bone rig](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
 
 [Credits](../../CREDITS.md)
