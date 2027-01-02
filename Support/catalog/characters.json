@@ -477,6 +477,18 @@
       ]
     },
     {
+      "id": "ig-88",
+      "name": "IG-88 (yungSNAT)",
+      "aliases": ["IG-88", "yungSNAT"],
+      "profile": "Characters/IG-88/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/IG-88/references/ig-88-turnaround.png",
+          "label": "Five-view pixel art turnaround by yungSNAT"
+        }
+      ]
+    },
+    {
       "id": "komet",
       "name": "Komet",
       "profile": "Characters/Komet/README.md",
