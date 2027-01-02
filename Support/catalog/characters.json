@@ -107,6 +107,21 @@
       ]
     },
     {
+      "id": "dill",
+      "name": "Dill",
+      "profile": "Characters/Dill/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Dill/references/desert-seer.webp",
+          "label": "Desert Seer concept"
+        },
+        {
+          "preview": "Characters/Dill/references/fighter.webp",
+          "label": "Fighter portrait"
+        }
+      ]
+    },
+    {
       "id": "doge-man",
       "name": "Doge Man",
       "aliases": [
@@ -226,7 +241,12 @@
         "Jeffrey Quesnelle / Emozilla"
       ],
       "profile": "Characters/Emozilla/README.md",
-      "selected_references": []
+      "selected_references": [
+        {
+          "preview": "Characters/Emozilla/references/fighter.webp",
+          "label": "Fighter portrait"
+        }
+      ]
     },
     {
       "id": "fatcat",
@@ -287,6 +307,17 @@
         {
           "preview": "Characters/Fleety13/references/ink-pen-sketch.webp",
           "label": "ink pen sketch"
+        }
+      ]
+    },
+    {
+      "id": "flownium",
+      "name": "Flownium",
+      "profile": "Characters/Flownium/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Flownium/references/fighter.webp",
+          "label": "Fighter portrait"
         }
       ]
     },
@@ -442,6 +473,17 @@
         {
           "preview": "Characters/I-Sneeze-Kittens/references/mecha.webp",
           "label": "mecha"
+        }
+      ]
+    },
+    {
+      "id": "komet",
+      "name": "Komet",
+      "profile": "Characters/Komet/README.md",
+      "selected_references": [
+        {
+          "preview": "Characters/Komet/references/fighter.webp",
+          "label": "Fighter portrait"
         }
       ]
     },

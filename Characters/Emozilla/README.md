@@ -18,7 +18,13 @@ Jeffrey Quesnelle’s public site identifies him as a co-founder and CTO of Nous
 
 **“The Emo Zilla”** and **“Emo”** are community nicknames for Jeffrey Quesnelle.
 
-Fictional powers, backstory and character design remain unestablished.
+## In [The Legends of Nous Research](https://github.com/123mikeyd/nrcu-platform-fighter/blob/main/ROSTER.md)
+
+The game’s fictional Emozilla keeps his hands in his pockets and wears a claw-mark **E** on his bib. The more damage he takes, the bigger he gets. At twice his starting size, even a bored sigh can clear space around him.
+
+## Design references
+
+[![Emozilla with one goggle, hands in his pockets and a claw-mark E on his bib](references/fighter.webp)](references/fighter.webp)
 
 ## Sources
 
